@@ -1,7 +1,6 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { ArrowLeft, Check, X } from "lucide-react";
 import { percent, type Tally } from "@/core/stats";
-import { ANSWERS_VERIFIED } from "@/data/catalog";
 
 export function Back({ to, children }: { to: string; children: ReactNode }) {
   return (
@@ -34,16 +33,6 @@ export function Waterline({
       <span className="water" style={{ width: `${share}%` }} />
       <span className="float" style={{ left: `${share}%` }} />
     </div>
-  );
-}
-
-export function UnverifiedNote() {
-  if (ANSWERS_VERIFIED) return null;
-  return (
-    <p className="notice">
-      Die Lösungen sind noch nicht mit dem amtlichen Schlüssel abgeglichen.
-      Einzelne können falsch sein.
-    </p>
   );
 }
 

@@ -9,7 +9,7 @@ Web-App zum Lernen für die Fischerprüfung in Nordrhein-Westfalen. Sie läuft i
 
 Der Lernstand bleibt auf dem Gerät. Die App sendet keine Daten.
 
-> Der amtliche Katalog enthält keine Lösungen. Die Lösungen, Erklärungen und Rutenbau-Zusammenstellungen in dieser App sind nicht amtlich und noch nicht mit dem Lösungsschlüssel abgeglichen. Die App ist kein Angebot einer Behörde oder eines Fischereiverbands.
+> Der amtliche Katalog enthält keine Lösungen. Die Lösungen in dieser App sind mit dem Lösungsschlüssel abgeglichen (Stand 27.12.2026), Erklärungen und Rutenbau-Zusammenstellungen sind nicht amtlich. Die App ist kein Angebot einer Behörde oder eines Fischereiverbands.
 
 ## Entwicklung
 
@@ -27,4 +27,4 @@ Die Fragen stammen aus Anlage 1 der [Verordnung über die Fischerprüfung](https
 
 ## English
 
-A German-language study app for the fishing licence exam in North Rhine-Westphalia: flashcards, exam simulation, species recognition and rod assembly. It is an offline-capable web app and stores all progress on the device. The answers are unofficial and not yet checked against the official key.
+A German-language study app for the fishing licence exam in North Rhine-Westphalia: flashcards, exam simulation, species recognition and rod assembly. It is an offline-capable web app and stores all progress on the device. The answers have been checked against the official key; explanations and rod assemblies are unofficial.

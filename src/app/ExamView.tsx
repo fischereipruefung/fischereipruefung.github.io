@@ -11,7 +11,7 @@ import {
   type ExamResult,
 } from "@/core/exam";
 import { AREAS, labelOf, QUESTIONS, QUESTION_BY_ID } from "@/data/catalog";
-import { Back, UnverifiedNote } from "./parts";
+import { Back } from "./parts";
 import type { Store } from "./useStore";
 
 const clock = (ms: number) => {
@@ -34,7 +34,6 @@ export function ExamStart({ state, update }: Store) {
         Antworten, davon mindestens {PASS_PER_AREA} je Sachgebiet. Das Ergebnis
         siehst du erst nach der Abgabe.
       </p>
-      <UnverifiedNote />
       <a
         className="button primary"
         href="#/pruefung/laeuft"
@@ -274,7 +273,6 @@ export function ExamResultView({ state }: Store) {
           {result.right} von 60 richtig, nötig sind {PASS_TOTAL}
         </span>
       </p>
-      <UnverifiedNote />
       <table>
         <thead>
           <tr>

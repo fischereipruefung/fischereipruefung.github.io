@@ -10,7 +10,7 @@ import {
   QUESTION_BY_ID,
   type AreaId,
 } from "@/data/catalog";
-import { Back, ChoiceCard, UnverifiedNote, Waterline } from "./parts";
+import { Back, ChoiceCard, Waterline } from "./parts";
 import type { Store } from "./useStore";
 
 const idsOf = (areas: readonly AreaId[]) =>
@@ -30,7 +30,6 @@ export function LearnStart({ state, update }: Store) {
   return (
     <>
       <h1>Lernkarten</h1>
-      <UnverifiedNote />
       <div className="row between">
         <h2>Sachgebiete</h2>
         <button
@@ -167,16 +166,7 @@ export function LearnCards({ state, update }: Store) {
         correct={current.order.indexOf(q.correct)}
         picked={current.picked}
         onPick={answer}
-        after={
-          <>
-            {q.note && <p>{q.note}</p>}
-            {q.unsure && (
-              <p className="notice">
-                Diese Lösung ist unsicher. Bitte im Lösungsschlüssel nachsehen.
-              </p>
-            )}
-          </>
-        }
+        after={<>{q.note && <p>{q.note}</p>}</>}
       />
       {current.picked !== null && (
         <button

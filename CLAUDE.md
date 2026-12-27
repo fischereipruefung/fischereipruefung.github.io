@@ -11,11 +11,11 @@ Lern-App für die Fischerprüfung NRW als PWA. Aufbau nach dem Vorbild von `impf
 - `src/data/`: Fragen, Arten, Bildnachweise, Rutenaufgaben.
 - `src/core/`: reine Funktionen ohne React: Kartenstapel, Prüfung, Auswertung, Speicher.
 - `src/app/`: Oberfläche. Seiten stehen als Hash in der Adresse (`App.tsx`).
-- `scripts/catalog/`: `anlage1.txt` (Text des amtlichen PDF), `answers.py` (Lösungen, Erklärungen, unsichere Fragen), `build.py` erzeugt daraus `src/data/questions.json`. Die JSON-Datei nie von Hand ändern.
+- `scripts/catalog/`: `anlage1.txt` (Text des amtlichen PDF), `answers.py` (Lösungen, Erklärungen), `build.py` erzeugt daraus `src/data/questions.json`. Die JSON-Datei nie von Hand ändern.
 
 ## Regeln
 
-- Lösungen: Korrekturen in `scripts/catalog/answers.py` eintragen und `python3 scripts/catalog/build.py` ausführen. `ANSWERS_VERIFIED` in `src/data/catalog.ts` erst auf `true` stellen, wenn der User alle Lösungen mit dem Lösungsschlüssel abgeglichen hat.
+- Lösungen: Korrekturen in `scripts/catalog/answers.py` eintragen und `python3 scripts/catalog/build.py` ausführen. Der User hat alle 354 am 27.12.2026 mit dem Lösungsschlüssel abgeglichen. Danach nichts mehr ohne Rücksprache ändern.
 - Wiederholung (Entscheidung des Users): Falsche Karten kommen nach zehn anderen wieder und sind nach zwei richtigen Antworten in Folge erledigt, richtige kommen erst im nächsten Durchgang.
 - Prüfungsregeln nach der Fassung vom 3.7.2026: 60 Fragen, 45 richtig, je Sachgebiet mindestens 6. Rutenbau mindestens 25 von 28 Punkten, Arten 4 von 6.
 - Keine Anfragen an Dritte zur Laufzeit (CSP in `vite/csp.ts`), kein Konto, kein Server.

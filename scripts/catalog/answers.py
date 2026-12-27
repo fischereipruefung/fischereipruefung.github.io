@@ -12,19 +12,10 @@ ANSWERS = {
     "C": "1c 2b 3a 4b 5c 6b 7a 8a 9a 10a 11b 12a 13b 14c 15a 16b 17c 18c 19a 20a 21c 22b 23b 24a 25c 26b 27b 28a 29b 30a 31b 32b 33a 34a 35a 36b 37c 38b 39a 40c 41a 42a 43b 44b 45b 46b 47b 48b 49a 50c 51a 52b 53a 54a 55c 56b 57b 58c 59b 60c 61c 62b 63b 64a 65b 66c 67c 68b 69a 70c 71a 72b 73b 74a 75c 76a 77b",
     "D": "1a 2c 3b 4c 5c 6c 7c 8b 9b 10b 11a 12a 13a 14c 15b 16c 17c 18a 19b 20c 21a 22b 23a 24c 25c 26b 27c 28c 29c 30a 31b 32c 33b 34c 35c 36b 37b 38b 39b 40c 41c 42c 43b 44c 45b",
     "E": "1c 2a 3c 4a 5c 6c 7c 8a 9c 10c 11a 12a 13c 14a 15c 16a 17c 18a 19b 20b 21c 22a 23b 24c 25b 26b 27a 28a 29c 30a 31a 32a 33a 34a 35b 36b 37b 38c 39b 40a 41b",
-    "F": "1c 2a 3a 5c 6b 7b 8c 9a 10b 11b 12b 14c 15b 16c 17a 18b 19c 20a 21b 22b 23b 24a 25c 26a 27b 28c 29b 30b 31c 32c 33c 34b 35b 36c 37b 38c 39b 40a 41b 42a 43b 45c 46b 48b 49a 50c 51b 53a 54b 55b 56b 57c 58a 59a 60c 61b 62b 63a 64b 65c 66a 67a 68c 69c 70a",
+    "F": "1c 2a 3a 5c 6b 7b 8c 9a 10b 11b 12b 14c 15b 16c 17a 18b 19c 20a 21b 22b 23b 24a 25c 26a 27b 28c 29b 30b 31c 32c 33c 34b 35b 36c 37b 38c 39b 40a 41b 42a 43b 45c 46b 48b 49a 50c 51b 53a 54b 55b 56b 57c 58a 59a 60a 61b 62b 63a 64b 65c 66a 67a 68c 69c 70a",
 }
 
 # Fragen, die beim Abgleich mit dem Lösungsschlüssel zuerst zu prüfen sind.
-UNSURE = {
-    "A15": "Antwort b ließe sich mit der Lichtbrechung an der Wasseroberfläche auch begründen. Die Vergleichsquelle nennt a.",
-    "A33": "Der Katalog meint mit Fleckenseuche wohl die Rotfleckenseuche der Aale und Hechte. Fachlich abgeleitet, nicht amtlich belegt.",
-    "C77": "Die Vergleichsquelle nennt a. Fachlich spricht alles für b: Der Boden einer Wanderhilfe soll rau sein, die Leitströmung zeigt den Fischen den Einstieg.",
-    "F49": "Die Vergleichsquelle nennt b. Nach § 53 Abs. 4 LFischG beruft die untere Fischereibehörde, der Fischereiverband schlägt nur vor.",
-    "F60": "Die Vergleichsquelle nennt a. Gefragt ist nach Beschränkungen im Einzelfall, die nicht an ein Schutzgebiet gebunden sind.",
-    "F67": "Das Landesfischereigesetz wurde zum 1.7.2026 geändert. Kinder von 10 bis 15 Jahren dürfen jetzt in Begleitung ohne Fischereischein angeln, zu jüngeren Kindern sagt das Gesetz nur, dass sie beim Fischfang helfen dürfen.",
-}
-
 NOTES = {
     "A1": "Rücken- und Afterflosse halten den Körper aufrecht. Den Vortrieb liefert vor allem die Schwanzflosse.",
     "A2": "Schuppen und Kiemendeckel wachsen in Ringen, ähnlich wie Jahresringe beim Baum.",

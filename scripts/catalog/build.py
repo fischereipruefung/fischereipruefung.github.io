@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from answers import ANSWERS, NOTES, UNSURE
+from answers import ANSWERS, NOTES
 
 HERE = Path(__file__).parent
 # Seit dem 1.7.2026 ersatzlos gestrichen
@@ -62,10 +62,8 @@ for q in questions:
     item = {"id": q["id"], "area": q["area"], "text": fix(q["text"]), "options": [fix(o) for o in q["options"]], "correct": key.pop(q["id"])}
     if q["id"] in NOTES:
         item["note"] = NOTES[q["id"]]
-    if q["id"] in UNSURE:
-        item["unsure"] = UNSURE[q["id"]]
     out.append(item)
 assert not key and len(out) == 354, (key, len(out))
-assert not ({*NOTES, *UNSURE} - {q["id"] for q in out})
+assert not (set(NOTES) - {q["id"] for q in out})
 (HERE / "../../src/data/questions.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-print(len(out), "Fragen,", len(NOTES), "Erklärungen,", len(UNSURE), "unsicher")
+print(len(out), "Fragen,", len(NOTES), "Erklärungen")

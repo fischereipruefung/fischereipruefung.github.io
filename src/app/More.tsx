@@ -1,7 +1,6 @@
 import { useRef, useState } from "react";
 import { exportState, importState, initialState } from "@/core/store";
 import type { AppState } from "@/core/store";
-import { ANSWERS_VERIFIED } from "@/data/catalog";
 import { PICTURED } from "@/data/species";
 import { Back } from "./parts";
 import type { Store } from "./useStore";
@@ -89,9 +88,8 @@ export function More({ state, update }: Store) {
         fehlen, weil sie seit dem 1. Juli 2026 gestrichen sind.
       </p>
       <p>
-        {ANSWERS_VERIFIED
-          ? "Die Lösungen sind mit dem Lösungsschlüssel abgeglichen."
-          : "Der Katalog enthält keine Lösungen. Die Lösungen und Erklärungen hier sind nicht amtlich und noch nicht mit dem Lösungsschlüssel abgeglichen."}
+        Der Katalog enthält keine Lösungen. Die Lösungen hier sind mit dem
+        Lösungsschlüssel abgeglichen, die Erklärungen sind nicht amtlich.
       </p>
       <p>
         Dies ist kein Angebot einer Behörde oder eines Fischereiverbands. Die

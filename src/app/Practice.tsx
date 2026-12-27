@@ -32,6 +32,15 @@ export function PracticeStart({ state }: Store) {
             {p.done} von {p.total} Arten geschafft. Die Bilder hier sind andere
             als in der Prüfung.
           </p>
+          {PICTURED.length < SPECIES.length && (
+            <p className="notice">
+              Noch ohne Bild:{" "}
+              {SPECIES.filter((x) => !x.image)
+                .map((x) => x.name)
+                .join(", ")}
+              .
+            </p>
+          )}
           <div className="stack">
             <a className="button primary" href="#/praxis/arten">
               Arten lernen
@@ -108,6 +117,7 @@ function Picture({ species }: { species: Species }) {
       alt="Abbildung der gesuchten Art"
       width={960}
       height={600}
+      loading="lazy"
     />
   );
 }

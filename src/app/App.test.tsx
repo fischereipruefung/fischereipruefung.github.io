@@ -2,6 +2,7 @@ import { act, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { loadState } from "@/core/store";
 import { QUESTIONS } from "@/data/catalog";
+import { SPECIES } from "@/data/species";
 import { App } from "./App";
 
 const go = (hash: string) => {
@@ -72,4 +73,18 @@ it("gibt die Prüfung nach 60 Minuten von selbst ab", () => {
   } finally {
     vi.useRealTimers();
   }
+});
+
+it("wertet den Artentest mit sechs Bildern aus", async () => {
+  const user = userEvent.setup();
+  go("praxis/artentest");
+  for (let i = 0; i < 6; i++) {
+    const file = screen.getByRole("img").getAttribute("src");
+    const s = SPECIES.find((x) => `/arten/${x.image?.file}` === file)!;
+    await user.click(screen.getByRole("button", { name: s.name }));
+  }
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(
+    "Bestanden",
+  );
+  expect(Object.keys(saved().speciesStats)).toHaveLength(6);
 });

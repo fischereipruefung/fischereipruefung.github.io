@@ -1,1 +1,322 @@
-{}
+{
+ "aland": {
+  "file": "aland.webp",
+  "title": "Leuciscus idus Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_idus_Hungary.jpg"
+ },
+ "bachforelle": {
+  "file": "bachforelle.webp",
+  "title": "Salmo trutta fario Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Salmo_trutta_fario_Hungary.jpg"
+ },
+ "bachsaibling": {
+  "file": "bachsaibling.webp",
+  "title": "Salvelinus fontinalis",
+  "author": "Engbretson, Eric",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_fontinalis.jpg"
+ },
+ "bitterling": {
+  "file": "bitterling.webp",
+  "title": "Rhodeus amarus 2008 G1",
+  "author": "George Chernilevsky",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhodeus_amarus_2008_G1.jpg"
+ },
+ "brasse": {
+  "file": "brasse.webp",
+  "title": "Abramis brama Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Abramis_brama_Hungary.jpg"
+ },
+ "dreistachliger-stichling": {
+  "file": "dreistachliger-stichling.webp",
+  "title": "Gasterosteus aculeatus - 50737277588 (cropped)",
+  "author": "Gilles San Martin",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasterosteus_aculeatus_-_50737277588_(cropped).jpg"
+ },
+ "edelkrebs": {
+  "file": "edelkrebs.webp",
+  "title": "Astacus astacus 01",
+  "author": "H. Zell",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Astacus_astacus_01.JPG"
+ },
+ "elritze": {
+  "file": "elritze.webp",
+  "title": "Phoxinus phoxinus Prague Vltava 2",
+  "author": "Karelj",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_Prague_Vltava_2.jpg"
+ },
+ "flunder": {
+  "file": "flunder.webp",
+  "title": "Platichthys flesus 44516761",
+  "author": "Micha Baum",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Platichthys_flesus_44516761.jpg"
+ },
+ "flussbarsch": {
+  "file": "flussbarsch.webp",
+  "title": "Perca fluviatilis 1",
+  "author": "Fishjagercz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_1.jpg"
+ },
+ "giebel": {
+  "file": "giebel.webp",
+  "title": "Carassius gibelio 1",
+  "author": "Akos Harka",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_1.jpg"
+ },
+ "gruendling": {
+  "file": "gruendling.webp",
+  "title": "Gobio gobio2",
+  "author": "Gilles San Martin",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gobio_gobio2.jpg"
+ },
+ "guester": {
+  "file": "guester.webp",
+  "title": "Blicca bjoerkna Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blicca_bjoerkna_Hungary.jpg"
+ },
+ "hasel": {
+  "file": "hasel.webp",
+  "title": "Leuciscus leuciscus Hungary",
+  "author": "Akos Harka",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_leuciscus_Hungary.jpg"
+ },
+ "kabeljau": {
+  "file": "kabeljau.webp",
+  "title": "Gadus morhua",
+  "author": "Hans Hillewaert",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua.jpg"
+ },
+ "karausche": {
+  "file": "karausche.webp",
+  "title": "Carassius carassius1",
+  "author": "A. F. Lydon",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Carassius_carassius1.jpg"
+ },
+ "kaulbarsch": {
+  "file": "kaulbarsch.webp",
+  "title": "Gymnocephalus cernuus Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gymnocephalus_cernuus_Hungary.jpg"
+ },
+ "lachs": {
+  "file": "lachs.webp",
+  "title": "Atlantic salmon",
+  "author": "United States Fish and Wildlife Services",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Atlantic_salmon.jpg"
+ },
+ "makrele": {
+  "file": "makrele.webp",
+  "title": "Scomber scombrus 217326414",
+  "author": "Mikael Nyman",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus_217326414.jpg"
+ },
+ "meerforelle": {
+  "file": "meerforelle.webp",
+  "title": "Wst meerforelle stoer 001",
+  "author": "Wolfgang Striewski",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Wst_meerforelle_stoer_001.jpg"
+ },
+ "moderlieschen": {
+  "file": "moderlieschen.webp",
+  "title": "Leucaspius delineatus Prague Vltava 1 (cropped)",
+  "author": "Karelj",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Leucaspius_delineatus_Prague_Vltava_1_(cropped).jpg"
+ },
+ "muehlkoppe": {
+  "file": "muehlkoppe.webp",
+  "title": "2008-11-08 Germany Lohr Main-Cottus gobio",
+  "author": "Ullswater",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2008-11-08_Germany_Lohr_Main-Cottus_gobio.JPG"
+ },
+ "nase": {
+  "file": "nase.webp",
+  "title": "Chondrostoma nasus (aka)",
+  "author": "André Karwath aka Aka",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Chondrostoma_nasus_(aka).jpg"
+ },
+ "nordseeschnaepel": {
+  "file": "nordseeschnaepel.webp",
+  "title": "Coregonus oxyrhynchus",
+  "author": "Ellicrum",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Coregonus_oxyrhynchus.png"
+ },
+ "quappe": {
+  "file": "quappe.webp",
+  "title": "Lota lota Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lota_lota_Hungary.jpg"
+ },
+ "rapfen": {
+  "file": "rapfen.webp",
+  "title": "Aspius aspius",
+  "author": "Jenny Glans",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Aspius_aspius.jpg"
+ },
+ "regenbogenforelle": {
+  "file": "regenbogenforelle.webp",
+  "title": "Alabalık - Oncorhynchus mykiss 01",
+  "author": "Zeynel Cebeci",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alabal%C4%B1k_-_Oncorhynchus_mykiss_01.JPG"
+ },
+ "rotauge": {
+  "file": "rotauge.webp",
+  "title": "Rutilus rutilus 2022 G1 (cropped)",
+  "author": "George Chernilevsky",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_2022_G1_(cropped).jpg"
+ },
+ "rotfeder": {
+  "file": "rotfeder.webp",
+  "title": "Scardinius erythrophthalmus 1",
+  "author": "Aleksandar Đukić",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scardinius_erythrophthalmus_1.jpg"
+ },
+ "schlammpeitzger": {
+  "file": "schlammpeitzger.webp",
+  "title": "Misgurnus fossilis 2009 G1",
+  "author": "George Chernilevsky",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Misgurnus_fossilis_2009_G1.jpg"
+ },
+ "schleie": {
+  "file": "schleie.webp",
+  "title": "Tinca tinca 434824054",
+  "author": "Richie Howard",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tinca_tinca_434824054.jpg"
+ },
+ "schmerle": {
+  "file": "schmerle.webp",
+  "title": "Bachschmerle Barbatula barbatula",
+  "author": "Holger Krisp",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bachschmerle_Barbatula_barbatula.jpg"
+ },
+ "schneider": {
+  "file": "schneider.webp",
+  "title": "Alburnoides bipunctatus (cropped)",
+  "author": "Gilles San Martin",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alburnoides_bipunctatus_(cropped).jpg"
+ },
+ "steinbeisser": {
+  "file": "steinbeisser.webp",
+  "title": "Cobitis taenia 141510366",
+  "author": "Julien Renoult",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cobitis_taenia_141510366.jpg"
+ },
+ "ukelei": {
+  "file": "ukelei.webp",
+  "title": "Alburnus alburnus 25052669",
+  "author": "Karim Haddad",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alburnus_alburnus_25052669.jpg"
+ },
+ "wels": {
+  "file": "wels.webp",
+  "title": "Silurus glanis Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_Hungary.jpg"
+ },
+ "wildkarpfen": {
+  "file": "wildkarpfen.webp",
+  "title": "Cyprinus carpio 2008 G1 (cropped)",
+  "author": "George Chernilevsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_2008_G1_(cropped).jpg"
+ },
+ "zaehrte": {
+  "file": "zaehrte.webp",
+  "title": "Vimba vimba",
+  "author": "Tokic",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Vimba_vimba.jpg"
+ },
+ "zander": {
+  "file": "zander.webp",
+  "title": "Sander lucioperca Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sander_lucioperca_Hungary.jpg"
+ },
+ "zwergstichling": {
+  "file": "zwergstichling.webp",
+  "title": "Pungitius pungitius",
+  "author": "Piet Spaans",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Pungitius_pungitius.jpg"
+ }
+}

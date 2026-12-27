@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { AREAS, QUESTIONS, QUESTION_BY_ID } from "./catalog";
 import { CHOICES, MAX_POINTS, PARTS, PASS_POINTS, ROD_TASKS } from "./rods";
 import { PICTURED, SPECIES } from "./species";
@@ -27,6 +28,7 @@ it("führt die 49 Arten mit vollständigem Bildnachweis", () => {
     const { file, title, author, license, source } = s.image!;
     for (const v of [file, title, author, license, source])
       expect(v, s.id).toBeTruthy();
+    expect(existsSync(`public/arten/${file}`), file).toBe(true);
   }
 });
 

@@ -1,4 +1,20 @@
 {
+ "aal": {
+  "file": "aal.webp",
+  "title": "Anguilla anguilla Hungary",
+  "author": "Harka, Akos",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Hungary.jpg"
+ },
+ "aesche": {
+  "file": "aesche.webp",
+  "title": "Thymallus thymallus",
+  "author": "Zp at Czech Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Thymallus_thymallus.jpg"
+ },
  "aland": {
   "file": "aland.webp",
   "title": "Leuciscus idus Hungary",
@@ -6,6 +22,14 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_idus_Hungary.jpg"
+ },
+ "amerikanischer-krebs": {
+  "file": "amerikanischer-krebs.webp",
+  "title": "Kamberkrebs",
+  "author": "Lorenz Seebauer",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kamberkrebs.jpg"
  },
  "bachforelle": {
   "file": "bachforelle.webp",
@@ -23,6 +47,14 @@
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_fontinalis.jpg"
  },
+ "barbe": {
+  "file": "barbe.webp",
+  "title": "Barbe Tiergarten Schoenbrunn (cropped)",
+  "author": "Linie29",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Barbe_Tiergarten_Schoenbrunn_(cropped).jpg"
+ },
  "bitterling": {
   "file": "bitterling.webp",
   "title": "Rhodeus amarus 2008 G1",
@@ -38,6 +70,14 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Abramis_brama_Hungary.jpg"
+ },
+ "doebel": {
+  "file": "doebel.webp",
+  "title": "Squalius cephalus Prague Vltava 1 (cropped)",
+  "author": "Karelj",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Squalius_cephalus_Prague_Vltava_1_(cropped).jpg"
  },
  "dreistachliger-stichling": {
   "file": "dreistachliger-stichling.webp",
@@ -111,6 +151,14 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_leuciscus_Hungary.jpg"
  },
+ "hecht": {
+  "file": "hecht.webp",
+  "title": "Esox lucius 2007",
+  "author": "Arz",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Esox_lucius_2007.jpg"
+ },
  "kabeljau": {
   "file": "kabeljau.webp",
   "title": "Gadus morhua",
@@ -135,6 +183,14 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gymnocephalus_cernuus_Hungary.jpg"
  },
+ "kessler-grundel": {
+  "file": "kessler-grundel.webp",
+  "title": "NeogobiusKessleriSide 7-9-2009 10-13-45 AM 2",
+  "author": "Piet Spaans",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:NeogobiusKessleriSide_7-9-2009_10-13-45_AM_2.jpg"
+ },
  "lachs": {
   "file": "lachs.webp",
   "title": "Atlantic salmon",
@@ -142,6 +198,14 @@
   "license": "Gemeinfrei",
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Atlantic_salmon.jpg"
+ },
+ "maifisch": {
+  "file": "maifisch.webp",
+  "title": "Alosa alosa",
+  "author": "Original: OptimusPrimeBot (Derivative work: Ellicrum)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alosa_alosa.png"
  },
  "makrele": {
   "file": "makrele.webp",
@@ -182,6 +246,14 @@
   "license": "CC BY-SA 2.5",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
   "source": "https://commons.wikimedia.org/wiki/File:Chondrostoma_nasus_(aka).jpg"
+ },
+ "neunauge": {
+  "file": "neunauge.webp",
+  "title": "Lampetra planeri. 1",
+  "author": "Sturisoma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lampetra_planeri._1.jpg"
  },
  "nordseeschnaepel": {
   "file": "nordseeschnaepel.webp",
@@ -241,11 +313,11 @@
  },
  "schleie": {
   "file": "schleie.webp",
-  "title": "Tinca tinca 434824054",
-  "author": "Richie Howard",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Tinca_tinca_434824054.jpg"
+  "title": "Tinca tinca",
+  "author": "Original: Viridiflavus~commonswiki (Derivative work: Ellicrum)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tinca_tinca.png"
  },
  "schmerle": {
   "file": "schmerle.webp",

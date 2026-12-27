@@ -1,0 +1,9 @@
+node_modules
+dist
+dev-dist
+coverage
+package-lock.json
+.superpowers
+docs/superpowers
+src/data/questions.json
+src/data/images.json

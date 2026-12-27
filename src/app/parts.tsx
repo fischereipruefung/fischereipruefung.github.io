@@ -1,0 +1,146 @@
+import { useEffect, useRef, type ReactNode } from "react";
+import { ArrowLeft, Check, X } from "lucide-react";
+import { percent, type Tally } from "@/core/stats";
+import { ANSWERS_VERIFIED } from "@/data/catalog";
+
+export function Back({ to, children }: { to: string; children: ReactNode }) {
+  return (
+    <a className="back" href={`#/${to}`}>
+      <ArrowLeft aria-hidden size={20} /> {children}
+    </a>
+  );
+}
+
+/** Fortschritt als Pose auf der Wasserlinie. */
+export function Waterline({
+  done,
+  total,
+  label,
+}: {
+  done: number;
+  total: number;
+  label: string;
+}) {
+  const share = total === 0 ? 0 : (done / total) * 100;
+  return (
+    <div
+      className="waterline"
+      role="progressbar"
+      aria-label={label}
+      aria-valuemin={0}
+      aria-valuemax={total}
+      aria-valuenow={done}
+    >
+      <span className="water" style={{ width: `${share}%` }} />
+      <span className="float" style={{ left: `${share}%` }} />
+    </div>
+  );
+}
+
+export function UnverifiedNote() {
+  if (ANSWERS_VERIFIED) return null;
+  return (
+    <p className="notice">
+      Die Lösungen sind noch nicht mit dem amtlichen Schlüssel abgeglichen.
+      Einzelne können falsch sein.
+    </p>
+  );
+}
+
+export function RightWrong({ tally }: { tally: Tally }) {
+  const p = percent(tally);
+  if (p === null) return <p className="muted">Noch keine Antworten</p>;
+  return (
+    <div className="rightwrong">
+      <span className="big">{p} %</span>
+      <span>
+        <b className="ok">{tally.right} richtig</b>
+        <b className="bad">{tally.wrong} falsch</b>
+      </span>
+    </div>
+  );
+}
+
+export interface ChoiceCardProps {
+  /** Kopfzeile der Karteikarte. */
+  topic: string;
+  label?: string;
+  question: string;
+  children?: ReactNode;
+  options: string[];
+  /** Position der richtigen Antwort in `options`. */
+  correct: number;
+  picked: number | null;
+  onPick: (index: number) => void;
+  /** Erscheint nach der Antwort unter den Möglichkeiten. */
+  after?: ReactNode;
+}
+
+/** Karteikarte mit Antworten zum Antippen und sofortiger Rückmeldung. */
+export function ChoiceCard({
+  topic,
+  label,
+  question,
+  children,
+  options,
+  correct,
+  picked,
+  onPick,
+  after,
+}: ChoiceCardProps) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  const first = useRef(true);
+  const answered = picked !== null;
+  const feedback = useRef<HTMLDivElement>(null);
+  // Nach der Antwort rückt die Rückmeldung ins Bild, bei der nächsten Karte
+  // springt der Fokus auf die neue Frage
+  useEffect(() => {
+    if (first.current) first.current = false;
+    else if (answered) feedback.current?.scrollIntoView?.({ block: "nearest" });
+    else heading.current?.focus();
+  }, [answered]);
+  return (
+    <article className="card">
+      <header>
+        <span>{topic}</span>
+        {label && <span className="nr">{label}</span>}
+      </header>
+      <h1 ref={heading} tabIndex={-1} lang="de">
+        {question}
+      </h1>
+      {children}
+      <div className="options">
+        {options.map((o, i) => {
+          const mark = !answered
+            ? ""
+            : i === correct
+              ? "is-right"
+              : i === picked
+                ? "is-wrong"
+                : "is-rest";
+          return (
+            <button
+              key={o}
+              type="button"
+              className={`option ${mark}`}
+              disabled={answered}
+              onClick={() => onPick(i)}
+            >
+              <span>{o}</span>
+              {mark === "is-right" && <Check aria-label="Richtige Antwort" />}
+              {mark === "is-wrong" && <X aria-label="Deine Antwort, falsch" />}
+            </button>
+          );
+        })}
+      </div>
+      <div role="status" className="feedback" ref={feedback}>
+        {answered && (
+          <p className={picked === correct ? "verdict ok" : "verdict bad"}>
+            {picked === correct ? "Richtig" : "Falsch"}
+          </p>
+        )}
+        {answered && after}
+      </div>
+    </article>
+  );
+}

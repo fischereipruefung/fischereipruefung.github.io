@@ -10,7 +10,7 @@ import {
   questionIds,
   type Catalog,
 } from "@/data/catalog";
-import { Back, ChoiceCard, Picture, Waterline } from "./parts";
+import { Back, ChoiceCard, QuestionPicture, Waterline } from "./parts";
 import type { Store } from "./useStore";
 
 export function LearnStart({ catalog, state, update }: Store) {
@@ -172,7 +172,7 @@ export function LearnCards({ catalog, state, update }: Store) {
         onPick={answer}
         after={<>{q.note && <p>{q.note}</p>}</>}
       >
-        {q.image && <Picture id={q.image} />}
+        <QuestionPicture question={q} />
       </ChoiceCard>
       {current.picked !== null && (
         <button

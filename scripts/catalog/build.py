@@ -5,6 +5,8 @@ anlage1.txt (Nordrhein-Westfalen) stammt aus dem PDF (pdftotext -layout), die
 Lösungen stehen in answers.py. hessen.txt erzeugt extract_hessen.py, dort steht
 vor der richtigen Antwort ein Stern. schleswig-holstein.txt erzeugt
 extract_schleswig_holstein.py, die Lösungen kommen aus Hessen und answers_sh.py.
+sachsen-anhalt.txt erzeugt extract_sachsen_anhalt.py, dort ist immer a richtig.
+bayern.txt erzeugt extract_bayern.py, mit Stern wie bei Hessen.
 """
 
 import json
@@ -20,6 +22,44 @@ OUT = DATA / "questions"
 # Seit dem 1.7.2026 ersatzlos gestrichen
 REMOVED = {"F4", "F13", "F44", "F47", "F52"}
 FIXES = [("l0°C", "10 °C"), ("l8°C", "18 °C"), ("11 ,5", "11,5"), ("Wieviel ", "Wie viel "), ("wieviel ", "wie viel ")]
+
+# Lösungen der bayerischen Bildfragen und die Bilder der App in images.json
+BAVARIAN_PICTURES = {
+    "Seesaibling": "seesaibling",
+    "Brachse": "brasse",
+    "Aitel (Döbel)": "doebel",
+    "Äsche": "aesche",
+    "Bachforelle": "bachforelle",
+    "Bachsaibling": "bachsaibling",
+    "Barbe": "barbe",
+    "Flussbarsch": "flussbarsch",
+    "Güster": "guester",
+    "Kaulbarsch": "kaulbarsch",
+    "Nase": "nase",
+    "Rutte (Quappe, Trüsche)": "quappe",
+    "Schlammpeitzger": "schlammpeitzger",
+    "Schneider": "schneider",
+    "Schrätzer": "schraetzer",
+    "Waller (Wels)": "wels",
+    "Zander": "zander",
+    "Hecht": "hecht",
+    "Spiegelkarpfen": "spiegelkarpfen",
+    "Dreistachliger Stichling": "dreistachliger-stichling",
+    "Giebel": "giebel",
+    "Schleie": "schleie",
+    "Nerfling (Aland)": "aland",
+}
+# Eigene Zeichnungen aus scripts/drawings in der Reihenfolge der Fragen, ein Strich heißt gestrichen
+BAVARIAN_DRAWINGS = {
+    "B1": "eintagsfliege.svg kleinlibelle.svg steinfliege.svg koecherfliege_ohne.svg koecherfliege_mit.svg grosslibelle.svg",
+    "B3": "fliegenrolle.svg stationaerrolle.svg multirolle.svg gummifisch.svg futterkorb.svg spinnmontage.svg - bissanzeiger.svg"
+    " haarmontage.svg trockenfliege.svg welsmontage.svg lipgrip.svg spinner.svg spundwandkescher.svg watkescher.svg"
+    " blinker.svg wobbler.svg",
+    "B4": "blutknoten.webp hakenschaftknoten.webp rapalaknoten.webp schlaufenverbindung.webp spulenachsenknoten.webp"
+    " chirurgenknoten.webp clinchknoten.webp",
+}
+# Prüfungsgebiet der Bildfragen, nach dem Ausbildungsplan der LfL
+BAVARIAN_AREAS = {"B1": "2", "B2": "1", "B3": "4", "B4": "4"}
 
 
 def join(a, b):
@@ -103,6 +143,31 @@ def plain(t):
     return re.sub(r"[\W_]", "", t.lower())
 
 
+def bayern():
+    images = json.loads((DATA / "images.json").read_text(encoding="utf-8"))
+    out, without = [], []
+    for q in parse("bayern.txt", r"^# (\w+):", "."):
+        if q["text"].startswith("[gestrichen]"):
+            continue
+        area, number = q["id"].split(".")
+        # Die amtlichen Bilder sind geschützt, die App zeigt eigene
+        q["area"] = BAVARIAN_AREAS.get(area, area)
+        if area in BAVARIAN_DRAWINGS:
+            q["drawing"] = BAVARIAN_DRAWINGS[area].split()[int(number) - 1]
+        elif area == "B2":
+            q["image"] = BAVARIAN_PICTURES[q["options"][q["correct"]]]
+            if q["image"] not in images:
+                without.append(q["image"])
+                continue
+        else:
+            q["id"] = f"{area}.{number:0>3}"
+        out.append(q)
+    assert all("correct" in q for q in out) and len(out) + len(without) == 974 + 23 + 29, (len(out), without)
+    if without:
+        print("by: noch ohne Bild:", *without)
+    return out
+
+
 def schleswig_holstein(he):
     """Gleiche Frage mit gleichen Antworten in Hessen heißt gleiche Lösung."""
     known = {(plain(q["text"]), frozenset(map(plain, q["options"]))): plain(q["options"][q["correct"]]) for q in he}
@@ -137,7 +202,18 @@ def schleswig_holstein(he):
     return out
 
 
+def sachsen_anhalt():
+    out = parse("sachsen-anhalt.txt", r"^# (\w+):")
+    assert all(q["correct"] == 0 for q in out) and len(out) == 619, len(out)
+    for q in out:
+        # Im PDF fehlt an zwei Stellen ein Leerzeichen, sonst bleibt der Wortlaut (§ 62 UrhG)
+        q["options"] = [re.sub(r"\b(von|des)(?=(Wasservögeln|Gewässers)\b)", r"\1 ", o) for o in q["options"]]
+    return out
+
+
 he = hessen()
+write("by", bayern())
 write("nw", nordrhein_westfalen())
 write("he", he)
 write("sh", schleswig_holstein(he))
+write("st", sachsen_anhalt())

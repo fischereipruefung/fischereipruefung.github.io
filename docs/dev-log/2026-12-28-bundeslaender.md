@@ -33,5 +33,5 @@ Der User wollte die App möglichst für alle Bundesländer, mit Auswahl unter �
 ## Offen
 
 - Eine amtliche Quelle für die Prüfungsregeln in Schleswig-Holstein suchen.
-- Etappe 2: Bayern, Sachsen-Anhalt und Brandenburg.
+- Etappe 2: Bayern, Sachsen-Anhalt und Brandenburg, siehe `2026-12-28-bundeslaender-etappe-2.md`.
 - Sachsen, Baden-Württemberg, Mecklenburg-Vorpommern und Saarland erst nach Rückfrage bei den Herausgebern. Für die übrigen Länder ist kein aktueller Katalog frei zugänglich.

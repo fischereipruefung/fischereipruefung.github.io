@@ -9,7 +9,7 @@ import {
   type ExamResult,
 } from "@/core/exam";
 import { areaName, labelOf, type Catalog } from "@/data/catalog";
-import { Back, Picture } from "./parts";
+import { Back, QuestionPicture } from "./parts";
 import type { Store } from "./useStore";
 
 const clock = (ms: number) => {
@@ -31,9 +31,9 @@ export function ExamStart({ catalog, state, update }: Store) {
       <p className="muted">{catalog.name}</p>
       <p>
         {size} Fragen in {minutes} Minuten, {perArea} aus jedem Sachgebiet.
-        Bestanden ist sie ab {passTotal} richtigen Antworten, davon mindestens{" "}
-        {passPerArea} je Sachgebiet. Das Ergebnis siehst du erst nach der
-        Abgabe.
+        Bestanden ist sie ab {passTotal} richtigen Antworten
+        {passPerArea && `, davon mindestens ${passPerArea} je Sachgebiet`}. Das
+        Ergebnis siehst du erst nach der Abgabe.
       </p>
       <a
         className="button primary"
@@ -149,7 +149,7 @@ export function ExamRun({ catalog, state, update }: Store) {
         </header>
         <fieldset className="options">
           <legend>{q.text}</legend>
-          {q.image && <Picture id={q.image} />}
+          <QuestionPicture question={q} />
           {exam.orders[at].map((o) => (
             <label key={o} className="option">
               <input
@@ -242,7 +242,7 @@ function Wrong({ catalog, exam }: { catalog: Catalog; exam: Exam }) {
             <span className="nr">{labelOf(q.id)}</span>
           </header>
           <h3>{q.text}</h3>
-          {q.image && <Picture id={q.image} />}
+          <QuestionPicture question={q} />
           <p>
             <b className="bad">Deine Antwort:</b>{" "}
             {given === null ? "keine" : q.options[given]}
@@ -291,7 +291,15 @@ export function ExamResultView({ catalog, state }: Store) {
           {catalog.areas.map((a) => (
             <tr key={a.id}>
               <th scope="row">{a.name}</th>
-              <td className={result.areas[a.id] >= passPerArea ? "ok" : "bad"}>
+              <td
+                className={
+                  passPerArea === undefined
+                    ? undefined
+                    : result.areas[a.id] >= passPerArea
+                      ? "ok"
+                      : "bad"
+                }
+              >
                 {result.areas[a.id]} von {perArea}
               </td>
             </tr>

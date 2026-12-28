@@ -485,6 +485,15 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "source": "https://www.inaturalist.org/photos/108621420"
  },
+ "schraetzer": {
+  "species": "Schrätzer",
+  "file": "schraetzer.webp",
+  "title": "Gymnocephalus schraetser, Foto 503412864",
+  "author": "V_Nebenfuehr",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/503412864"
+ },
  "schwarzmundgrundel": {
   "species": "Schwarzmundgrundel",
   "file": "schwarzmundgrundel.webp",
@@ -493,6 +502,15 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "source": "https://www.inaturalist.org/photos/23404342"
+ },
+ "seesaibling": {
+  "species": "Seesaibling",
+  "file": "seesaibling.webp",
+  "title": "Salvelinus alpinus, Foto 217848936",
+  "author": "Mikael Nyman",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/217848936"
  },
  "spiegelkarpfen": {
   "species": "Spiegelkarpfen",

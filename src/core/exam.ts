@@ -61,7 +61,7 @@ export function gradeExam(
     if (q && exam.answers[i] === q.correct) areas[q.area]++;
   });
   const right = Object.values(areas).reduce((a, b) => a + b, 0);
-  const { passTotal, passPerArea } = catalog.exam;
+  const { passTotal, passPerArea = 0 } = catalog.exam;
   return {
     finishedAt: now,
     right,

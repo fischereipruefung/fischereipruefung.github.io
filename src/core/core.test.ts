@@ -1,12 +1,24 @@
-import { QUESTIONS, QUESTION_BY_ID } from "@/data/catalog";
+import { CATALOGS, getCatalog, type Catalog } from "@/data/catalog";
 import { PARTS, ROD_TASKS, STEPS } from "@/data/rods";
 import { SPECIES } from "@/data/species";
 import { answerCard, deckProgress, emptyDeck, nextCard, restart } from "./deck";
-import { createExam, EXAM_MINUTES, gradeExam, remainingMs } from "./exam";
+import { createExam, examSize, gradeExam, remainingMs } from "./exam";
 import { gradeRod } from "./rods";
 import { nameChoices } from "./species";
 import { addAnswer, hardest, percent, sumTallies } from "./stats";
-import { exportState, importState, initialState, loadState } from "./store";
+import {
+  CHOICE_KEY,
+  collectBackup,
+  exportBackup,
+  importBackup,
+  initialState,
+  loadChoice,
+  loadState,
+  storageKey,
+} from "./store";
+
+const NW = getCatalog("nw");
+const HE = getCatalog("he");
 
 const ids = Array.from({ length: 30 }, (_, i) => `k${i}`);
 
@@ -63,43 +75,59 @@ describe("Kartenstapel", () => {
 });
 
 describe("Prüfung", () => {
-  const exam = () => createExam(QUESTIONS, 1000);
-  const answered = (wrong: (i: number) => boolean) => {
-    const e = exam();
+  // Fehler in den ersten Fragen jedes Sachgebiets
+  const graded = (catalog: Catalog, wrongPerArea: number[]) => {
+    const e = createExam(catalog, 1000);
+    const { perArea } = catalog.exam;
     e.answers = e.ids.map((id, i) => {
-      const { correct } = QUESTION_BY_ID.get(id)!;
-      return wrong(i) ? (correct + 1) % 3 : correct;
+      const { correct } = catalog.questionById.get(id)!;
+      return i % perArea < wrongPerArea[Math.floor(i / perArea)]
+        ? (correct + 1) % 3
+        : correct;
     });
-    return gradeExam(e, 2000);
+    return gradeExam(catalog, e, 2000);
   };
 
-  it("zieht zehn verschiedene Fragen je Sachgebiet", () => {
-    const e = exam();
-    expect(new Set(e.ids).size).toBe(60);
-    for (const a of "ABCDEF")
-      expect(e.ids.filter((id) => id.startsWith(a))).toHaveLength(10);
+  it.each(CATALOGS)("zieht für $name gleich viele je Sachgebiet", (c) => {
+    const e = createExam(c, 1000);
+    expect(new Set(e.ids).size).toBe(examSize(c));
+    for (const a of c.areas)
+      expect(
+        e.ids.filter((id) => c.questionById.get(id)!.area === a.id),
+      ).toHaveLength(c.exam.perArea);
   });
 
-  it("verlangt 45 richtige und sechs je Sachgebiet", () => {
-    // Drei Fehler in fünf Gebieten: 45 richtig
-    expect(answered((i) => i < 50 && i % 10 < 3)).toMatchObject({
+  it("verlangt in NRW 45 richtige und sechs je Sachgebiet", () => {
+    const passed = (wrong: number[]) => graded(NW, wrong);
+    expect(passed([3, 3, 3, 3, 3, 0])).toMatchObject({
       right: 45,
       passed: true,
     });
-    expect(answered((i) => i === 59 || (i < 50 && i % 10 < 3))).toMatchObject({
+    expect(passed([3, 3, 3, 3, 3, 1])).toMatchObject({
       right: 44,
       passed: false,
     });
-    // Nur fünf richtige in einem Gebiet, sonst alles richtig
-    expect(answered((i) => i < 5)).toMatchObject({ right: 55, passed: false });
-    expect(answered((i) => i < 4)).toMatchObject({ right: 56, passed: true });
+    expect(passed([5, 0, 0, 0, 0, 0])).toMatchObject({
+      right: 55,
+      passed: false,
+    });
+    expect(passed([4, 0, 0, 0, 0, 0])).toMatchObject({
+      right: 56,
+      passed: true,
+    });
   });
 
-  it("wertet offene Fragen als falsch und läuft nach 60 Minuten ab", () => {
-    const e = exam();
-    expect(gradeExam(e, 0).right).toBe(0);
-    expect(remainingMs(e, 1000)).toBe(EXAM_MINUTES * 60_000);
-    expect(remainingMs(e, 1e9)).toBe(0);
+  it("verlangt in Hessen 45 richtige und neun je Sachgebiet", () => {
+    const passed = (wrong: number[]) => graded(HE, wrong);
+    expect(passed([3, 3, 3, 3, 3])).toMatchObject({ right: 45, passed: true });
+    expect(passed([4, 0, 0, 0, 0])).toMatchObject({ right: 56, passed: false });
+  });
+
+  it("wertet offene Fragen als falsch und läuft nach der Prüfungszeit ab", () => {
+    const e = createExam(HE, 1000);
+    expect(gradeExam(HE, e, 0).right).toBe(0);
+    expect(remainingMs(e, HE.exam, 1000)).toBe(120 * 60_000);
+    expect(remainingMs(e, HE.exam, 1e9)).toBe(0);
   });
 });
 
@@ -151,23 +179,46 @@ describe("Praxis", () => {
 });
 
 describe("Speicher", () => {
-  it("liest eine eigene Sicherung unverändert zurück", () => {
-    const state = {
-      ...initialState(),
-      areas: ["B" as const],
-      questions: answerCard(answerCard(emptyDeck(), "A1", false), "B2", true),
-      questionStats: addAnswer({}, "A1", false),
-      pairs: answerCard(emptyDeck(), "rot-maul", true),
-      pairStats: addAnswer({}, "rot-maul", true),
-      exam: createExam(QUESTIONS, 5),
-      results: [gradeExam(createExam(QUESTIONS, 5), 9)],
-    };
-    expect(importState(exportState(state, new Date()))).toEqual(state);
+  const inNw = {
+    ...initialState(NW),
+    areas: ["B"],
+    questions: answerCard(answerCard(emptyDeck(), "A1", false), "B2", true),
+    questionStats: addAnswer({}, "A1", false),
+    pairs: answerCard(emptyDeck(), "rot-maul", true),
+    pairStats: addAnswer({}, "rot-maul", true),
+    exam: createExam(NW, 5),
+    results: [gradeExam(NW, createExam(NW, 5), 9)],
+  };
+  const inHe = {
+    ...initialState(HE),
+    questions: answerCard(emptyDeck(), "1.12", true),
+    results: [gradeExam(HE, createExam(HE, 5), 9)],
+  };
+  const storage = (entries: Record<string, string>) => ({
+    getItem: (key: string) => entries[key] ?? null,
+  });
+
+  it("sichert alle Bundesländer und liest sie unverändert zurück", () => {
+    const saved = storage({ [storageKey("nw")]: JSON.stringify(inNw) });
+    const backup = collectBackup(saved, "he", inHe);
+    expect(backup).toEqual({ choice: "he", states: { nw: inNw, he: inHe } });
+    expect(importBackup(exportBackup(backup, new Date()))).toEqual(backup);
+  });
+
+  it("sichert keine Bundesländer ohne Lernstand", () => {
+    expect(collectBackup(storage({}), "he", inHe).states).toEqual({ he: inHe });
   });
 
   it("weist fremde Dateien ab und lässt Unbekanntes weg", () => {
-    expect(importState("kaputt")).toBeNull();
-    expect(importState('{"app":"impfpass","version":1,"state":{}}')).toBeNull();
+    expect(importBackup("kaputt")).toBeNull();
+    expect(
+      importBackup('{"app":"impfpass","version":1,"state":{}}'),
+    ).toBeNull();
+    expect(
+      importBackup(
+        '{"app":"fischereipruefung","version":2,"states":{"xx":{}}}',
+      ),
+    ).toBeNull();
     const text = JSON.stringify({
       app: "fischereipruefung",
       version: 1,
@@ -190,13 +241,28 @@ describe("Speicher", () => {
         },
       },
     });
-    expect(importState(text)).toEqual({
-      ...initialState(),
-      questions: { step: 3, last: null, cards: { A1: "done" } },
+    expect(importBackup(text)).toEqual({
+      choice: "nw",
+      states: {
+        nw: {
+          ...initialState(NW),
+          questions: { step: 3, last: null, cards: { A1: "done" } },
+        },
+      },
     });
   });
 
   it("startet bei kaputtem Speicher leer", () => {
-    expect(loadState({ getItem: () => "{" })).toEqual(initialState());
+    const broken = { getItem: () => "{" };
+    expect(loadState(broken, HE)).toEqual(initialState(HE));
+    expect(loadChoice(storage({}))).toBeUndefined();
+  });
+
+  it("erkennt das Bundesland, auch ohne Auswahl aus früheren Versionen", () => {
+    expect(loadChoice(storage({ [CHOICE_KEY]: "he" }))?.id).toBe("he");
+    expect(loadChoice(storage({ fischereipruefung: "{}" }))?.id).toBe("nw");
+    expect(
+      loadChoice(storage({ [CHOICE_KEY]: "he", fischereipruefung: "{}" }))?.id,
+    ).toBe("he");
   });
 });

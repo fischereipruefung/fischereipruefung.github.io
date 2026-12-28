@@ -51,7 +51,7 @@ export function PairCards({ state, update }: Store) {
   if (!current)
     return (
       <>
-        <Back to="praxis">Praktischer Teil</Back>
+        <Back to="praxis">Praxis</Back>
         <h1>Alle Verwechslungsfragen geschafft</h1>
         <p>Im neuen Durchgang kommen alle {IDS.length} Fragen wieder.</p>
         <button
@@ -71,7 +71,7 @@ export function PairCards({ state, update }: Store) {
   const group = PAIR_GROUPS.find((g) => g.id === q.group)!;
   return (
     <>
-      <Back to="praxis">Praktischer Teil</Back>
+      <Back to="praxis">Praxis</Back>
       <Waterline done={p.done} total={p.total} label="Fragen geschafft" />
       <p className="muted small">
         {p.done} von {p.total} geschafft

@@ -1,0 +1,33 @@
+# Weitere Bundesländer, Etappe 1 (28.12.2026)
+
+## Anlass
+
+Der User wollte die App möglichst für alle Bundesländer, mit Auswahl unter „Mehr“. Frei verwendbare Fragen mit klaren Regeln gibt es nur für einen Teil der Länder. Der User hat fünf in zwei Etappen gewählt: zuerst Hessen und Schleswig-Holstein, danach Bayern, Sachsen-Anhalt und Brandenburg.
+
+## Umbau
+
+- Fragen, Sachgebiete, Prüfungsregeln und Herkunft stehen je Land in `src/data/catalog.ts`. Prüfung, Auswertung und Speicher bekommen das Land übergeben.
+- Jedes Land hat seinen eigenen Lernstand. Der bisherige Eintrag im localStorage bleibt NRW. Wer die App schon benutzt hat, wird nicht nach dem Land gefragt.
+- Sicherungsdateien haben Version 2 und enthalten alle Länder. Dateien der Version 1 werden als NRW geladen.
+- Artentest und Rutenbau erscheinen nur bei NRW. Arten und Verwechslungspaare stehen allen offen.
+- Die Fragen liegen je Land in einer eigenen Datei des Builds, sonst warnt Vite vor zu großen Dateien.
+
+## Hessen
+
+- 563 Fragen, Lösungen im amtlichen PDF fett gedruckt.
+- Prüfung: 5 × 12 Fragen, 120 Minuten, 45 richtig, je Sachgebiet 9.
+
+## Schleswig-Holstein
+
+- 549 Fragen, davon 78 landesspezifisch. Der Katalog nennt keine Lösungen.
+- 382 Fragen stehen wortgleich mit denselben Antworten im hessischen Katalog, ihre Lösungen sind übernommen. Die übrigen 167 hat Claude abgeleitet: 65 aus den Zeichnungen, die landesspezifischen soweit möglich aus LFischG, LFischG-DVO, BiFVO und KüFVO, den Rest aus Fachwissen.
+- Das Land gibt die Fragen zur freien Verwendung frei, im PDF steht bei den Zeichnungen aber ein Urhebervermerk von Dänekas Grafik. Die App zeigt deshalb freie Bilder derselben Arten von Wikimedia Commons.
+- Prüfung: 6 × 10 Fragen, 90 Minuten, 45 richtig, je Sachgebiet 6. Drei Kursanbieter nennen diese Zahlen übereinstimmend, Gesetz und Verordnung nennen keine.
+
+## Offen
+
+- Für 21 Bildfragen in Schleswig-Holstein fehlt noch ein freies Bild, `build.py` lässt sie weg. Die Bilder sind auf Wikimedia Commons ausgesucht, der Server hat die Abrufe am 28.12. aber stark gebremst.
+- Die 167 abgeleiteten Lösungen für Schleswig-Holstein mit einer unabhängigen Quelle abgleichen. Unsicher ist vor allem SFk 49 (Zobel oder Zope).
+- Eine amtliche Quelle für die Prüfungsregeln in Schleswig-Holstein suchen.
+- Etappe 2: Bayern, Sachsen-Anhalt und Brandenburg.
+- Sachsen, Baden-Württemberg, Mecklenburg-Vorpommern und Saarland erst nach Rückfrage bei den Herausgebern. Für die übrigen Länder ist kein aktueller Katalog frei zugänglich.

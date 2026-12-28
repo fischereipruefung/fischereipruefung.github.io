@@ -1,17 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   createExam,
-  EXAM_MINUTES,
+  endOf,
+  examSize,
   gradeExam,
-  PASS_PER_AREA,
-  PASS_TOTAL,
-  PER_AREA,
   remainingMs,
   type Exam,
   type ExamResult,
 } from "@/core/exam";
-import { AREAS, labelOf, QUESTIONS, QUESTION_BY_ID } from "@/data/catalog";
-import { Back } from "./parts";
+import { areaName, labelOf, type Catalog } from "@/data/catalog";
+import { Back, Picture } from "./parts";
 import type { Store } from "./useStore";
 
 const clock = (ms: number) => {
@@ -24,22 +22,25 @@ const dateText = (t: number) =>
     timeStyle: "short",
   });
 
-export function ExamStart({ state, update }: Store) {
+export function ExamStart({ catalog, state, update }: Store) {
+  const { minutes, perArea, passTotal, passPerArea } = catalog.exam;
+  const size = examSize(catalog);
   return (
     <>
       <h1>Prüfungssimulation</h1>
+      <p className="muted">{catalog.name}</p>
       <p>
-        {AREAS.length * PER_AREA} Fragen in {EXAM_MINUTES} Minuten, {PER_AREA}{" "}
-        aus jedem Sachgebiet. Bestanden ist sie ab {PASS_TOTAL} richtigen
-        Antworten, davon mindestens {PASS_PER_AREA} je Sachgebiet. Das Ergebnis
-        siehst du erst nach der Abgabe.
+        {size} Fragen in {minutes} Minuten, {perArea} aus jedem Sachgebiet.
+        Bestanden ist sie ab {passTotal} richtigen Antworten, davon mindestens{" "}
+        {passPerArea} je Sachgebiet. Das Ergebnis siehst du erst nach der
+        Abgabe.
       </p>
       <a
         className="button primary"
         href="#/pruefung/laeuft"
         onClick={() =>
           update((s) =>
-            s.exam ? s : { ...s, exam: createExam(QUESTIONS, Date.now()) },
+            s.exam ? s : { ...s, exam: createExam(catalog, Date.now()) },
           )
         }
       >
@@ -53,7 +54,8 @@ export function ExamStart({ state, update }: Store) {
               <li key={r.finishedAt} className="row between">
                 <span>{dateText(r.finishedAt)}</span>
                 <span className={r.passed ? "ok" : "bad"}>
-                  {r.right} von 60, {r.passed ? "bestanden" : "nicht bestanden"}
+                  {r.right} von {size},{" "}
+                  {r.passed ? "bestanden" : "nicht bestanden"}
                 </span>
               </li>
             ))}
@@ -69,7 +71,7 @@ export function ExamStart({ state, update }: Store) {
   );
 }
 
-export function ExamRun({ state, update }: Store) {
+export function ExamRun({ catalog, state, update }: Store) {
   const exam = state.exam;
   const [at, setAt] = useState(0);
   const [now, setNow] = useState(() => Date.now());
@@ -85,26 +87,27 @@ export function ExamRun({ state, update }: Store) {
             results: [
               ...s.results,
               gradeExam(
+                catalog,
                 s.exam,
-                Math.min(Date.now(), s.exam.startedAt + EXAM_MINUTES * 60_000),
+                Math.min(Date.now(), endOf(s.exam, catalog.exam)),
               ),
             ],
           }
         : s,
     );
     window.location.hash = "#/pruefung/ergebnis";
-  }, [update]);
+  }, [catalog, update]);
 
-  const left = exam ? remainingMs(exam, now) : 0;
+  const left = exam ? remainingMs(exam, catalog.exam, now) : 0;
   useEffect(() => {
     if (!exam) return;
     const t = window.setInterval(() => {
       const time = Date.now();
       setNow(time);
-      if (remainingMs(exam, time) === 0) finish();
+      if (remainingMs(exam, catalog.exam, time) === 0) finish();
     }, 1000);
     return () => window.clearInterval(t);
-  }, [exam, finish]);
+  }, [catalog, exam, finish]);
 
   if (!exam)
     return (
@@ -114,7 +117,7 @@ export function ExamRun({ state, update }: Store) {
       </>
     );
 
-  const q = QUESTION_BY_ID.get(exam.ids[at])!;
+  const q = catalog.questionById.get(exam.ids[at])!;
   const open = exam.answers.filter((a) => a === null).length;
   const choose = (option: number) =>
     update((s) =>
@@ -139,13 +142,14 @@ export function ExamRun({ state, update }: Store) {
       </div>
       <article className="card">
         <header>
-          <span>{AREAS.find((a) => a.id === q.area)!.name}</span>
+          <span>{areaName(catalog, q.area)}</span>
           <span className="nr">
             {at + 1} von {exam.ids.length}
           </span>
         </header>
         <fieldset className="options">
           <legend>{q.text}</legend>
+          {q.image && <Picture id={q.image} />}
           {exam.orders[at].map((o) => (
             <label key={o} className="option">
               <input
@@ -177,7 +181,7 @@ export function ExamRun({ state, update }: Store) {
           Weiter
         </button>
       </div>
-      <nav className="grid60" aria-label="Fragen">
+      <nav className="numbers" aria-label="Fragen">
         {exam.ids.map((id, i) => (
           <button
             key={id}
@@ -223,9 +227,9 @@ export function ExamRun({ state, update }: Store) {
   );
 }
 
-function Wrong({ exam }: { exam: Exam }) {
+function Wrong({ catalog, exam }: { catalog: Catalog; exam: Exam }) {
   const wrong = exam.ids.flatMap((id, i) => {
-    const q = QUESTION_BY_ID.get(id)!;
+    const q = catalog.questionById.get(id)!;
     return exam.answers[i] === q.correct ? [] : [{ q, given: exam.answers[i] }];
   });
   if (wrong.length === 0) return <p>Alle Fragen waren richtig.</p>;
@@ -234,10 +238,11 @@ function Wrong({ exam }: { exam: Exam }) {
       {wrong.map(({ q, given }) => (
         <li key={q.id} className="card">
           <header>
-            <span>{AREAS.find((a) => a.id === q.area)!.name}</span>
+            <span>{areaName(catalog, q.area)}</span>
             <span className="nr">{labelOf(q.id)}</span>
           </header>
           <h3>{q.text}</h3>
+          {q.image && <Picture id={q.image} />}
           <p>
             <b className="bad">Deine Antwort:</b>{" "}
             {given === null ? "keine" : q.options[given]}
@@ -252,7 +257,9 @@ function Wrong({ exam }: { exam: Exam }) {
   );
 }
 
-export function ExamResultView({ state }: Store) {
+export function ExamResultView({ catalog, state }: Store) {
+  const { perArea, passTotal, passPerArea } = catalog.exam;
+  const size = examSize(catalog);
   const result: ExamResult | undefined = state.results.at(-1);
   if (!result || !state.lastExam)
     return (
@@ -268,9 +275,9 @@ export function ExamResultView({ state }: Store) {
         {result.passed ? "Bestanden" : "Nicht bestanden"}
       </h1>
       <p className="rightwrong">
-        <span className="big">{Math.round((result.right / 60) * 100)} %</span>
+        <span className="big">{Math.round((result.right / size) * 100)} %</span>
         <span>
-          {result.right} von 60 richtig, nötig sind {PASS_TOTAL}
+          {result.right} von {size} richtig, nötig sind {passTotal}
         </span>
       </p>
       <table>
@@ -281,20 +288,18 @@ export function ExamResultView({ state }: Store) {
           </tr>
         </thead>
         <tbody>
-          {AREAS.map((a) => (
+          {catalog.areas.map((a) => (
             <tr key={a.id}>
               <th scope="row">{a.name}</th>
-              <td
-                className={result.areas[a.id] >= PASS_PER_AREA ? "ok" : "bad"}
-              >
-                {result.areas[a.id]} von {PER_AREA}
+              <td className={result.areas[a.id] >= passPerArea ? "ok" : "bad"}>
+                {result.areas[a.id]} von {perArea}
               </td>
             </tr>
           ))}
         </tbody>
       </table>
       <h2>Falsch beantwortet</h2>
-      <Wrong exam={state.lastExam} />
+      <Wrong catalog={catalog} exam={state.lastExam} />
     </>
   );
 }

@@ -21,7 +21,7 @@ export function RodView({ id }: { id: string }) {
   if (!task)
     return (
       <>
-        <Back to="praxis">Praktischer Teil</Back>
+        <Back to="praxis">Praxis</Back>
         <p>Diese Aufgabe gibt es nicht.</p>
       </>
     );
@@ -40,7 +40,7 @@ function RodBuilder({ task }: { task: RodTask }) {
   if (result) {
     return (
       <>
-        <Back to="praxis">Praktischer Teil</Back>
+        <Back to="praxis">Praxis</Back>
         <h1 className={result.passed ? "ok" : "bad"}>
           {result.points} von {MAX_POINTS} Punkten
         </h1>
@@ -96,7 +96,7 @@ function RodBuilder({ task }: { task: RodTask }) {
 
   return (
     <>
-      <Back to="praxis">Praktischer Teil</Back>
+      <Back to="praxis">Praxis</Back>
       <h1>
         {task.title} für {task.target}
       </h1>

@@ -1,21 +1,21 @@
 import { hardest, percent, sumTallies } from "@/core/stats";
-import { AREAS, labelOf, QUESTIONS, QUESTION_BY_ID } from "@/data/catalog";
+import { labelOf, questionIds } from "@/data/catalog";
 import { PAIR_QUESTIONS } from "@/data/pairs";
 import { SPECIES } from "@/data/species";
 import { RightWrong } from "./parts";
 import type { Store } from "./useStore";
 
-const ALL = QUESTIONS.map((q) => q.id);
-
-export function StatsView({ state }: Store) {
+export function StatsView({ catalog, state }: Store) {
+  const all = questionIds(catalog);
   const stats = state.questionStats;
-  const hard = hardest(stats, ALL, 5);
+  const hard = hardest(stats, all, 5);
   const passed = state.results.filter((r) => r.passed).length;
   return (
     <>
       <h1>Auswertung</h1>
+      <p className="muted">{catalog.name}</p>
       <h2>Fragen</h2>
-      <RightWrong tally={sumTallies(stats, ALL)} />
+      <RightWrong tally={sumTallies(stats, all)} />
       <p className="muted small">
         Gezählt wird jede Antwort auf den Lernkarten, auch Wiederholungen.
       </p>
@@ -29,11 +29,8 @@ export function StatsView({ state }: Store) {
           </tr>
         </thead>
         <tbody>
-          {AREAS.map((a) => {
-            const t = sumTallies(
-              stats,
-              QUESTIONS.filter((q) => q.area === a.id).map((q) => q.id),
-            );
+          {catalog.areas.map((a) => {
+            const t = sumTallies(stats, questionIds(catalog, [a.id]));
             const p = percent(t);
             return (
               <tr key={a.id}>
@@ -55,7 +52,7 @@ export function StatsView({ state }: Store) {
                 <span className="muted small block">
                   {labelOf(id)}, {stats[id].wrong} mal falsch
                 </span>
-                {QUESTION_BY_ID.get(id)!.text}
+                {catalog.questionById.get(id)!.text}
               </li>
             ))}
           </ul>

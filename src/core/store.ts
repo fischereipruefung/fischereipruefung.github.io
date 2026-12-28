@@ -1,17 +1,34 @@
-import { AREAS, QUESTION_BY_ID, type AreaId } from "@/data/catalog";
+import {
+  areaIds,
+  CATALOGS,
+  findCatalog,
+  getCatalog,
+  type Catalog,
+  type CatalogId,
+} from "@/data/catalog";
 import { PAIR_BY_ID } from "@/data/pairs";
 import { SPECIES_BY_ID } from "@/data/species";
 import { emptyDeck, type Deck } from "./deck";
 import type { Exam, ExamResult } from "./exam";
 import type { Tallies } from "./stats";
 
-export const STORAGE_KEY = "fischereipruefung";
 const APP = "fischereipruefung";
-const VERSION = 1;
+const VERSION = 2;
 
+/** Merkt sich das gewählte Bundesland. */
+export const CHOICE_KEY = `${APP}-land`;
+
+/**
+ * Jedes Bundesland hat seinen eigenen Eintrag im localStorage. Der Schlüssel
+ * ohne Zusatz gehört NRW, weil es die App zuerst nur dafür gab.
+ */
+export const storageKey = (id: CatalogId) =>
+  id === "nw" ? APP : `${APP}-${id}`;
+
+/** Lernstand in einem Bundesland. */
 export interface AppState {
   /** Gewählte Sachgebiete der Lernkarten. */
-  areas: AreaId[];
+  areas: string[];
   questions: Deck;
   species: Deck;
   /** Fragen zu leicht verwechselbaren Arten. */
@@ -26,8 +43,8 @@ export interface AppState {
   results: ExamResult[];
 }
 
-export const initialState = (): AppState => ({
-  areas: AREAS.map((a) => a.id),
+export const initialState = (catalog: Catalog): AppState => ({
+  areas: areaIds(catalog),
   questions: emptyDeck(),
   species: emptyDeck(),
   pairs: emptyDeck(),
@@ -71,7 +88,7 @@ function readTallies(v: unknown, known: (id: string) => boolean): Tallies {
   return out;
 }
 
-function readExam(v: unknown): Exam | null {
+function readExam(v: unknown, known: (id: string) => boolean): Exam | null {
   if (!isObj(v) || !isCount(v.startedAt)) return null;
   const { ids, orders, answers } = v;
   if (!Array.isArray(ids) || !Array.isArray(orders) || !Array.isArray(answers))
@@ -81,13 +98,13 @@ function readExam(v: unknown): Exam | null {
     n > 0 &&
     orders.length === n &&
     answers.length === n &&
-    ids.every((id) => typeof id === "string" && QUESTION_BY_ID.has(id)) &&
+    ids.every((id) => typeof id === "string" && known(id)) &&
     orders.every((o) => Array.isArray(o) && [...o].sort().join() === "0,1,2") &&
     answers.every((a) => a === null || a === 0 || a === 1 || a === 2);
   return ok ? { startedAt: v.startedAt, ids, orders, answers } : null;
 }
 
-function readResults(v: unknown): ExamResult[] {
+function readResults(v: unknown, areas: string[]): ExamResult[] {
   if (!Array.isArray(v)) return [];
   return v.filter(
     (r): r is ExamResult =>
@@ -96,19 +113,19 @@ function readResults(v: unknown): ExamResult[] {
       isCount(r.right) &&
       typeof r.passed === "boolean" &&
       isObj(r.areas) &&
-      AREAS.every((a) => isCount((r.areas as Obj)[a.id])),
+      areas.every((id) => isCount((r.areas as Obj)[id])),
   );
 }
 
 /** Übernimmt nur, was die App kennt. Unlesbares fällt weg statt zu stören. */
-export function readState(v: unknown): AppState {
-  const s = initialState();
+export function readState(catalog: Catalog, v: unknown): AppState {
+  const s = initialState(catalog);
   if (!isObj(v)) return s;
-  const q = (id: string) => QUESTION_BY_ID.has(id);
+  const q = (id: string) => catalog.questionById.has(id);
   const f = (id: string) => SPECIES_BY_ID.has(id);
   if (Array.isArray(v.areas)) {
     const wanted = v.areas;
-    const areas = AREAS.map((a) => a.id).filter((id) => wanted.includes(id));
+    const areas = areaIds(catalog).filter((id) => wanted.includes(id));
     if (areas.length > 0) s.areas = areas;
   }
   s.questions = readDeck(v.questions, q);
@@ -117,35 +134,87 @@ export function readState(v: unknown): AppState {
   s.questionStats = readTallies(v.questionStats, q);
   s.speciesStats = readTallies(v.speciesStats, f);
   s.pairStats = readTallies(v.pairStats, (id) => PAIR_BY_ID.has(id));
-  s.exam = readExam(v.exam);
-  s.lastExam = readExam(v.lastExam);
-  s.results = readResults(v.results);
+  s.exam = readExam(v.exam, q);
+  s.lastExam = readExam(v.lastExam, q);
+  s.results = readResults(v.results, areaIds(catalog));
   return s;
 }
 
-export function loadState(storage: Pick<Storage, "getItem">): AppState {
+type Reader = Pick<Storage, "getItem">;
+
+export function loadState(storage: Reader, catalog: Catalog): AppState {
   try {
-    const raw = storage.getItem(STORAGE_KEY);
-    return raw ? readState(JSON.parse(raw)) : initialState();
+    const raw = storage.getItem(storageKey(catalog.id));
+    return raw ? readState(catalog, JSON.parse(raw)) : initialState(catalog);
   } catch {
-    return initialState();
+    return initialState(catalog);
   }
 }
 
-export const exportState = (state: AppState, now: Date) =>
+/**
+ * Zuletzt gewähltes Bundesland, `undefined` beim ersten Start. Wer schon einen
+ * Lernstand aus der Zeit vor der Auswahl hat, lernt für NRW.
+ */
+export function loadChoice(storage: Reader): Catalog | undefined {
+  try {
+    return (
+      findCatalog(storage.getItem(CHOICE_KEY)) ??
+      (storage.getItem(storageKey("nw")) ? getCatalog("nw") : undefined)
+    );
+  } catch {
+    return undefined;
+  }
+}
+
+/** Inhalt einer Sicherungsdatei: Lernstände und das gewählte Bundesland. */
+export interface Backup {
+  choice: CatalogId;
+  states: Partial<Record<CatalogId, AppState>>;
+}
+
+/** Lernstände aller Bundesländer, in denen es schon einen gibt. */
+export function collectBackup(
+  storage: Reader,
+  choice: CatalogId,
+  state: AppState,
+): Backup {
+  const states: Backup["states"] = {};
+  for (const c of CATALOGS) {
+    if (c.id === choice) states[c.id] = state;
+    else if (storage.getItem(storageKey(c.id)))
+      states[c.id] = loadState(storage, c);
+  }
+  return { choice, states };
+}
+
+export const exportBackup = (backup: Backup, now: Date) =>
   JSON.stringify(
-    { app: APP, version: VERSION, savedAt: now.toISOString(), state },
+    { app: APP, version: VERSION, savedAt: now.toISOString(), ...backup },
     null,
     1,
   );
 
 /** `null`, wenn die Datei keine lesbare Sicherung dieser App ist. */
-export function importState(text: string): AppState | null {
+export function importBackup(text: string): Backup | null {
   try {
     const v: unknown = JSON.parse(text);
-    return isObj(v) && v.app === APP && v.version === VERSION && isObj(v.state)
-      ? readState(v.state)
-      : null;
+    if (!isObj(v) || v.app !== APP) return null;
+    // Version 1 kannte nur NRW
+    if (v.version === 1 && isObj(v.state))
+      return {
+        choice: "nw",
+        states: { nw: readState(getCatalog("nw"), v.state) },
+      };
+    if (v.version !== VERSION || !isObj(v.states)) return null;
+    const saved = v.states;
+    const found = CATALOGS.filter((c) => isObj(saved[c.id]));
+    if (found.length === 0) return null;
+    return {
+      choice: (found.find((c) => c.id === v.choice) ?? found[0]).id,
+      states: Object.fromEntries(
+        found.map((c) => [c.id, readState(c, saved[c.id])]),
+      ),
+    };
   } catch {
     return null;
   }

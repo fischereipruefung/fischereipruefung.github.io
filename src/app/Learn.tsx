@@ -4,47 +4,51 @@ import { shuffle } from "@/core/random";
 import { addAnswer, percent } from "@/core/stats";
 import type { AppState } from "@/core/store";
 import {
-  AREAS,
+  areaIds,
+  areaName,
   labelOf,
-  QUESTIONS,
-  QUESTION_BY_ID,
-  type AreaId,
+  questionIds,
+  type Catalog,
 } from "@/data/catalog";
-import { Back, ChoiceCard, Waterline } from "./parts";
+import { Back, ChoiceCard, Picture, Waterline } from "./parts";
 import type { Store } from "./useStore";
 
-const idsOf = (areas: readonly AreaId[]) =>
-  QUESTIONS.filter((q) => areas.includes(q.area)).map((q) => q.id);
-
-export function LearnStart({ state, update }: Store) {
-  const toggle = (id: AreaId) =>
+export function LearnStart({ catalog, state, update }: Store) {
+  const everything = areaIds(catalog);
+  const toggle = (id: string) =>
     update((s) => {
       const areas = s.areas.includes(id)
         ? s.areas.filter((a) => a !== id)
-        : AREAS.map((a) => a.id).filter((a) => a === id || s.areas.includes(a));
+        : everything.filter((a) => a === id || s.areas.includes(a));
       return { ...s, areas };
     });
-  const all = state.areas.length === AREAS.length;
-  const progress = deckProgress(state.questions, idsOf(state.areas));
+  const all = state.areas.length === everything.length;
+  const progress = deckProgress(
+    state.questions,
+    questionIds(catalog, state.areas),
+  );
   const started = progress.done + progress.retry > 0;
   return (
     <>
       <h1>Lernkarten</h1>
+      <p className="muted">
+        {catalog.name}, {catalog.questions.length} Fragen
+      </p>
       <div className="row between">
         <h2>Sachgebiete</h2>
         <button
           type="button"
           className="link"
           onClick={() =>
-            update((s) => ({ ...s, areas: all ? [] : AREAS.map((a) => a.id) }))
+            update((s) => ({ ...s, areas: all ? [] : everything }))
           }
         >
           {all ? "Keins auswählen" : "Alle auswählen"}
         </button>
       </div>
       <ul className="areas">
-        {AREAS.map((a) => {
-          const p = deckProgress(state.questions, idsOf([a.id]));
+        {catalog.areas.map((a) => {
+          const p = deckProgress(state.questions, questionIds(catalog, [a.id]));
           return (
             <li key={a.id}>
               <label className="area">
@@ -86,17 +90,17 @@ interface Current {
   picked: number | null;
 }
 
-const draw = (s: AppState): Current | null => {
-  const id = nextCard(s.questions, idsOf(s.areas));
+const draw = (catalog: Catalog, s: AppState): Current | null => {
+  const id = nextCard(s.questions, questionIds(catalog, s.areas));
   return id ? { id, order: shuffle([0, 1, 2]), picked: null } : null;
 };
 
-export function LearnCards({ state, update }: Store) {
-  const [current, setCurrent] = useState(() => draw(state));
+export function LearnCards({ catalog, state, update }: Store) {
+  const [current, setCurrent] = useState(() => draw(catalog, state));
   const [session, setSession] = useState({ right: 0, wrong: 0 });
-  const ids = idsOf(state.areas);
+  const ids = questionIds(catalog, state.areas);
   const progress = deckProgress(state.questions, ids);
-  const q = current && QUESTION_BY_ID.get(current.id);
+  const q = current && catalog.questionById.get(current.id);
 
   if (!current || !q) {
     if (ids.length === 0)
@@ -120,7 +124,7 @@ export function LearnCards({ state, update }: Store) {
           onClick={() => {
             const questions = restart(state.questions, ids);
             update((s) => ({ ...s, questions: restart(s.questions, ids) }));
-            setCurrent(draw({ ...state, questions }));
+            setCurrent(draw(catalog, { ...state, questions }));
           }}
         >
           Neuen Durchgang starten
@@ -159,7 +163,7 @@ export function LearnCards({ state, update }: Store) {
         {progress.retry > 0 && `, ${progress.retry} zur Wiederholung`}
       </p>
       <ChoiceCard
-        topic={AREAS.find((a) => a.id === q.area)!.name}
+        topic={areaName(catalog, q.area)}
         label={labelOf(q.id)}
         question={q.text}
         options={current.order.map((i) => q.options[i])}
@@ -167,12 +171,14 @@ export function LearnCards({ state, update }: Store) {
         picked={current.picked}
         onPick={answer}
         after={<>{q.note && <p>{q.note}</p>}</>}
-      />
+      >
+        {q.image && <Picture id={q.image} />}
+      </ChoiceCard>
       {current.picked !== null && (
         <button
           type="button"
           className="button primary sticky"
-          onClick={() => setCurrent(draw(state))}
+          onClick={() => setCurrent(draw(catalog, state))}
         >
           Nächste Frage
         </button>

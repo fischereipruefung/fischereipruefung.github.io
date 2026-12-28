@@ -1,0 +1,5871 @@
+[
+ {
+  "id": "AFk1",
+  "area": "AFk",
+  "text": "Anhand welches Merkmals kann das Geschlecht der Äsche bestimmt werden?",
+  "options": [
+   "An der Färbung des Schuppenkleids.",
+   "An der Anzahl der Schuppenreihen.",
+   "An der Größe und Form der Rückenflosse (Fahne)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk2",
+  "area": "AFk",
+  "text": "In welchen Gewässern können vor allem im Hoch- und Spätsommer Fischsterben auf Grund von Sauerstoffmangel auftreten?",
+  "options": [
+   "In mäßig Nährstoffreichen (mesotrophen), tiefen, stehenden Gewässern.",
+   "In rauschenden, nährstoffarmen (oligotrophen), Fließgewässern.",
+   "In nährstoffreichen (eutrophen), meist flachen, stehenden Gewässern."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk3",
+  "area": "AFk",
+  "text": "Wann ist die prozentuale Gewichtszunahme bzw. das Wachstum von Fischen am größten?",
+  "options": [
+   "Im Alter.",
+   "Im Jungfischstadium.",
+   "Die prozentuale Gewichtszunahme bzw. das Wachstum ist in allen Altersstadien gleich."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk4",
+  "area": "AFk",
+  "text": "Warum haben die meisten Fische in der Regel eine helle Unterseite und eine dunkel gefärbte Oberseite?",
+  "options": [
+   "Zur Tarnung.",
+   "Zur gegenseitigen Arterkennung.",
+   "Die dunkle Fläche kann Sonnenlicht und damit Wärme besser aufnehmen, was für die wechselwarmen Fische von Vorteil ist."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk5",
+  "area": "AFk",
+  "text": "Warum können Baustellenabwässer (Zement-, Beton- und Baukalkwässer) für Fische gefährlich sein?",
+  "options": [
+   "Weil sie je nach Konzentration ätzend wirken, wodurch die Kiemen und die Schleimhaut des Fisches stark geschädigt werden können.",
+   "Die Trübung des Wassers führt zu einer Beeinträchtigung der Wasserpflanzen, die daraufhin sterben können.",
+   "Sie härten im Gewässer aus und erschweren die Bewegung von Fischen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk6",
+  "area": "AFk",
+  "text": "Warum werden Fische als wechselwarme Tiere bezeichnet?",
+  "options": [
+   "Weil sie ihre Körpertemperatur unabhängig von der Wassertemperatur wechseln können.",
+   "Weil ihre Körpertemperatur in den verschiedenen Altersstufen wechselt.",
+   "Weil sich ihre Körpertemperatur der jeweiligen Wassertemperatur angleicht."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk7",
+  "area": "AFk",
+  "text": "Was geschieht, wenn ein Fisch Schuppen verliert?",
+  "options": [
+   "Der Fisch bleibt im verletzten Bereich bis ans Lebensende schuppenlos.",
+   "Der Fisch ist nach Verlust mehrerer Schuppen nicht mehr überlebensfähig.",
+   "Der Fisch bildet neue Schuppen (Ersatzschuppen) aus."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk8",
+  "area": "AFk",
+  "text": "Was lässt auf einen Ausbruch der Krebspest schließen?",
+  "options": [
+   "Vollständiges Sterben der heimischen Krebse in einem Gewässer.",
+   "Vollständiges Sterben aller Krebsarten in einem Gewässer",
+   "Vollständiges Sterben der Kleinkrebse in einem Gewässer"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk9",
+  "area": "AFk",
+  "text": "Was lässt sich anhand der Körperform des Fisches erkennen?",
+  "options": [
+   "Der bevorzugte Lebensraum des Fisches und sein Ernährungszustand.",
+   "Das Alter des Fisches und sein bevorzugtes Futter.",
+   "Immer das Geschlecht des Fisches."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk10",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff \"Blankaale\"?",
+  "options": [
+   "Ausgewachsene Aale im Fressstadium.",
+   "Die an der Küste ankommenden durchsichtigen Jungaale.",
+   "Zum Laichen abwandernde Aale."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk11",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff \"Gelbaale\"?",
+  "options": [
+   "Die an der Küste ankommenden durchsichtigen Jungaale.",
+   "Ausgewachsene Aale im Fressstadium.",
+   "Zum Laichen abwandernde Aale."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk12",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff \"Glasaale\"?",
+  "options": [
+   "Die Larven des Aals während der Drift mit dem Golfstrom.",
+   "Zum Laichen abwandernde Aale.",
+   "Die an der Küste ankommenden durchsichtigen Jungaale."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk13",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff \"Gründeln\"?",
+  "options": [
+   "Nahrungssuche und -aufnahme vom Gewässergrund.",
+   "Schwarmbildung am Gewässergrund zum Schutz vor Fressfeinden",
+   "Ablegen des Laichs am Gewässergrund"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk14",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff \"Weidenblattlarve\"?",
+  "options": [
+   "Ausgewachsene Aale im Fressstadium.",
+   "Die Larven des Aals während der Drift mit dem Golfstrom.",
+   "Die an der Küste ankommenden durchsichtigen Jungaale."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk15",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Laichausschlag?",
+  "options": [
+   "Ein harter, weißlicher, körniger Ausschlag auf der Oberhaut des Fisches während der Laichzeit.",
+   "Einen mit einem Parasiten befallenen Rogen.",
+   "Eine Fischkrankheit."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk16",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Laichgrube?",
+  "options": [
+   "Eine natürliche Vertiefung des Gewässers, in der die Laichablage stattfindet.",
+   "Eine vom Fisch angelegte Vertiefung im Gewässergrund zur Laichablage.",
+   "Einen Ort im Gewässer, an dem alle Fische einer Art ablaichen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk17",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Laichhaken?",
+  "options": [
+   "Das Schlagen einer Laichgrube.",
+   "Eine hakenartige Ausbildung des Unterkiefers bei Milchnern der Salmoniden.",
+   "Eine hakenartige Ausbildung des Unterkiefers bei Milchnern großer Karpfenartiger."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk18",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Laichnester?",
+  "options": [
+   "Laichnester sind von Fischen selbst oder vom Menschen angelegte (sogenannte Laichhilfen) Nester zur Eiablage.",
+   "Von Natur aus vorhandene Laichplätze.",
+   "Einen Ort im Gewässer, an dem alle Fische einer Art ablaichen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk19",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Milchner?",
+  "options": [
+   "Noch nicht geschlechtsreife Fische.",
+   "Das geschlechtsreife Männchen.",
+   "Das geschlechtsreife Weibchen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk20",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Rogen?",
+  "options": [
+   "Eine Wasserpflanzenart.",
+   "Die Geschlechtsprodukte des männlichen Fisches.",
+   "Die Geschlechtsprodukte des weiblichen Fisches."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk21",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Rogner?",
+  "options": [
+   "Generell geschlechtsreife Fische.",
+   "Das geschlechtsreife Weibchen.",
+   "Das geschlechtsreife Männchen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk22",
+  "area": "AFk",
+  "text": "Was versteht man unter dem Begriff Wanderfischarten?",
+  "options": [
+   "Fischarten, die weite Wege zu ihren Laichplätzen zurücklegen.",
+   "Bewegungsfreudige Fischarten bei der Nahrungssuche.",
+   "Fischarten, die permanent im Gewässer umherwandern."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk23",
+  "area": "AFk",
+  "text": "Welche allgemeine Regel trifft auf die Färbung von Leber und Niere bei gesunden Fischen zu?",
+  "options": [
+   "Die Leber ist rosafarben, die Niere bläulich gefärbt.",
+   "Die Leber ist rötlich-bräunlich, die Niere dunkelrot gefärbt.",
+   "Die Leber ist weißlich, die Niere gelb gefärbt."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk24",
+  "area": "AFk",
+  "text": "Welche allgemeine Regel trifft auf die Geschlechtsreife der meisten Fischarten zu?",
+  "options": [
+   "Rogner und Milchner werden zeitgleich laichreif.",
+   "Milchner werden früher laichreif als Rogner.",
+   "Rogner werden früher laichreif als Milchner."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk25",
+  "area": "AFk",
+  "text": "Welche Art der Tarnung können Fische nutzen?",
+  "options": [
+   "Sie tarnen sich durch eine Verringerung der Flossenbewegungen.",
+   "Sie tarnen sich durch eine Verringerung der Atembewegung.",
+   "Sie tarnen sich durch eine standortbezogene Farbänderung und Anpassung an den Gewässeruntergrund und die Umgebung."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk26",
+  "area": "AFk",
+  "text": "Welche Art von Strahlen können Flossen haben?",
+  "options": [
+   "Gefächerte und ungefächerte Strahlen.",
+   "Dicke und dünne Strahlen.",
+   "Hartstrahlen (Stachelstrahlen) und Weichstrahlen (Gliederstrahlen)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk27",
+  "area": "AFk",
+  "text": "Welche Aufgabe haben die Brustflossen?",
+  "options": [
+   "Steuerung",
+   "Beschleunigung",
+   "Stabilisation"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk28",
+  "area": "AFk",
+  "text": "Welche Aufgabe hat die Rückenflosse?",
+  "options": [
+   "Steuerung",
+   "Beschleunigung",
+   "Stabilisierung der Körperhaltung."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk29",
+  "area": "AFk",
+  "text": "Welche Aufgabe hat die Schwanzflosse?",
+  "options": [
+   "Fortbewegung",
+   "Steuerung",
+   "Stabilisation"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk30",
+  "area": "AFk",
+  "text": "Welche Auswirkung hat ein rascher Aufstieg auf die Schwimmblase des Fisches?",
+  "options": [
+   "Es sind keine Auswirkungen zu erwarten.",
+   "Sie dehnt sich aus, wenn kein Druckausgleich möglich ist.",
+   "Sie zieht sich zusammen, wenn kein Druckausgleich möglich ist."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk31",
+  "area": "AFk",
+  "text": "Welche Bezahnung hat der Wels (Waller)?",
+  "options": [
+   "Hechelzähne",
+   "Hundszähne",
+   "Schlundzähne"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk32",
+  "area": "AFk",
+  "text": "Welche Bezahnung trifft auf den Zander zu?",
+  "options": [
+   "Schlundzähne",
+   "Hundszähne",
+   "Hechelzähne"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk33",
+  "area": "AFk",
+  "text": "Welche Bezahnung trifft auf Karpfenartige zu?",
+  "options": [
+   "Bezahnter Kiefer mit Hundszähnen.",
+   "Unbezahnter Kiefer, ausschließlich Schlundzähne",
+   "Bezahnter Kiefer mit Hechelzähnen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk34",
+  "area": "AFk",
+  "text": "Welche der genannten Krebsarten sind nach Deutschland eingeschleppt worden und Überträger der Krebspest?",
+  "options": [
+   "Kamberkrebs und Signalkrebs.",
+   "Dohlenkrebs und Asiatische Strandkrabbe.",
+   "Edelkrebs und Steinkrebs."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk35",
+  "area": "AFk",
+  "text": "Welche der genannten Muschelarten sind bei ihrer Fortpflanzung auf Wirtsfische angewiesen?",
+  "options": [
+   "Kugel-, Zebra- und Erbsenmuscheln",
+   "Bach-, Fluss- und Teichmuscheln.",
+   "Mies-, Herz- und Sandklaffmuscheln"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk36",
+  "area": "AFk",
+  "text": "Welche Eigenschaft zeichnet das Wachstum der Fische aus?",
+  "options": [
+   "Fische wachsen jährlich um fünf Prozent ihrer Gesamtgröße.",
+   "Laichfähige Fische wachsen schneller als Jungfische.",
+   "Fische wachsen lebenslang, je nach Art im Alter allerdings verlangsamt."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk37",
+  "area": "AFk",
+  "text": "Welche eingewanderte Zehnfußkrebsart unternimmt Massenwanderungen in Fließgewässern?",
+  "options": [
+   "Der Kamberkrebs.",
+   "Die Wollhandkrabbe.",
+   "Die Asiatische Strandkrabbe."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk38",
+  "area": "AFk",
+  "text": "Welche Erkrankung bedroht die Bestände der heimischen Flusskrebsbestände in besonderem Maße?",
+  "options": [
+   "Die Edelkrebsgrippe.",
+   "Die Krillseuche.",
+   "Die Krebspest."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk39",
+  "area": "AFk",
+  "text": "Welche Faktoren können bakterielle Infektionen bei Fischen begünstigen?",
+  "options": [
+   "Starker Lichteinfall in das Gewässer.",
+   "Starker Sauerstoffeintrag in das Gewässer.",
+   "Starke organische Belastung des Gewässers."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk40",
+  "area": "AFk",
+  "text": "Welche Fischart besitzt während der Laichzeit giftigen Rogen?",
+  "options": [
+   "Barbe",
+   "Hasel",
+   "Nase"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk41",
+  "area": "AFk",
+  "text": "Welche Fischart ist schuppenlos?",
+  "options": [
+   "Wels (Waller)",
+   "Quappe",
+   "Aal"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk42",
+  "area": "AFk",
+  "text": "Welche Fischart wandert zum Laichen vom Süßwasser ins Meer (katadrom)?",
+  "options": [
+   "Barbe, Nase, Quappe",
+   "Europäischer Aal",
+   "Atlantischer Lachs, Maifisch, Flussneunauge"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk43",
+  "area": "AFk",
+  "text": "Welche Fischarten besitzen eine sogenannte Fettflosse?",
+  "options": [
+   "Alle in Deutschland heimischen Karpfenartigen.",
+   "Alle in Deutschland heimischen Forellenartigen (Salmoniden).",
+   "Alle in Deutschland heimischen Barschartigen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk44",
+  "area": "AFk",
+  "text": "Welche Fischarten besitzen eine stachelstrahlige Rückenflosse?",
+  "options": [
+   "Alle in Deutschland heimischen Barschartigen (Perciden).",
+   "Alle in Deutschland heimischen Karpfenartigen.",
+   "Alle in Deutschland heimischen Forellenartigen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk45",
+  "area": "AFk",
+  "text": "Welche Fischarten besitzen keinen Magen?",
+  "options": [
+   "Barschartige (Perciden)",
+   "Forellenartige (Salmoniden)",
+   "Karpfenartige (Cypriniden)"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk46",
+  "area": "AFk",
+  "text": "Welche Fischarten bewachen ihre Eier?",
+  "options": [
+   "Zander, Wels (Waller), Dreistachliger Stichling",
+   "Rotauge (Plötze), Rotfeder, Hasel",
+   "Karpfen, Hecht, Aal"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk47",
+  "area": "AFk",
+  "text": "Welche Fischarten bilden eine Ausnahme von der allgemeinen Regel der rötlich-bräunlichen Leberfärbung?",
+  "options": [
+   "Aal, Wels, Rapfen",
+   "Zander, Dreichstachliger Stichling, Kaulbarsch",
+   "Hecht, Quappe, Dorsch"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk48",
+  "area": "AFk",
+  "text": "Welche Fischarten gehören zu den Dorschartigen?",
+  "options": [
+   "Zander, Flussbarsch, Kaulbarsch",
+   "Quappe (Rutte, Trüsche), Köhler, Wittling",
+   "Schmerle, Schlammpeitzger, Steinbeißer"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk49",
+  "area": "AFk",
+  "text": "Welche Fischarten gehören zu den Karpfenartigen (Cypriniden)?",
+  "options": [
+   "Hecht, Wels, Aal",
+   "Strömer, Moderlieschen, Bitterling",
+   "Zander, Flussbarsch, Kaulbarsch"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk50",
+  "area": "AFk",
+  "text": "Welche Fischarten gehören zu den Schmerlenartigen (Cobitiden)?",
+  "options": [
+   "Strömer, Moderlieschen, Bitterling",
+   "Schlammpeitzger und Steinbeißer.",
+   "Zander, Flussbarsch, Kaulbarsch"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk51",
+  "area": "AFk",
+  "text": "Welche Fischarten haben eine flache Körperform?",
+  "options": [
+   "Barschartige",
+   "Plattfische",
+   "Forellenartige"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk52",
+  "area": "AFk",
+  "text": "Welche Fischarten haben eine hochrückige Körperform?",
+  "options": [
+   "Generell Fischarten, die in starker Strömung leben oder Langstreckenschwimmer sind.",
+   "Generell Friedfischarten, die in langsam fließenden oder stehenden Gewässern leben.",
+   "Generell Fischarten aus der Familie der Forellenartigen (Salmoniden)."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk53",
+  "area": "AFk",
+  "text": "Welche Fischarten haben eine Spindel- oder Torpedokörperform?",
+  "options": [
+   "Generell Fischarten, die in Stillgewässern vorkommen.",
+   "Generell Fischarten aus der Familie der Karpfenartigen (Cypriniden).",
+   "Generell Fischarten, die in starker Strömung leben oder Langstreckenschwimmer sind."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk54",
+  "area": "AFk",
+  "text": "Welche Fischarten haben Kammschuppen?",
+  "options": [
+   "Flussbarsch, Kaulbarsch, Zander",
+   "Aal, Hecht, Rapfen",
+   "Nase, Barbe, Hasel"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk55",
+  "area": "AFk",
+  "text": "Welche Fischarten haben Rundschuppen?",
+  "options": [
+   "Zander, Flussbarsch, Kaulbarsch",
+   "Wels, Aal, Sonnenbarsch",
+   "Rotauge, Brasse (Brachsen, Blei), Hecht"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk56",
+  "area": "AFk",
+  "text": "Welche Fischarten haben Schmelzschuppen?",
+  "options": [
+   "Störartige",
+   "Karpfenartige",
+   "Barschartige"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk57",
+  "area": "AFk",
+  "text": "Welche Fischarten in einem stehenden Gewässer werden eher im Freiwasser gefangen?",
+  "options": [
+   "Karpfenartige",
+   "Maränenartige",
+   "Aale"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk58",
+  "area": "AFk",
+  "text": "Welche Fischarten sind Freiwasserlaicher?",
+  "options": [
+   "Hecht, Karpfen, Rotfeder",
+   "Felchen, Hering, Dorsch",
+   "Lachs, Bachforelle, Bachneunauge"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk59",
+  "area": "AFk",
+  "text": "Welche Fischarten sind Kieslaicher (Interstitiallaicher)?",
+  "options": [
+   "Lachs, Bachforelle, Bachneunauge",
+   "Rotfeder, Brasse (Blei), Dreichstachliger Stichling",
+   "Hecht, Karpfen, Aal"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk60",
+  "area": "AFk",
+  "text": "Welche Fischarten sind Krautlaicher?",
+  "options": [
+   "Hecht, Karpfen, Rotfeder",
+   "Aal, Barbe, Nase",
+   "Lachs, Bachforelle, Bachneunauge"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk61",
+  "area": "AFk",
+  "text": "Welche Fischarten sind zur Darmatmung fähig?",
+  "options": [
+   "Steinbeißer und Schlammpeitzger.",
+   "Rapfen und Hecht.",
+   "Wels und Aal."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk62",
+  "area": "AFk",
+  "text": "Welche Fischarten sind zur Hautatmung fähig?",
+  "options": [
+   "Hautatmung kommt bei allen Fischarten aller Altersstadien vor.",
+   "Hautatmung kommt vorwiegend bei Fischbrut vor. Aber auch der Europäische Aal ist eine Zeit lang zur Hautatmung fähig.",
+   "Hautatmung kommt vorwiegend bei laichfähigen Fischen vor."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk63",
+  "area": "AFk",
+  "text": "Welche Fischarten wandern zum Laichen vom Meer ins Süßwasser (anadrom)?",
+  "options": [
+   "Europäischer Aal, Dorsch, Nase",
+   "Barbe, Nase, Quappe",
+   "Atlantischer Lachs, Maifisch, Flussneunauge"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk64",
+  "area": "AFk",
+  "text": "Welche Fischarten wandern zum Laichen weite Wege innerhalb der Fließgewässer (potamodrom)?",
+  "options": [
+   "Europäischer Aal, Dorsch, Rotauge",
+   "Barbe, Nase, Quappe",
+   "Atlantischer Lachs, Maifisch, Flussneunauge"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk65",
+  "area": "AFk",
+  "text": "Welche Fischfamilien sind überwiegend Sommerlaicher?",
+  "options": [
+   "Karpfenartige (Cypriniden)",
+   "Barschartige (Perciden)",
+   "Lachsartige (Salmoniden)"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk66",
+  "area": "AFk",
+  "text": "Welche Fischfamilien sind überwiegend Winterlaicher?",
+  "options": [
+   "Karpfenartige (Cypriniden)",
+   "Barschartige (Perciden)",
+   "Lachsartige (Salmoniden)"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk67",
+  "area": "AFk",
+  "text": "Welche Flossenarten werden unterschieden?",
+  "options": [
+   "Große und kleine Flossen.",
+   "Paarige und unpaarige Flossen.",
+   "bewegliche und unbewegliche Flossen"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk68",
+  "area": "AFk",
+  "text": "Welche Folgen kann durch Lehm und Ton stark eingetrübtes Wasser für Fische haben?",
+  "options": [
+   "Die Sicht der Fische wird beeinträchtigt, so dass diese keine Nahrung mehr finden und sterben.",
+   "Die Kiemenfunktion des Fisches kann durch die Trübstoffe beeinträchtigt werden.",
+   "Der Geruchsinn der Fische wird dermaßen beeinträchtigt, dass diese ihre Laichplätze nicht mehr finden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk69",
+  "area": "AFk",
+  "text": "Welche Funktion haben Barteln?",
+  "options": [
+   "Die Barteln dienen als Ferntastsinn.",
+   "Die Barteln nehmen Strömungs- und Wasserdruckreize wahr.",
+   "Die Barteln sind Geschmacks- und Tastorgane."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk70",
+  "area": "AFk",
+  "text": "Welche Funktion haben die Kiemen des Fisches?",
+  "options": [
+   "Über die Kiemen wird Nahrung aufgenommen.",
+   "Über die Kiemen erfolgt der Gasaustausch, also die Aufnahme von Sauerstoff und die Abgabe von Kohlendioxid.",
+   "Über die Kiemen nehmen Fische Gerüche wahr."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk71",
+  "area": "AFk",
+  "text": "Welche Funktion hat das Blut bei Fischen?",
+  "options": [
+   "Transport von Stickstoff und Phosphor.",
+   "Transport von Sauerstoff und Kohlendioxid.",
+   "Wärmeverteilung im Körper"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk72",
+  "area": "AFk",
+  "text": "Welche Funktion hat das Seitenlinienorgan (Ferntastsinn)?",
+  "options": [
+   "Das Seitenlinienorgan nimmt Strömungs- und Wasserdruckreize auf.",
+   "Das Seitenlinienorgan dient als Geschmacks- und Tastorgan.",
+   "Das Seitenlinienorgan dient als Gehör."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk73",
+  "area": "AFk",
+  "text": "Welche Funktion hat der Dottersack bei Fischen?",
+  "options": [
+   "Er dient der Fischlarve nach dem Schlüpfen bis zur Fressfähigkeit zu ihrer Ernährung.",
+   "Er ist lediglich ein evolutionäres, funktionsloses Merkmal (Rudiment).",
+   "Er verhindert, dass die Fischlarve von der Strömung fortgeschwemmt wird."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk74",
+  "area": "AFk",
+  "text": "Welche Funktion hat die Darmatmung?",
+  "options": [
+   "Die Darmatmung ermöglicht es, einen Sauerstoffmangel und das Trockenfallen von Gewässern zeitweilig zu überstehen.",
+   "Die Darmatmung ermöglicht es, Gas aus der Schwimmblase zu entlassen.",
+   "Die Darmatmung unterstützt den Verdauungsprozess bei Karpfenartigen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk75",
+  "area": "AFk",
+  "text": "Welche Funktion hat die Schleimhaut bei Fischen?",
+  "options": [
+   "Sie hat keinerlei Funktion.",
+   "Sie schützt den Fisch gegen äußere Einflüsse wie Krankheitserreger und Parasiten und vermindert den Reibungswiderstand.",
+   "Sie sondert ein Sekret ab und dient als Abwehrschutz vor Fressfeinden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk76",
+  "area": "AFk",
+  "text": "Welche Gefahr droht dem Angler durch das Hechtmaul?",
+  "options": [
+   "Eine Verletzung durch Fangzähne.",
+   "Eine Verletzung durch das giftige Blut des Hechtes.",
+   "Es droht keinerlei Gefahr."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk77",
+  "area": "AFk",
+  "text": "Welche Hauptfunktion hat die Schwimmblase eines Fisches?",
+  "options": [
+   "Sie dient in erster Linie dem Gehör.",
+   "Urinausscheidung.",
+   "Gewichts- und Druckausgleich für die Steuerung der Körperlage im Wasser."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk78",
+  "area": "AFk",
+  "text": "Welche karpfenartigen Fische leben im Alter i.d.R. räuberisch?",
+  "options": [
+   "Nase und Schleie.",
+   "Hecht und Zander.",
+   "Rapfen (Schied) und Döbel (Aitel)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk79",
+  "area": "AFk",
+  "text": "Welche Krankheitsmerkmale lassen auf die Schwarzfleckenkrankheit schließen?",
+  "options": [
+   "Schwarz pigmentierte Flecken in der Fischhaut und auf den Flossen.",
+   "Weiße, lose Pünktchen auf der Haut.",
+   "Großflächige Verfärbungen der Fischhaut."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk80",
+  "area": "AFk",
+  "text": "Welche Krankheitsmerkmale lassen auf eine mögliche Furunkuloseerkrankung bei Fischen schließen?",
+  "options": [
+   "Weiße pelzige Verdickungen der Haut.",
+   "Geschwüre unter der Haut.",
+   "Ein aufgedunsener Bauch."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk81",
+  "area": "AFk",
+  "text": "Welche Krankheitsmerkmale lassen auf eine mögliche Koi- Herpesvirus-Infektion (KHV) bei Karpfen schließen?",
+  "options": [
+   "Ein aufgedunsener Bauch, hervorquellende Augen und großflächige Entzündungen auf der Haut.",
+   "Rötliche bis gelbliche, fleckige Verfärbungen auf den Kiemen sowie eingesunkene Augen.",
+   "Deformierter Körper und Kopf, Fische können nur noch in Drehbewegungen schwimmen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk82",
+  "area": "AFk",
+  "text": "Welche Maulstellung haben Fische, die Nahrung überwiegend im Freiwasser aufnehmen?",
+  "options": [
+   "Oberständiges Maul",
+   "Endständiges Maul.",
+   "Unterständiges Maul."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk83",
+  "area": "AFk",
+  "text": "Welche Maulstellung haben Fische, die Nahrung überwiegend vom Grund aufnehmen?",
+  "options": [
+   "Unterständiges Maul.",
+   "Endständiges Maul.",
+   "Oberständiges Maul"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk84",
+  "area": "AFk",
+  "text": "Welche Maulstellung haben Fische, die Nahrung überwiegend von der Wasseroberfläche aufnehmen?",
+  "options": [
+   "Oberständiges Maul.",
+   "Endständiges Maul.",
+   "Unterständiges Maul."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk85",
+  "area": "AFk",
+  "text": "Welche Muschelarten sind in Deutschland nicht heimisch?",
+  "options": [
+   "Körbchenmuschel, Zebra- oder Dreikantmuschel, Quaggamuschel.",
+   "Bach-, Fluss- und Teichmuscheln.",
+   "Mies-, Herz- und Sandklaffmuscheln"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk86",
+  "area": "AFk",
+  "text": "Welche Nahrung wird beim Gründeln von Fischen gefressen?",
+  "options": [
+   "Fische (Prädation).",
+   "Muscheln, Krebse und andere bodenbewohnende wirbellose Tiere.",
+   "Insekten und Anflugnahrung."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk87",
+  "area": "AFk",
+  "text": "Welche Rückschlüsse lassen sich bei einem Fischsterben aus abgespreizten Kiemendeckeln und weit aufstehendem Maul der verendeten Fische ziehen?",
+  "options": [
+   "Auf eine Pilzerkrankung als Ursache.",
+   "Auf Nahrungsmangel als Ursache.",
+   "Auf akuten Sauerstoffmangel als Ursache."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk88",
+  "area": "AFk",
+  "text": "Welche wichtige biologische Funktion erfüllen Muscheln?",
+  "options": [
+   "Aufgrund ihrer Eigenschaft, sich im Gewässergrund zu vergraben, durchlüften sie das Substrat.",
+   "Aufgrund ihrer Eigenschaft, Kalk in ihren Schalen einzulagern, entkalken sie das Wasser.",
+   "Aufgrund ihrer Eigenschaft als Filtrierer tragen sie zur Gewässerreinigung bei."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk89",
+  "area": "AFk",
+  "text": "Welche Witterungsverhältnisse begünstigen ein Fischsterben infolge von Sauerstoffmangel in stark verkrauteten Stillgewässern?",
+  "options": [
+   "Starkregen und kalte Tage.",
+   "Windstille und warme Nächte.",
+   "Windböen und kalte Nächte."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk90",
+  "area": "AFk",
+  "text": "Welches arttypische Verhalten ist bei Hechten bei der Nahrungssuche bzw. -aufnahme charakteristisch?",
+  "options": [
+   "Er lauert seiner Beute auf.",
+   "Er gründelt am Grund des Gewässers.",
+   "Er nimmt ausschließlich Beute im Oberflächenwasser auf."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk91",
+  "area": "AFk",
+  "text": "Welches Merkmal dient der Unterscheidung von Karauschen und Karpfen?",
+  "options": [
+   "Karauschen haben keine Barteln, Karpfen haben vier Barteln.",
+   "Die Färbung des Schuppenkleids.",
+   "Die Anzahl der Schuppenreihen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk92",
+  "area": "AFk",
+  "text": "Welches Merkmal dient der Unterscheidung von Schwarzmeergrundeln und Koppen (Mühlkoppe oder Groppe)?",
+  "options": [
+   "Die zusammengewachsenen Bauchflossen der Schwarzmeergrundeln.",
+   "Die Färbung des Schuppenkleids.",
+   "Die Körpergröße."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk93",
+  "area": "AFk",
+  "text": "Welches Merkmal kann zur Altersbestimmung von Fischen genutzt werden?",
+  "options": [
+   "Anzahl der Ringe auf Schuppen",
+   "Anzahl der Gliederstrahlen der Rückenflosse.",
+   "Anzahl der Schuppen entlang der Seitlinie einer Körperflanke."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk94",
+  "area": "AFk",
+  "text": "Welches Verhalten eines Fisches kann ein Anzeichen für eine Erkrankung sein?",
+  "options": [
+   "Der Fisch flieht bei Störung sofort.",
+   "Der Fisch führt ohne Anlass fluchtartige Bewegungen aus.",
+   "Der Fisch ist apathisch und zeigt kein Fluchtverhalten."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk95",
+  "area": "AFk",
+  "text": "Welches Verhalten kann bei Fischen ein Zeichen für akuten Sauerstoffmangel im Gewässer sein?",
+  "options": [
+   "Die Fische finden sich im Freiwasser zu Schwärmen zusammen.",
+   "Die Fische schnappen direkt an der Oberfläche nach Luft.",
+   "Die Fische lassen sich zu Boden sinken und gründeln."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk96",
+  "area": "AFk",
+  "text": "Wie ändert sich der Sauerstoffbedarf der Fische bei steigender Temperatur?",
+  "options": [
+   "Er verringert sich.",
+   "Er ist temperaturunabhängig.",
+   "Er steigt an."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk97",
+  "area": "AFk",
+  "text": "Wie erfolgt die standortbezogene Färbung der Fische?",
+  "options": [
+   "Über Seitenlinien, Flossen und Schwimmblase.",
+   "Über Augen, Gehirn und Nerven.",
+   "Über Kiemen, Nasenriechgruben und inneres Gehörorgan."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk98",
+  "area": "AFk",
+  "text": "Wie gut kann ein Fisch aus dem Wasser heraussehen?",
+  "options": [
+   "Fische nehmen nur sich bewegende Objekte außerhalb des Wassers wahr.",
+   "Objekte außerhalb des Wasserkörpers entziehen sich der Wahrnehmung von Fischen.",
+   "Ein Fisch kann Objekte außerhalb des Wassers, zum Beispiel am Ufer, wahrnehmen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk99",
+  "area": "AFk",
+  "text": "Wie können Angler dazu beitragen, Fischkrankheiten auf andere Fischbestände zu übertragen?",
+  "options": [
+   "Durch am Wasser liegengelassenen Müll (der schließlich ins Gewässer gelangt)",
+   "Durch Zurücksetzen von erschöpften Fischen nach dem Drill.",
+   "Durch die Verbringung von Wasser, mitgebrachte erkrankte (auch symptomlos infizierte) Köderfische oder Teile von Köderfischen sowie nicht desinfizierte Angelausrüstung und Kleidung."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk100",
+  "area": "AFk",
+  "text": "Wie können heimische Krebsbestände im Gewässer am besten geschützt werden?",
+  "options": [
+   "Durch Verhinderung der weiteren Verbreitung invasiver, nicht heimischer Krebsarten und durch Desinfektion der Ausrüstung und Kleidung zur Vermeidung der Übertragung von Krankheitserregern.",
+   "Durch ständige Gabe von Antibiotika in das befallene Gewässer",
+   "Durch ständigen Besatz mit Zuchtkrebsen aus der Aquakultur."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk101",
+  "area": "AFk",
+  "text": "Wie werden die verschiedenen Maulstellungen genannt?",
+  "options": [
+   "Ober-, unter- und endständiges Maul.",
+   "Langgezogenes, plattes und kurzes Maul.",
+   "Geschwungenes, gekrümmtes und gerades Maul."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk102",
+  "area": "AFk",
+  "text": "Wie werden junge abwandernde Atlantische Lachse und Meerforellen bezeichnet?",
+  "options": [
+   "Smolts",
+   "Parrs",
+   "Cypriniden"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk103",
+  "area": "AFk",
+  "text": "Wo befinden sich beim Fisch die Nieren?",
+  "options": [
+   "In der Kehlgegend.",
+   "Unter der Wirbelsäule innerhalb der Leibeshöhle vom Kopfansatz bis auf Höhe des Afters.",
+   "Direkt unter der Bauchdecke in der Nähe des Darmausgangs."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk104",
+  "area": "AFk",
+  "text": "Wo befindet sich beim Fisch das Herz?",
+  "options": [
+   "Unterhalb der Rückenflosse.",
+   "Kehlständig unterhalb der Kiemenhöhlen.",
+   "Zwischen Bauch- und Brustflossen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk105",
+  "area": "AFk",
+  "text": "Wo befindet sich beim Fisch die Gallenblase?",
+  "options": [
+   "An der Leber.",
+   "An der Schwimmblase.",
+   "An der Niere."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk106",
+  "area": "AFk",
+  "text": "Wo befindet sich das Seitenlinienorgan (Ferntastsinn)?",
+  "options": [
+   "Entlang der Bauchkante.",
+   "An der Schwanzwurzel.",
+   "Insbesondere an beiden Körperflanken, jedoch auch im Kopfbereich (Kopfporen) des Fisches."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk107",
+  "area": "AFk",
+  "text": "Wo laicht der Europäische Aal?",
+  "options": [
+   "Im Mittelmeerraum.",
+   "In der Sargassosee.",
+   "In geeigneten Binnengewässern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk108",
+  "area": "AFk",
+  "text": "Wo laicht der Hecht?",
+  "options": [
+   "An flachen und verkrauteten Uferstellen in stehenden Gewässern oder in Überflutungsbereichen.",
+   "Im Freiwasser.",
+   "In den Tiefenzonen stehender Gewässer."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk109",
+  "area": "AFk",
+  "text": "Wo laicht der Karpfen?",
+  "options": [
+   "Im Freiwasser.",
+   "In sandig-kiesigen Bereichen der stehenden Gewässer.",
+   "An flachen und verkrauteten Uferstellen in stehenden Gewässern."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk110",
+  "area": "AFk",
+  "text": "Wo laicht die Bachforelle?",
+  "options": [
+   "In sandigen Bereichen des Mittellaufs von Fließgewässern.",
+   "In schlammigen Bereichen der Unterläufe von Fließgewässern.",
+   "In den kiesigen Bereichen der Oberläufe von Fließgewässern."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk111",
+  "area": "AFk",
+  "text": "Wo laicht die Barbe?",
+  "options": [
+   "Auf kiesigen, stark überströmten Bodenstellen in Fließgewässern.",
+   "In den strömungsarmen Zonen der Fließgewässer an Wasserpflanzen.",
+   "In schlammigen Bereichen der Fließgewässer."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk112",
+  "area": "AFk",
+  "text": "Wo laicht die Meerforelle?",
+  "options": [
+   "In kiesigen Bereichen der Oberläufe von Fließgewässern.",
+   "In schlammigen Bereichen der Unterläufe von Fließgewässern.",
+   "In sandigen Bereichen des Mittellaufs von Fließgewässern."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk113",
+  "area": "AFk",
+  "text": "Wo verläuft der Hauptnervenstrang bei Fischen?",
+  "options": [
+   "Entlang des Seitenlinienorgans.",
+   "Entlang der Bauchkante.",
+   "Oberhalb und entlang der Wirbelsäule."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk114",
+  "area": "AFk",
+  "text": "Wodurch kommt es bei Fischen zu Verpilzungen?",
+  "options": [
+   "Sauerstoffmangel",
+   "Schuppenverlust",
+   "Verletzung der Schleimhaut."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk115",
+  "area": "AFk",
+  "text": "Woran erkennt man ein Fischsterben, das durch eine Einleitung oder natürliche Vorgänge im Gewässer hervorgerufen wurde?",
+  "options": [
+   "Das Fischsterben betrifft Fische einer Art und Altersklasse.",
+   "Das Fischsterben betrifft Fische einer Art aber verschiedener Altersklassen.",
+   "Das Fischsterben betrifft verschiedene Fischarten und verschiedene Altersklassen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk116",
+  "area": "AFk",
+  "text": "Woran erkennt man ein Fischsterben, das durch eine Krankheit hervorgerufen wurde?",
+  "options": [
+   "Das Sterben betrifft nicht nur Fische, sondern häufig auch andere Tierarten.",
+   "Das Fischsterben betrifft fast nur Fische einer Art.",
+   "Das Fischsterben betrifft immer Fische mehrerer Arten."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk117",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrung von Fischbrut hauptsächlich?",
+  "options": [
+   "Aus tierischem Plankton (Zooplankton).",
+   "Aus Insektenlarven, Würmern und Schnecken.",
+   "Aus pflanzlichem Plankton."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk118",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage der Äsche?",
+  "options": [
+   "Hauptsächlich aus kleinen Fischen.",
+   "Hauptsächlich aus Wirbellosen",
+   "Hauptsächlich aus pflanzlichem Plankton."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk119",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage der Bachforelle?",
+  "options": [
+   "Überwiegend aus pflanzlichem Plankton.",
+   "Überwiegend aus großen Fischen.",
+   "Aus Wirbellosen und kleineren Fischen"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk120",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage der Kleinen Maräne?",
+  "options": [
+   "Überwiegend aus pflanzlichem Plankton.",
+   "Hauptsächlich aus kleinen Fischen.",
+   "Aus tierischem Plankton (Zooplankton)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk121",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage der Nase?",
+  "options": [
+   "Hauptsächlich aus kleinen Fischen.",
+   "Überwiegend aus Bewuchs (z.B. Algen) auf Steinen.",
+   "Ausschließlich aus Insektenlarven, Würmern und Schnecken."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk122",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage des Dorsches?",
+  "options": [
+   "Hauptsächlich aus tierischem Plankton.",
+   "Hauptsächlich aus pflanzlichem Plankton.",
+   "Aus Fischen, Krebstieren, Muscheln und Würmern."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk123",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage des Herings?",
+  "options": [
+   "Hauptsächlich aus kleinen Fischen.",
+   "Überwiegend aus pflanzlichem Plankton.",
+   "Aus tierischem Plankton (Zooplankton)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "AFk124",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage des Karpfens?",
+  "options": [
+   "Überwiegend aus pflanzlichem Plankton.",
+   "Überwiegend aus Insektenlarven, Würmern und Schnecken.",
+   "Überwiegend aus Fischen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk125",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage des Ukeleis (Laube)?",
+  "options": [
+   "Aus tierischem Plankton (Zooplankton) und Wirbellosen.",
+   "Überwiegend aus kleinen Fischen.",
+   "Überwiegend aus pflanzlichem Plankton."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "AFk126",
+  "area": "AFk",
+  "text": "Woraus besteht die Nahrungsgrundlage des Zanders?",
+  "options": [
+   "Überwiegend aus pflanzlichem Plankton.",
+   "Überwiegend aus Fischen.",
+   "Überwiegend aus Insektenlarven, Würmern und Schnecken."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "AFk127",
+  "area": "AFk",
+  "text": "Wovon ernähren sich Flusskrebse?",
+  "options": [
+   "Flusskrebse sind Filtrierer. Sie ernähren sich vor allem von pflanzlichem Plankton (Phytoplankton)",
+   "Flusskrebse sind Allesfresser. Sie ernähren sich vor allem von im Gewässer anfallenden Detritus (zerfallende organische Substanzen), aber auch von Aas.",
+   "Flusskrebse sind ausschließlich Räuber. Sie Fangen Fische mit ihren Scheren."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "SFk1",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Döbel",
+   "Aland",
+   "Rapfen"
+  ],
+  "correct": 1,
+  "image": "aland"
+ },
+ {
+  "id": "SFk3",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Atlantischer Lachs",
+   "Meerforelle",
+   "Huchen"
+  ],
+  "correct": 0,
+  "image": "lachs"
+ },
+ {
+  "id": "SFk4",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Regenbogenforelle",
+   "Bachforelle",
+   "Bachsaibling"
+  ],
+  "correct": 1,
+  "image": "bachforelle"
+ },
+ {
+  "id": "SFk5",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Meerneunauge",
+   "Bach- oder Flussneunauge",
+   "Aal"
+  ],
+  "correct": 1,
+  "image": "neunauge"
+ },
+ {
+  "id": "SFk6",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Bachschmerle",
+   "Schlammpeitzger",
+   "Steinbeißer"
+  ],
+  "correct": 0,
+  "image": "schmerle"
+ },
+ {
+  "id": "SFk7",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Wildkarpfen",
+   "Döbel",
+   "Barbe"
+  ],
+  "correct": 2,
+  "image": "barbe"
+ },
+ {
+  "id": "SFk8",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Bitterling",
+   "Ukelei",
+   "Moderlieschen"
+  ],
+  "correct": 0,
+  "image": "bitterling"
+ },
+ {
+  "id": "SFk10",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Güster",
+   "Brassen",
+   "Zope"
+  ],
+  "correct": 1,
+  "image": "brasse"
+ },
+ {
+  "id": "SFk11",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Aland",
+   "Elritze",
+   "Döbel"
+  ],
+  "correct": 2,
+  "image": "doebel"
+ },
+ {
+  "id": "SFk12",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Dorsch",
+   "Quappe",
+   "Köhler"
+  ],
+  "correct": 0,
+  "image": "kabeljau"
+ },
+ {
+  "id": "SFk13",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Dreistachliger Stichling",
+   "Bitterling",
+   "Neunstachliger Stichling (Zwergstichling)"
+  ],
+  "correct": 0,
+  "image": "dreistachliger-stichling"
+ },
+ {
+  "id": "SFk14",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Elritze",
+   "Gründling",
+   "Schneider"
+  ],
+  "correct": 0,
+  "image": "elritze"
+ },
+ {
+  "id": "SFk15",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Äsche",
+   "Elritze",
+   "Bachforelle"
+  ],
+  "correct": 0,
+  "image": "aesche"
+ },
+ {
+  "id": "SFk17",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Europäischer Aal",
+   "Meerneunauge",
+   "Bach- und Flussneunauge"
+  ],
+  "correct": 0,
+  "image": "aal"
+ },
+ {
+  "id": "SFk18",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Steinbeißer",
+   "Bachschmerle",
+   "Europäischer Schlammpeitzger"
+  ],
+  "correct": 2,
+  "image": "schlammpeitzger"
+ },
+ {
+  "id": "SFk19",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Schwarzer Zwergwels",
+   "Afrikanischer Raubwels",
+   "Europäischer Wels (Waller)"
+  ],
+  "correct": 2,
+  "image": "wels"
+ },
+ {
+  "id": "SFk21",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Kaulbarsch",
+   "Zander",
+   "Flussbarsch"
+  ],
+  "correct": 2,
+  "image": "flussbarsch"
+ },
+ {
+  "id": "SFk22",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Giebel",
+   "Schuppenkarpfen",
+   "Güster"
+  ],
+  "correct": 0,
+  "image": "giebel"
+ },
+ {
+  "id": "SFk23",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Gründling",
+   "Hasel",
+   "Elritze"
+  ],
+  "correct": 0,
+  "image": "gruendling"
+ },
+ {
+  "id": "SFk24",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Ukelei",
+   "Hasel",
+   "Rotauge"
+  ],
+  "correct": 1,
+  "image": "hasel"
+ },
+ {
+  "id": "SFk25",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Zander",
+   "Hecht",
+   "Rapfen"
+  ],
+  "correct": 1,
+  "image": "hecht"
+ },
+ {
+  "id": "SFk26",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Karausche",
+   "Güster",
+   "Schuppenkarpfen"
+  ],
+  "correct": 0,
+  "image": "karausche"
+ },
+ {
+  "id": "SFk27",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Barbe",
+   "Karpfen",
+   "Karausche"
+  ],
+  "correct": 1,
+  "image": "wildkarpfen"
+ },
+ {
+  "id": "SFk28",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Zander",
+   "Flussbarsch",
+   "Kaulbarsch"
+  ],
+  "correct": 2,
+  "image": "kaulbarsch"
+ },
+ {
+  "id": "SFk29",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Atlantischer Hering",
+   "Maifisch",
+   "Schnäpel"
+  ],
+  "correct": 1,
+  "image": "maifisch"
+ },
+ {
+  "id": "SFk30",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Atlantischer Lachs",
+   "Meerforelle",
+   "Regenbogenforelle"
+  ],
+  "correct": 1,
+  "image": "meerforelle"
+ },
+ {
+  "id": "SFk32",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Ukelei",
+   "Bitterling",
+   "Moderlieschen"
+  ],
+  "correct": 2,
+  "image": "moderlieschen"
+ },
+ {
+  "id": "SFk33",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Bachschmerle",
+   "Mühlkoppe (Groppe)",
+   "Elritze"
+  ],
+  "correct": 1,
+  "image": "muehlkoppe"
+ },
+ {
+  "id": "SFk34",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Streber",
+   "Dreistachliger Stichling",
+   "Neunstachliger Stichling"
+  ],
+  "correct": 2,
+  "image": "zwergstichling"
+ },
+ {
+  "id": "SFk35",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Köhler",
+   "Quappe",
+   "Dorsch (Kabeljau)"
+  ],
+  "correct": 1,
+  "image": "quappe"
+ },
+ {
+  "id": "SFk36",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Aland",
+   "Rapfen",
+   "Döbel"
+  ],
+  "correct": 1,
+  "image": "rapfen"
+ },
+ {
+  "id": "SFk37",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Regenbogenforelle",
+   "Huchen",
+   "Bachforelle"
+  ],
+  "correct": 0,
+  "image": "regenbogenforelle"
+ },
+ {
+  "id": "SFk38",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Rotfeder",
+   "Aland",
+   "Rotauge"
+  ],
+  "correct": 2,
+  "image": "rotauge"
+ },
+ {
+  "id": "SFk39",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Rotfeder",
+   "Rotauge",
+   "Aland"
+  ],
+  "correct": 0,
+  "image": "rotfeder"
+ },
+ {
+  "id": "SFk40",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Schnäpel",
+   "Große Maräne",
+   "Atlantischer Hering"
+  ],
+  "correct": 0,
+  "image": "nordseeschnaepel"
+ },
+ {
+  "id": "SFk41",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Giebel",
+   "Schleie",
+   "Karausche"
+  ],
+  "correct": 1,
+  "image": "schleie"
+ },
+ {
+  "id": "SFk42",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Elritze",
+   "Schneider",
+   "Moderlieschen"
+  ],
+  "correct": 1,
+  "image": "schneider"
+ },
+ {
+  "id": "SFk46",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Bachschmerle",
+   "Steinbeißer",
+   "Elritze"
+  ],
+  "correct": 1,
+  "image": "steinbeisser"
+ },
+ {
+  "id": "SFk47",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Bitterling",
+   "Ukelei",
+   "Moderlieschen"
+  ],
+  "correct": 1,
+  "image": "ukelei"
+ },
+ {
+  "id": "SFk48",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Kaulbarsch",
+   "Zander",
+   "Wolgazander"
+  ],
+  "correct": 1,
+  "image": "zander"
+ },
+ {
+  "id": "SFk50",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Güster",
+   "Zobel",
+   "Brasse (Blei)"
+  ],
+  "correct": 0,
+  "image": "guester"
+ },
+ {
+  "id": "SFk52",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Dorsch (Kabeljau)",
+   "Quappe",
+   "Köhler"
+  ],
+  "correct": 0,
+  "image": "kabeljau"
+ },
+ {
+  "id": "SFk53",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Scholle",
+   "Flunder",
+   "Kliesche"
+  ],
+  "correct": 1,
+  "image": "flunder"
+ },
+ {
+  "id": "SFk57",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Köhler",
+   "Blauflossenthunfisch",
+   "Makrele"
+  ],
+  "correct": 2,
+  "image": "makrele"
+ },
+ {
+  "id": "GeÖ1",
+  "area": "GeÖ",
+  "text": "Bis zu welcher Tiefe können in einem stehenden Gewässer grüne Pflanzen dauerhaft leben?",
+  "options": [
+   "Nur bis zu 1 m.",
+   "Bis zu der Tiefe, in die noch genügendes Licht eindringt.",
+   "Nur unmittelbar unter der Wasseroberfläche."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ2",
+  "area": "GeÖ",
+  "text": "Dürfen gentechnisch veränderte Fische in der freien Natur als Besatzmaterial verwendet werden?",
+  "options": [
+   "Ja, sie sind widerstandsfähiger gegen äußere Einflüsse.",
+   "Nein, das wäre ein Verstoß gegen das BNatSchG.",
+   "Ja, sie vergrößern die Artenvielfalt im Gewässer."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ3",
+  "area": "GeÖ",
+  "text": "In welcher Reihenfolge kommen in stehenden Gewässern die Wasserpflanzengemeinschaften vom Ufer zur Seemitte hin vor?",
+  "options": [
+   "Gelegezone - Schwimmblattzone - Unterwasserwiesen - Laichkrautzone",
+   "Gelegezone – Schwimmblattzone - Laichkrautzone - Unterwasserwiesen",
+   "Laichkrautzone - Gelegezone - Schwimmblattzone - Unterwasserwiesen"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ4",
+  "area": "GeÖ",
+  "text": "In welcher Zone des Sees kommen die Armleuchteralgen vor?",
+  "options": [
+   "Zone der unterseeischen Wiesen",
+   "Laichkrautzone und Zone der unterseeischen Wiesen",
+   "Schwimmblattzone"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ5",
+  "area": "GeÖ",
+  "text": "In welcher Zone des Sees kommen See- und Teichrosen vor?",
+  "options": [
+   "Gelegezone",
+   "Schwimmblattzone",
+   "Laichkrautzone und Zone der unterseeischen Wiesen"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ6",
+  "area": "GeÖ",
+  "text": "In welcher Zone des Sees kommt das Schilf vor?",
+  "options": [
+   "Schwimmblattzone",
+   "Laichkrautzone und Zone der unterseeischen Wiesen",
+   "Gelegezone"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ7",
+  "area": "GeÖ",
+  "text": "In welcher Zone des Sees kommt die Wasserpest vor?",
+  "options": [
+   "Gelegezone",
+   "Schwimmblattzone",
+   "Laichkrautzone und Zone der unterseeischen Wiesen"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ8",
+  "area": "GeÖ",
+  "text": "Verändert sich der Sauerstoffgehalt bei steigender Wassertemperatur?",
+  "options": [
+   "Er steigt.",
+   "Er sinkt.",
+   "Er bleibt konstant."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ9",
+  "area": "GeÖ",
+  "text": "Wann kommt es bei den meisten Seen typischerweise zur Vollzirkulation?",
+  "options": [
+   "Sommer",
+   "Frühjahr und Herbst.",
+   "Winter"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ10",
+  "area": "GeÖ",
+  "text": "Wann produzieren Pflanzen Sauerstoff im Überschuss?",
+  "options": [
+   "nachts in der Dunkelheit",
+   "Immer, unabhängig von der Tageszeit",
+   "Tagsüber bei Lichteinfall."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ11",
+  "area": "GeÖ",
+  "text": "Wann verbrauchen Pflanzen nur Sauerstoff, ohne ihn zu produzieren?",
+  "options": [
+   "Bei einer Wassertemperatur unterhalb von 4 Grad Celsius.",
+   "nachts in der Dunkelheit",
+   "Tagsüber bei Lichteinfall."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ12",
+  "area": "GeÖ",
+  "text": "Warum dürfen Schilf- und Rohrbereiche (Röhrichte) zum Angeln nicht betreten oder befahren werden?",
+  "options": [
+   "Schilf und Rohrbestände sind gesetzlich geschützt.",
+   "Zu Fuß kann man stolpern oder sich verfangen, mit Booten kann man sich festfahren.",
+   "Weil man Fische dann aus ihren Standflächen vertreibt, in denen man sie am besten fangen kann."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ13",
+  "area": "GeÖ",
+  "text": "Warum müssen Fischbestände dezimiert werden, bei denen Verbuttung einsetzt?",
+  "options": [
+   "Zur Wiederherstellung einer natürlichen Alterspyramide des Fischbestandes und eines normalen Wachstums.",
+   "Um zu verhindern, dass die Fische zu groß werden.",
+   "Um den Fischbestand zu erhalten."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ14",
+  "area": "GeÖ",
+  "text": "Warum müssen Fließgewässer für Fische durchgängig gehalten werden?",
+  "options": [
+   "Eine Durchgängigkeit muss lediglich flussab gewährleistet werden, damit große Fische abwandern können.",
+   "Damit jedem Fischereiverein die gleiche Menge Fisch zur Verfügung steht",
+   "Damit die Fische ihre Laichplätze erreichen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ15",
+  "area": "GeÖ",
+  "text": "Warum sollte das Betreten von Kiesbänken beim Watangeln im Frühjahr unterbleiben?",
+  "options": [
+   "Weil Kiesbänke der Laichplatz vieler Fischarten sind und sich dort die meisten Jungfische aufhalten.",
+   "Weil das Betreten von Kiesbänken unter Wasser Geräusche verursacht, die Fische vertreiben.",
+   "Weil das Betreten von Kiesbänken Nährstoffe freisetzt, die dem Wasser Sauerstoff entziehen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ16",
+  "area": "GeÖ",
+  "text": "Was ist bei Wiederansiedlungsmaßnahmen zu beachten?",
+  "options": [
+   "Entsprechende Maßnahmen müssen unter den Fischereiausübungsberechtigten abgestimmt werden.",
+   "Planung und Durchführung sollte ausschließlich durch Fachleute erfolgen.",
+   "Sie können meist in kurzen Zeiträumen abgeschlossen werden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ17",
+  "area": "GeÖ",
+  "text": "Was ist eine Fischabstiegshilfe?",
+  "options": [
+   "Ein spezielles Bauwerk, das den Fischen die stromaufwärts gerichtete Überwindung von Hindernissen (z.B. Stauwehre) ermöglicht.",
+   "Ein spezielles Bauwerk, das die gefahrlose Abwanderung von Fischen ermöglichen soll (Umgehung der Turbine)",
+   "Eine Einrichtung, die Anglern an steilen Ufern das gefahrlose Betreten des Gewässers ermöglicht."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ18",
+  "area": "GeÖ",
+  "text": "Was ist eine Fischaufstiegshilfe?",
+  "options": [
+   "Ein spezielles Bauwerk, das den Fischen die stromaufwärts gerichtete Überwindung von Hindernissen (z.B. Stauwehre) ermöglicht.",
+   "Ein spezielles Bauwerk, das die gefahrlose Abwanderung von Fischen ermöglichen soll (Umgehung der Turbine)",
+   "Eine Einrichtung, die Anglern an steilen Ufern das gefahrlose Verlassen des Gewässers ermöglicht."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ19",
+  "area": "GeÖ",
+  "text": "Was muss man beim Fischfang bei hohen Wassertemperaturen vermehrt beachten?",
+  "options": [
+   "Zurückgesetzte Fische haben schlechtere Überlebenschancen.",
+   "Natürliche Köder wie Teig oder Kartoffeln halten sich nicht so lange am Haken.",
+   "Fische beißen besonders gut, und es kann zu Massenfängen kommen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ20",
+  "area": "GeÖ",
+  "text": "Was passiert bei der Photosynthese vereinfacht?",
+  "options": [
+   "Pflanzen stellen aus Kohlenhydraten (Zucker) Licht und Sauerstoff her.",
+   "Pflanzen stellen mit Hilfe von Lichtenergie Kohlenhydrate (Zucker) und Kohlenstoffdioxid her.",
+   "Pflanzen produzieren mit Hilfe von Lichtenergie Kohlenhydrate (Zucker) und Sauerstoff."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ21",
+  "area": "GeÖ",
+  "text": "Was versteht man in der Ökologie unter dem Begriff Makrozoobenthos?",
+  "options": [
+   "Bakterien und Pilze am Gewässergrund",
+   "Wirbellose Lebewesen am Gewässergrund",
+   "Pflanzen und Algen am Gewässergrund"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ22",
+  "area": "GeÖ",
+  "text": "Was versteht man in der Ökologie unter dem Begriff Phytoplankton?",
+  "options": [
+   "In der Wassersäule frei schwebende kleinste Krebschen.",
+   "In der Wassersäule frei schwebende kleinste Algen.",
+   "Im Wasser wachsende Gefäßpflanzen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ23",
+  "area": "GeÖ",
+  "text": "Was versteht man in der Ökologie unter dem Begriff Plankton?",
+  "options": [
+   "Im Freiwasserraum lebende Lebewesen, die sich aktiv im Wasser auch gegen die Strömung bewegen können.",
+   "Am Boden und festen Strukturen festsitzende Lebewesen.",
+   "Im Freiwasserraum lebende, mit der Wasserbewegung treibende Organismen (Lebewesen)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ24",
+  "area": "GeÖ",
+  "text": "Was versteht man in der Ökologie unter dem Begriff Zooplankton?",
+  "options": [
+   "In der Wassersäule frei schwebende tierische Kleinstlebewesen.",
+   "In der Wassersäule frei schwebende pflanzliche Kleinstlebewesen.",
+   "In der Wassersäule frei schwebende pflanzliche Bakterien und Pilze."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ25",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Algenblüte?",
+  "options": [
+   "Die massenhafte Entwicklung von pflanzlichem Plankton und Cyanobakterien in einem Gewässer.",
+   "Kleine, blütenähnliche Fortsätze auf Algen im Frühling.",
+   "Das Auftreten von Algen an der Wasseroberfläche."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ26",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Bioindikator?",
+  "options": [
+   "Bestimmte Eigenschaften von gefangenen Fischen, die eine hohe biologische Wertigkeit belegen.",
+   "Bestimmte Lebewesen (Zeigerorganismen), die Auskunft über den Zustand eines Gewässers geben.",
+   "Bestimmte Signalstoffe im Wasser, die das Auffinden von Fischen erleichtern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ27",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Brackwasser?",
+  "options": [
+   "Das durchmischte Salz- und Süßwasser mit geringem Salzgehalt im Mündungsbereich von Fließgewässern im Übergang zum Meer.",
+   "Das Wasser mit hohem Nährstoffgehalt in Alt- und Nebenarmen.",
+   "Das Wasser im Uferbereich von Tieflandflüssen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ28",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff fischereiliche Hege?",
+  "options": [
+   "Gefährdete Fischarten sollen besonders geschützt werden.",
+   "Alle Maßnahmen, die der Erhaltung und Pflege eines dem Gewässer angepassten Fischbestandes dienen.",
+   "Fischereiliche Hege soll die Artenvielfalt vergrößern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ29",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff invasive Art?",
+  "options": [
+   "Eine heimische Art, deren Ausbreitung bzw. Vermehrung bedroht ist.",
+   "Eine gebietsfremde Art, die durch ihre Ausbreitung bzw. Vermehrung heimische Arten verdrängt.",
+   "Eine heimische Art, die in menschlichen Siedlungen vorkommt."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ30",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Laichhilfen?",
+  "options": [
+   "Eingebrachtes Material, das fischartenspezifische Laichstrukturen schafft.",
+   "Das gezielte Angeln auf große Elterntiere um kleineren, laichreifen Fischen die Fortpflanzung zu ermöglichen.",
+   "Das Hältern von laichreifen Fischen um die Fortpflanzung zu unterstützen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ31",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Neophyten?",
+  "options": [
+   "heimische Pflanzenarten",
+   "nicht heimische Tierarten",
+   "nicht heimische Pflanzenarten."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ32",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Neozoen?",
+  "options": [
+   "nicht heimische Tierarten.",
+   "heimische Tierarten",
+   "nicht heimische Pflanzenarten"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ33",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Verbuttung?",
+  "options": [
+   "Kleinwüchsigkeit laichreifer Fische infolge von Massenaufkommen.",
+   "Ein Vorgang zur Butterherstellung unter Verwendung von Fischrogen.",
+   "Eine körperliche Fehlentwicklung durch zu hohen Fischereidruck."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ34",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Begriff Verlandung?",
+  "options": [
+   "Die Verflachung eines Gewässers durch Pflanzenwachstum und Sedimenteintrag.",
+   "Der langsam ansteigende Übergang vom Gewässer in das umliegende Festland.",
+   "Das Aufschütten von Geröll um den Zugang zum Gewässer zu erleichtern."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ35",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem fischereilichen Ertragspotenzial?",
+  "options": [
+   "Der größte abschöpfbare Fischertrag eines Gewässers.",
+   "Der mögliche nachhaltig abschöpfbare Fischertrag eines Gewässers.",
+   "Die Fischproduktion eines Gewässers."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ36",
+  "area": "GeÖ",
+  "text": "Was versteht man unter dem Umkippen eines Gewässers?",
+  "options": [
+   "Bakterielle Abbauprozesse im Gewässer, bei denen mehr Sauerstoff produziert als durch die Pflanzen verbraucht wird.",
+   "Umwälzung der Wasserschichten durch starke Windeinwirkung",
+   "Bakterielle Abbauprozesse im Gewässer, bei denen mehr Sauerstoff verbraucht als durch die Pflanzen gebildet wird."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ37",
+  "area": "GeÖ",
+  "text": "Was versteht man unter den Begriffen Gumpen bzw. Kolk?",
+  "options": [
+   "Flache Bereiche mit hoher Fließgeschwindigkeit.",
+   "Eine Vertiefung in einem Fließgewässer.",
+   "Flache Bereiche mit niedriger Fließgeschwindigkeit."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ38",
+  "area": "GeÖ",
+  "text": "Was versteht man unter der Sommerstagnation eines Sees?",
+  "options": [
+   "Das Ausbleiben von Fischwachstum in Seen in den Sommermonaten.",
+   "Im Sommer stagniert die Oberflächenströmung durch das starke Aufkommen von Algen.",
+   "Die warme Oberflächenschicht lagert sich stabil über der kühlen Tiefenschicht."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ39",
+  "area": "GeÖ",
+  "text": "Was versteht man unter der Sprungschicht eines Sees?",
+  "options": [
+   "Die Trennlinie zwischen warmem Oberflächenwasser und kühlerem Tiefenwasser während der Winterstagnation.",
+   "Die Trennlinie zwischen warmem Oberflächenwasser und kühlerem Tiefenwasser während der Sommerstagnation.",
+   "Die Trennlinie zwischen kaltem Oberflächenwasser und wärmerem Tiefenwasser während der Sommerstagnation."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ40",
+  "area": "GeÖ",
+  "text": "Was versteht man unter der Vollzirkulation eines Sees?",
+  "options": [
+   "Strudelähnliche Strömungen auf der Wasseroberfläche.",
+   "Eine vollständig verknüpfte Nahrungskette innerhalb eines Sees.",
+   "Die vollständige Vermischung von Tiefen- und Oberflächenwasser."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ41",
+  "area": "GeÖ",
+  "text": "Was versteht man unter der Winterstagnation eines Sees?",
+  "options": [
+   "Durch das Zufrieren der Oberfläche wird die Durchmischung durch Wind unterbunden.",
+   "Die Temperaturschichtung infolge des stark abkühlenden Oberflächenwassers.",
+   "Das Ausbleiben von Fischwachstum in Seen in den Wintermonaten."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ42",
+  "area": "GeÖ",
+  "text": "Was versteht man unter einem neutralen pH-Wert?",
+  "options": [
+   "pH-Wert von 15",
+   "pH-Wert von 5",
+   "pH-Wert von 7"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ43",
+  "area": "GeÖ",
+  "text": "Was versteht man unter einer nachhaltigen fischereilichen Bewirtschaftung?",
+  "options": [
+   "Die Entnahme von Fischen und gleichzeitige Hegemaßnahmen, bei denen der Fischbestand in seinen wesentlichen Eigenschaften erhalten bleibt.",
+   "Das intensive Befischen eines natürlichen Gewässers.",
+   "Das Einsetzen von bestimmten Fischarten"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ44",
+  "area": "GeÖ",
+  "text": "Was zeigt der pH-Wert an?",
+  "options": [
+   "Den Phosphorgehalt des Wasser.",
+   "Den physikalischen Härtegrad des Wassers.",
+   "Er ist ein Maß für den sauren oder basischen Charakter des Wassers."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ45",
+  "area": "GeÖ",
+  "text": "Welche Auswirkungen haben die zunehmenden Starkregenereignisse durch den Klimawandel auf die Fließgewässer?",
+  "options": [
+   "Erhöhte Artenvielfalt durch steigende Wasserstände.",
+   "Sinkende Wassertemperaturen, dadurch erhöhter Sauerstoffgehalt.",
+   "Es kann vermehrt zu Hochwasserereignissen kommen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ46",
+  "area": "GeÖ",
+  "text": "Welche Auswirkungen hat der Klimawandel auf die Artengemeinschaften in Gewässern?",
+  "options": [
+   "Die veränderten Lebensraumbedingungen können die Fischregionen verschieben.",
+   "Verbesserte Lebensraumbedingungen für alle Fischarten durch höhere Wassertemperaturen.",
+   "Im Gewässer wird es keine Auswirkungen auf die Artengemeinschaften geben."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ47",
+  "area": "GeÖ",
+  "text": "Welche Auswirkungen hat der Klimawandel auf stehende Gewässer?",
+  "options": [
+   "Der Ertrag der Gewässer steigt und die Fische werden größer.",
+   "Eine stärkere Erwärmung im Sommer und ggf. längere Stagnationsphasen mit Sauerstoffmangel.",
+   "Erhöhte Artenvielfalt durch steigende Wasserstände."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ48",
+  "area": "GeÖ",
+  "text": "Welche Auswirkungen kann der Klimawandel auf Fließgewässer haben?",
+  "options": [
+   "Gewässererwärmung und geringere Abflussmengen bis hin zum Trockenfallen.",
+   "Sinkende Wassertemperaturen, dadurch erhöhter Sauerstoffgehalt.",
+   "Dauerhaft erhöhte Wasserstände."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ49",
+  "area": "GeÖ",
+  "text": "Welche Bedeutung haben Bäume und Äste in einem Gewässer?",
+  "options": [
+   "Sie sind Nahrungsquelle für holzfressende Barsche.",
+   "Sie beeinträchtigen die Strömung des Wassers und sollten aus dem Gewässer entfernt werden.",
+   "Sie dienen als Unterstand und werden von Fischnährtieren besiedelt."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ50",
+  "area": "GeÖ",
+  "text": "Welche Bedeutung haben Flachwasserzonen in Fließgewässern?",
+  "options": [
+   "In diesen Bereichen können sich ausgewachsene Fische auf dem Sediment ausruhen.",
+   "Lebensraum für Jungfische. Laichplätze für bestimmte Fischarten.",
+   "Sie beherbergen keine Fische und sind deshalb eher unbedeutend."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ51",
+  "area": "GeÖ",
+  "text": "Welche Bedeutung haben Kiesbänke in Fließgewässern?",
+  "options": [
+   "Sie sind Jagdgründe für Raubfische.",
+   "Sie sind Rückzugsort für ausgewachsene Großsalmoniden.",
+   "Sie dienen als Laichplätze."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ52",
+  "area": "GeÖ",
+  "text": "Welche Bedeutung hat die Uferzone für ein Gewässer?",
+  "options": [
+   "Sie stellt ein großes Nahrungsangebot für die Fische bereit, bietet Schutz und ist der strukturreichste Bereich im Gewässer.",
+   "Aufgrund des dichten Uferbewuchses wird es von Wasserlebewesen gemieden.",
+   "Aufgrund der geringen Wassertiefen können sich dort keine Fische, sondern nur kleine Wirbellose aufhalten."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ53",
+  "area": "GeÖ",
+  "text": "Welche Bedeutung hat ein uferbegleitender Gehölzsaum von Weiden und Erlen für kleinere Fließgewässer?",
+  "options": [
+   "Sie entnehmen den Gewässer Nährstoffe, weshalb Fische schlechter abwachsen.",
+   "Besonders in kleinen Fließgewässern hat der uferbegleitende Gehölzsaum eine geringe Bedeutung.",
+   "Beschattung des Wasserkörpers, Befestigung des Uferbereichs und Unterstand für Fische."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ54",
+  "area": "GeÖ",
+  "text": "Welche Besatzkombination ist für ein Gewässer nie sinnvoll?",
+  "options": [
+   "Bitterling und Teichmuscheln.",
+   "Hechte und Forellen.",
+   "Rotauge und Rotfedern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ55",
+  "area": "GeÖ",
+  "text": "Welche der folgenden Organismengruppen fressen auch Fischbrut und Kleinfische?",
+  "options": [
+   "Libellenlarven, Gelbrandkäfer und Rückenschwimmer.",
+   "Quappen, Steinfliegenlarven, Kriebelmückenlarven",
+   "Groppen, Egel, Eintagsfliegenlarven"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ56",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaft ist charakteristisch für nährstoffarme Seen?",
+  "options": [
+   "Große Sichttiefe und großes Algen- und/oder Pflanzenwachstum.",
+   "Geringe Sichttiefe und geringes Algen- und/oder Pflanzenwachstum.",
+   "Große Sichttiefe und geringes Algen- und/oder Pflanzenwachstum"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ57",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaft ist charakteristisch für sehr nährstoffreiche Seen?",
+  "options": [
+   "Kaum Algen- und Pflanzenwachstum, sehr gute Abwachsraten der Fische.",
+   "Starkes Algen- und/oder Pflanzenwachstum vor allem im Frühjahr und Sommer.",
+   "Starkes Algen- und/oder Pflanzenwachstum vor allem im Herbst und Winter."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ58",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaft ist u.a. charakteristisch für einen neu entstandenen Baggersee?",
+  "options": [
+   "Großes Aufkommen von Raubfischen.",
+   "Ausgedehnte Flachwasserbereiche.",
+   "Ein geringes Nahrungsangebot für Fische."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ59",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaften kennzeichnen die Äschenregion eines Fließgewässers?",
+  "options": [
+   "Kiesiger Untergrund, sehr hohe Fließgeschwindigkeiten und konstant hohe Wassertemperaturen.",
+   "Hier ist nur die Fischerei auf Äschen erlaubt.",
+   "Kiesiger Untergrund, rasch fließendes sommerkühles und sauerstoffreiches Wasser."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ60",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaften kennzeichnen die Barbenregion eines Fließgewässers?",
+  "options": [
+   "Hier ist nur die Fischerei auf Barben erlaubt.",
+   "Kiesig-steiniger Untergrund, fließendes und sauerstoffreiches Wasser.",
+   "Kiesig-sandiger Untergrund, fließendes und sauerstoffreiches Wasser."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ61",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaften kennzeichnen die Brassen bzw. Bleiregion eines Fließgewässers?",
+  "options": [
+   "Kiesig-steiniger Untergrund, moderate Fließgeschwindigkeiten und Sauerstoffarmut im Wasser",
+   "Feinsediment geprägter Untergrund, mäßig fließendes Wasser und Sauerstoffmangel am Gewässergrund möglich.",
+   "Hier ist nur die Fischerei auf Brassen (Bleie) erlaubt."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ62",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaften kennzeichnen die Forellenregion eines Fließgewässers?",
+  "options": [
+   "Kiesig-steiniger Untergrund, rasch bis turbulent fließendes sommerkaltes und sauerstoffreiches Wasser.",
+   "Hier ist nur die Fischerei auf Forellen erlaubt.",
+   "Kiesig-steiniger Untergrund, moderate Fließgeschwindigkeiten und Sauerstoffarmut im Wasser."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ63",
+  "area": "GeÖ",
+  "text": "Welche Eigenschaften kennzeichnen die Kaulbarsch-/ Flunderregion eines Fließgewässers?",
+  "options": [
+   "Feinsediment geprägter Untergrund und langsam fließendes Wasser; häufig mit Gezeiteneinfluss.",
+   "Hier ist nur die Fischerei auf Kaulbarsch und Flunder erlaubt.",
+   "Schlammiger Untergrund und hoher Sauerstoffgehalt, häufig mit Gezeiteneinfluss."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ64",
+  "area": "GeÖ",
+  "text": "Welche Faktoren sollten bei der Berechnung der Fischbesatzmenge berücksichtigt werden, sofern eine Fischbesatzmaßnahme sinnvoll ist?",
+  "options": [
+   "Art und Größe der vorhandenen Fische eines Gewässers",
+   "Schlechte Fangerfolge der Fischereiausübungsberechtigten",
+   "Ertragsfähigkeit des Gewässers, vorhandener Fischbestand, Gewässertyp, Gewässerstruktur, Gewässergröße, Beeinträchtigungen, Prädationsdruck durch z.B. Kormoran."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ65",
+  "area": "GeÖ",
+  "text": "Welche Fischarten dürfen in Deutschland nicht in offenen Gewässern besetzt werden?",
+  "options": [
+   "Hecht, Wolgazander, Aal.",
+   "Sonnenbarsch, Schwarzmeergrundeln, Forellenbarsch.",
+   "Regenbogenforelle, Giebel, Schleie."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ66",
+  "area": "GeÖ",
+  "text": "Welche Fischarten leben u.a. typischerweise neben den Leitfischarten in der Forellenregion?",
+  "options": [
+   "Koppe, Bachneunauge.",
+   "Äsche, Döbel, Flussbarsch.",
+   "Döbel, Bachneunauge, Zander."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ67",
+  "area": "GeÖ",
+  "text": "Welche Fischarten leben u.a. typischerweise neben den Leitfischarten in der Äschenregion?",
+  "options": [
+   "Wels, Bachforelle, Aal.",
+   "Schmerle, Hasel, Elritze.",
+   "Koppe, Giebel, Strömer."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ68",
+  "area": "GeÖ",
+  "text": "Welche Fischarten leben u.a. typischerweise neben den Leitfischarten in der Barbenregion?",
+  "options": [
+   "Bachforelle, Koppe, Flussneunauge.",
+   "Nase, Aland, Döbel (Aitel).",
+   "Äsche, Döbel, Flussbarsch."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ69",
+  "area": "GeÖ",
+  "text": "Welche Fischarten leben u.a. typischerweise neben den Leitfischarten in der Brassen- bzw. Bleiregion?",
+  "options": [
+   "Güster, Rapfen (Schied), Wels.",
+   "Wels, Bachforelle, Aal.",
+   "Äsche, Döbel, Flussbarsch."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ70",
+  "area": "GeÖ",
+  "text": "Welche Fischarten leben u.a. typischerweise neben den Leitfischarten in der Kaulbarsch-/Flunderregion?",
+  "options": [
+   "Koppe, Giebel, Strömer.",
+   "Finte, Stint, Zander.",
+   "Karausche, Aal, Barbe."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ71",
+  "area": "GeÖ",
+  "text": "Welche Fischarten sollten in einem Gewässer durch Hegemaßnahmen gefördert werden?",
+  "options": [
+   "Alle vorkommenden Fischarten",
+   "Alle standorttypischen heimischen Arten.",
+   "Nur Arten der Roten Liste."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ72",
+  "area": "GeÖ",
+  "text": "Welche Fischnährtiere (Zeigerorganismen) kommen in der Äschenregion häufig vor?",
+  "options": [
+   "Wasserläufer, Egel, Zwergdeckelschnecken.",
+   "Bachflohkrebse, Köcherfliegen-, Eintagsfliegenlarven.",
+   "Libellen-, Stechmücken-, Schlammfliegenlarven."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ73",
+  "area": "GeÖ",
+  "text": "Welche Fischnährtiere (Zeigerorganismen) kommen in der Barbenregion häufig vor?",
+  "options": [
+   "Flohkrebse, Wasserasseln, Köcherfliegenlarven.",
+   "Libellen-, Stechmücken-, Schlammfliegenlarven.",
+   "Wasserläufer, Egel, Zwergdeckelschnecken."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ74",
+  "area": "GeÖ",
+  "text": "Welche Fischnährtiere (Zeigerorganismen) kommen in der Brassen- bzw. Bleiregion häufig vor?",
+  "options": [
+   "Steinkrebse, Egel, Strudelwürmer.",
+   "Steinfliegen-, Eintagsfliegen-, Köcherfliegenlarven.",
+   "Schlammröhrenwürmer, rote Zuckmückenlarven."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ75",
+  "area": "GeÖ",
+  "text": "Welche Fischnährtiere (Zeigerorganismen) kommen in der Forellenregion häufig vor?",
+  "options": [
+   "Steinfliegen-, Eintagsfliegen-, Köcherfliegenlarven.",
+   "Wasserläufer, Egel, Zwergdeckelschnecken.",
+   "Libellen-, Stechmücken-, Schlammfliegenlarven."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ76",
+  "area": "GeÖ",
+  "text": "Welche Fischnährtiere (Zeigerorganismen) kommen in der Kaulbarsch-/Flunderregion häufig vor?",
+  "options": [
+   "Borstenwürmer, Garnelen und Zooplankton.",
+   "Steinkrebse, Egel, Strudelwürmer.",
+   "Steinfliegen-, Eintagsfliegen-, Köcherfliegenlarven."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ77",
+  "area": "GeÖ",
+  "text": "Welche Flusskrebse dürfen in Deutschland nicht in Gewässer besetzt werden?",
+  "options": [
+   "Signalkrebs, Steinkrebs, Kamberkrebs",
+   "Kamberkrebs, Signalkrebs, Roter Amerikanischer Sumpfkrebs.",
+   "Roter Amerikanischer Sumpfkrebs, Edelkrebs, Marmorkrebs"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ78",
+  "area": "GeÖ",
+  "text": "Welche Folgen haben weggeworfene Angelschnurreste für die Umwelt?",
+  "options": [
+   "Angelschnüre lösen sich unter Freisetzung von Giftstoffen auf, die Gewässer belasten.",
+   "Angelschnüre verrotten schnell, der Zersetzungsprozess verbraucht Sauerstoff, der im Gewässer lebenden Organismen fehlt.",
+   "Die Angelschnüre verrotten nicht und können zur Gefahr für Tiere werden."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ79",
+  "area": "GeÖ",
+  "text": "Welche Folgen hat die Einleitung organischer Abwässer für ein Gewässer?",
+  "options": [
+   "Organische Abwässer enthalten viele Nährstoffe als Nahrungsgrundlage für Plankton, höher entwickelte Lebewesen und damit letztlich für Fische.",
+   "Die Zersetzung organischer Abwässer verbraucht große Mengen Sauerstoff, und es kann zu Fischsterben kommen.",
+   "Organische Abwässer enthalten viel Sauerstoff und verbessern die Lebensbedingungen im Gewässer."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ80",
+  "area": "GeÖ",
+  "text": "Welche Folgen hat ein Überbesatz für ein Gewässer?",
+  "options": [
+   "Es kommt zu einer erhöhten Nahrungskonkurrenz, die zu Unterernährung oder Verbuttung von Beständen oder Abwanderung führt.",
+   "Gute Fangerfolge",
+   "Bestandsgrößen und Artenvielfalt werden sich dauerhaft erhöhen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ81",
+  "area": "GeÖ",
+  "text": "Welche Folgen hat verloren gegangenes Blei für die Umwelt?",
+  "options": [
+   "Blei löst sich im Wasser nach mehreren Monaten auf, wodurch es über Nahrung von Organismen aufgenommen wird und diese schädigt.",
+   "Blei ist ein Schwermetall, das schädlich für Tiere, Pflanzen und Menschen ist, wenn es von ihnen aufgenommen wird.",
+   "Tiere können Blei für Nahrung halten. Im Magen wird es nicht abgebaut, weshalb die Tiere keine andere Nahrung mehr aufnehmen und verhungern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ82",
+  "area": "GeÖ",
+  "text": "Welche Folgen kann das Aussetzen oder Anpflanzen nicht heimischer Tier- oder Pflanzenarten haben?",
+  "options": [
+   "Keine, sie sind auf den neuen Lebensraum nicht vorbereitet und werden bald von heimischen Arten verdrängt oder aufgefressen.",
+   "Sie können heimische Arten verdrängen und das ökologische Gleichgewicht beeinträchtigen.",
+   "Sie steigern die Artenvielfalt und bereichern damit den Lebensraum."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ83",
+  "area": "GeÖ",
+  "text": "Welche Folgen kann ein falscher, dem Gewässer nicht angepasster Fischbesatz haben?",
+  "options": [
+   "Wenn möglich muss das Gewässer abgefischt werden.",
+   "Die Fischartenzusammensetzung und die Altersstruktur in einem Gewässer können aus dem Gleichgewicht gebracht werden.",
+   "Es können lediglich finanzielle Schäden auftreten."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ84",
+  "area": "GeÖ",
+  "text": "Welche Folgen kann übermäßiges Anfüttern für ein Gewässer haben?",
+  "options": [
+   "Übermäßiges Anfüttern kann die Ausbreitung gebietsfremder Fischarten fördern, da sie besonders vom unnatürlichen Nahrungsangebot profitieren.",
+   "Bei zusätzlichem Futter nehmen Fische weniger natürliche Nahrung auf, wodurch sich Plankton und höher entwickelte Lebewesen stark ausbreiten.",
+   "Das nicht aufgenommene Futter führt am Gewässergrund zu Fäulnisprozessen und zu einer erhöhten Sauerstoffzehrung."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ85",
+  "area": "GeÖ",
+  "text": "Welche Frösche, Unken, Kröten, Salamander und Molche stehen unter Naturschutz?",
+  "options": [
+   "Keine, sie unterliegen alle dem Fischereirecht.",
+   "Alle aufgeführten Amphibienarten.",
+   "Nur Laubfrosch, Gelbbauchunke, Rotbauchunke, Feuersalamander, Kammmolch und Teichmolch."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ86",
+  "area": "GeÖ",
+  "text": "Welche Funktion hat ein Uferrandstreifen?",
+  "options": [
+   "Es ist die Fläche, auf der sich Angler über das Uferbetretungsrecht auch ohne besondere Erlaubnis aufhalten dürfen.",
+   "Er verhindert, dass fischfressende Vögel wie Reiher, Rohrdommel und Eisvögel Jungfische in sensiblen Flachwasserbereichen jagen können.",
+   "Er verringert den Eintrag von Agrarchemikalien, Düngestoffen und Feinsedimenten in das Gewässer."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ87",
+  "area": "GeÖ",
+  "text": "Welche Gefahren können mit einer Fischbesatzmaßnahme verbunden sein?",
+  "options": [
+   "Das Einschleppen von Fischkrankrankheiten oder nicht heimischen Fischarten.",
+   "Plötzliches hohes Aufkommen von fischfressenden Räubern.",
+   "Die Fischbestände reagieren mit einer verringerten natürlichen Vermehrung."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ88",
+  "area": "GeÖ",
+  "text": "Welche Gewässerzone ist häufig am sauerstoffärmsten?",
+  "options": [
+   "Die Bodenzone eines Gewässers.",
+   "Die Wasseroberfläche und Uferzonen.",
+   "Die Kieslückenräume (Interstitial)."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ89",
+  "area": "GeÖ",
+  "text": "Welche Gewässerzonen sind am sauerstoffreichsten?",
+  "options": [
+   "Die Bodenzone eines Gewässers.",
+   "Die Wasseroberfläche und Uferzonen.",
+   "Die Kieslückenräume (Interstitial)."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ90",
+  "area": "GeÖ",
+  "text": "Welche Gründe rechtfertigen eine Fischbesatzmaßnahme?",
+  "options": [
+   "Wenn die natürliche Reproduktion des Bestandes nicht ausreicht, um diesen zu erhalten, zur Wiederansiedelung bedrohter Fischarten und nach einem Fischsterben.",
+   "Um den Fangerfolg zu steigern müssen zur Entnahme geeignete Fische besetzt werden.",
+   "Die Erhöhung der Artenvielfalt ist der einzige Grund, der eine Besatzmaßnahme rechtfertigt."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ91",
+  "area": "GeÖ",
+  "text": "Welche Hegemaßnahmen können an stehenden Gewässern unternommen werden, um den Aufwuchs von Jungfischen zu fördern?",
+  "options": [
+   "Die Bejagung von Fischottern und Kormoranen.",
+   "Die gezielte Einbringung von Futter für Jungfische in Flachwasserbereichen.",
+   "Die Flachwasserbereiche in den Uferzonen können erweitert werden, um mehr Lebensraum und Nahrungsgrundlage für Jungfische zu schaffen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ92",
+  "area": "GeÖ",
+  "text": "Welche Hegemaßnahmen können zur Förderung der Biotopverbesserung unternommen werden?",
+  "options": [
+   "Förderung oder Schaffung von Laichplätzen. Einbringen von Totholz als Unterstand und zur Förderung der Strukturvielfalt.",
+   "Die Begradigung von Fließgewässern.",
+   "Entfernen von Wasserpflanzen, um einfachere Befischung zu ermöglichen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ93",
+  "area": "GeÖ",
+  "text": "Welche Hegemaßnahmen können zur nachhaltigen Förderung des Zanderbestandes unternommen werden?",
+  "options": [
+   "Das Schonmaß des Zanders verringern.",
+   "Besatz mit fangfähigen Zandern.",
+   "Das Einbringen von Zanderlaichnestern."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ94",
+  "area": "GeÖ",
+  "text": "Welche Hegemaßnahmen sollten unternommen werden, um einen hohen Weißfischbestand zu verringern?",
+  "options": [
+   "Die Verringerung des Angeldrucks auf Raubfische sowie intensive Befischung der Weißfische.",
+   "Das Anfüttern sollte untersagt werden.",
+   "Die Elektrofischerei"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ95",
+  "area": "GeÖ",
+  "text": "Welche künstlichen Gewässer gibt es?",
+  "options": [
+   "Kanäle, Seen, Weiher.",
+   "Teiche, Baggerseen, Kanäle.",
+   "Kanäle, Teiche, kleine Bäche."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ96",
+  "area": "GeÖ",
+  "text": "Welche negativen Auswirkungen kann der Biber auf natürliche Fließgewässer haben?",
+  "options": [
+   "Durch Dammbau wird die Fischwanderung behindert oder unterbunden.",
+   "Wegen des für den Dammbau eingebrachten Totholzes ist es meistens nicht mehr möglich, das Gewässer zu befischen.",
+   "Er frisst viele Wasserpflanzen und nimmt Fischen damit Nahrung."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ97",
+  "area": "GeÖ",
+  "text": "Welche ökologische Bedeutung haben Altarme für ein Fließgewässer?",
+  "options": [
+   "Sie sind konstant an den Hauptarm angeschlossen und senken dadurch den Wasserspiegel.",
+   "Bei Hochwasser entnehmen sie dem Hauptarm Wasser und schaden dadurch den dort lebenden Organismen.",
+   "Sie sind Kinderstube, Laichplätze sowie Rückzugsgebiet bei Hochwasser für viele Fischarten."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ98",
+  "area": "GeÖ",
+  "text": "Welche Organismen werden als Verbraucher/ Konsumenten in einem Gewässer bezeichnet?",
+  "options": [
+   "Kleinkrebse, Fische, Vögel, Säugetiere.",
+   "Wasserpflanzen und Algen.",
+   "Bakterien und Pilze."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ99",
+  "area": "GeÖ",
+  "text": "Welche Organismen werden als Zersetzer/Destruenten in einem Gewässer bezeichnet?",
+  "options": [
+   "Wasserpflanzen und Algen.",
+   "Kleinkrebse, Fische, Vögel, Säugetiere.",
+   "Bakterien und Pilze."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ100",
+  "area": "GeÖ",
+  "text": "Welche Pflanze findet man überwiegend in der Forellenregion?",
+  "options": [
+   "Quellmoos",
+   "Sumpfdotterblume",
+   "Schilf"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ101",
+  "area": "GeÖ",
+  "text": "Welche pH-Werte sind für die meisten Fische unbedenklich?",
+  "options": [
+   "Werte von 6,0 bis 8,5",
+   "Werte von 8,5 bis 10",
+   "Werte von 4,5 bis 6"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ102",
+  "area": "GeÖ",
+  "text": "Welche positiven Auswirkungen kann der Biber auf natürliche Fließgewässer haben?",
+  "options": [
+   "Der Biber kann Fressfeinde wie Kormorane und Otter vom Gewässer fernhalten und damit den Fischbestand schützen.",
+   "Der Biber kann zur Strukturvielfalt beitragen.",
+   "Durch Dammbau wird die Wassertemperatur im Fließgewässer erhöht, was die Lebensbedingungen von Forellen verbessert."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ103",
+  "area": "GeÖ",
+  "text": "Welche positiven Folgen kann ein Hochwasser für ein Fließgewässer haben?",
+  "options": [
+   "Der Abtransport von Sediment schafft mehr Platz für Fische.",
+   "Schaffung von neuen Strukturen durch Transport von Totholz und Sedimenten.",
+   "Der Abtransport von Totholz säubert das Gewässer."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ104",
+  "area": "GeÖ",
+  "text": "Welche Probleme verursachen Wasserkraftanlagen in Fließgewässern?",
+  "options": [
+   "Die Auswirkungen von Wasserkraftanlagen sind noch nicht ausreichend erforscht.",
+   "Fehlende Durchgängigkeit, unzureichende Restwassermengen, Fischschädigungen bei Turbinenpassage.",
+   "Durch Wasserkraftanlagen wird zwar der Wasserhaushalt beeinträchtigt, aber nicht die Fischbestände"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ105",
+  "area": "GeÖ",
+  "text": "Welche Ursachen sind hauptsächlich für das Verschwinden vieler Fischnährtiere verantwortlich?",
+  "options": [
+   "Zu hohe Nährstoff- und Sauerstoffgehalte, steigende Wassertemperatur.",
+   "Insektizide, Gewässerausbau und -verschmutzung.",
+   "Höhere Strömungsgeschwindigkeit und Hochwasser in Fließgewässern nach häufigen Starkregenereignissen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ106",
+  "area": "GeÖ",
+  "text": "Welche Vogelarten legen Bruthöhlen in steilen Uferabbrüchen an?",
+  "options": [
+   "Rauchschwalbe, Schwarzspecht.",
+   "Mehlschwalbe, Rohrdommel.",
+   "Uferschwalbe, Eisvogel."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ107",
+  "area": "GeÖ",
+  "text": "Welche Zeigerorganismen kommen häufig in Fließgewässern mit hohem Nährstoffgehalt vor?",
+  "options": [
+   "Wasserasseln",
+   "Steinfliegenlarven",
+   "Steinkrebse"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ108",
+  "area": "GeÖ",
+  "text": "Welche Zeigerorganismen kommen häufig in Fließgewässern mit übermäßigen Nährstoffgehalt vor?",
+  "options": [
+   "Steinfliegenlarven",
+   "Steinkrebse",
+   "Rote Zuckmückenlarven"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ109",
+  "area": "GeÖ",
+  "text": "Welche Zeigerorganismen kommen häufig in sehr sauberen Fließgewässern vor?",
+  "options": [
+   "Schlammröhrenwürmer",
+   "Steinfliegenlarven",
+   "Wasserasseln"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ110",
+  "area": "GeÖ",
+  "text": "Welchem Zweck dient die fischereiliche Hege?",
+  "options": [
+   "Ausschließliche Erhaltung fischereilich nutzbarer Raubfischbestände.",
+   "Ordnung und Sauberkeit am Gewässer",
+   "Erhaltung der natürlichen Ertrags- und Reproduktionsfähigkeit der Gewässer und der Fischbestände."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ111",
+  "area": "GeÖ",
+  "text": "Welchen Einfluss haben Querbauwerke (z. B. Wehre) auf die Fischbestände eines Fließgewässers?",
+  "options": [
+   "Sie verhindern Laichwanderungen, isolieren dadurch Fischbestände und verändern den Lebensraum.",
+   "Durch den Rückstau werden die Strömungsgeschwindigkeiten verringert, wodurch sich Fische besser erholen und besser abwachsen können.",
+   "Die Auswirkungen von Querbauwerken auf Fischbestände sind noch nicht ausreichend erforscht."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ112",
+  "area": "GeÖ",
+  "text": "Welchen Einfluss haben Querbauwerke (z.B. Wehre) auf Fließgewässer-Lebensräume?",
+  "options": [
+   "Durch den Rückhalt von Schwemmgut werden die flussabgelegenen Bereiche weniger stark verschmutzt.",
+   "Sie verlangsamen die Fließgeschwindigkeit des Gewässers. Dadurch verschlammt der Gewässergrund und die Wassertemperatur steigt.",
+   "Die Auswirkungen von Querbauwerken sind noch nicht ausreichend erforscht."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ113",
+  "area": "GeÖ",
+  "text": "Welchen Einfluss können Kormorane auf einen intakten Fischbestand in einem natürlichen Gewässer haben?",
+  "options": [
+   "Sie fressen nur kranke Fische und fördern so den Fischbestand.",
+   "Der Fischbestand kann ernsthaft gefährdet werden.",
+   "Sie vernichten meist eine bestimmte Fischart."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ114",
+  "area": "GeÖ",
+  "text": "Welchen Einfluss können landwirtschaftliche Flächen im Bereich von Gewässern haben?",
+  "options": [
+   "Bei Starkregen können Bodensubstrat und Dünger in das Gewässer eingetragen werden.",
+   "Der häufige Aufenthalt von Menschen und Fahrzeugen auf landwirtschaftlichen Flächen vergrämt Fischfresser wie Kormorane und Eisvögel, wodurch der Fischbestand steigt.",
+   "Landwirtschaftliche Flächen sind frei von Bäumen als Ansitzplätze, wodurch weniger Fischfresser wie Kormorane und Eisvögel den Fischbestand reduzieren."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ115",
+  "area": "GeÖ",
+  "text": "Welchen Nährstoffgehalt hat ein eutrophes Gewässer?",
+  "options": [
+   "Nährstoffgehalt hoch.",
+   "Nährstoffgehalt nicht bestimmbar.",
+   "Nährstoffgehalt gering."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ116",
+  "area": "GeÖ",
+  "text": "Welchen Nährstoffgehalt hat ein oligotrophes Gewässer?",
+  "options": [
+   "Nährstoffgehalt hoch.",
+   "Nährstoffgehalt nicht bestimmbar.",
+   "Nährstoffgehalt gering."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ117",
+  "area": "GeÖ",
+  "text": "Welchen Zweck hat das Schonmaß/Mindestmaß in Bezug auf die fischereiliche Hege?",
+  "options": [
+   "Die Fische sollen eine Größe erreichen, die sicherstellt, dass sie sich mindestens einmal in ihrem Leben fortgepflanzt haben.",
+   "Jungfische sollen im Familienverband aufwachsen können.",
+   "Es sollen viele große Fische im Gewässer vorkommen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ118",
+  "area": "GeÖ",
+  "text": "Welchen Zweck hat die Führung einer Fangstatistik?",
+  "options": [
+   "Eine Fangstatistik ermöglicht eine Einschätzung des Fischbestandes und der erfolgten Entnahmen.",
+   "Als Berechnungsgrundlage für den Wert des Fischereirechts.",
+   "Die Fangstatistik dient zur Kontrolle, wer die meisten Fische gefangen hat."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ119",
+  "area": "GeÖ",
+  "text": "Welchen Zweck hat die Schonzeit in Bezug auf die fischereiliche Hege?",
+  "options": [
+   "Diese Zeit soll gewährleisten, dass die Fische sich nicht an bestimmte Köder gewöhnen.",
+   "Die Schonzeit einer Fischart soll die ungestörte Fortpflanzung gewährleisten.",
+   "Die Schonzeit ist eine Ruhezeit für die Angler."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ120",
+  "area": "GeÖ",
+  "text": "Welcher Umweltfaktor beeinflusst die Wasserorganismen in den Flussmündungen am Meer besonders?",
+  "options": [
+   "Die stark schwankenden Windverhältnisse.",
+   "Der stark schwankende Salzgehalt.",
+   "Konstant niedrige Wassertemperaturen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ121",
+  "area": "GeÖ",
+  "text": "Welches Besatzmaterial sollte für Fischbesatzmaßnahmen gewählt werden, sofern die Besatzmaßnahme sinnvoll ist?",
+  "options": [
+   "Es sollten viele unterschiedliche Arten besetzt werden.",
+   "Es sollten fangfähige Fische besetzt werden.",
+   "Es sollten nur Fische besetzt werden, die der Fischpopulation im Besatzgewässer möglichst nahestehen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ122",
+  "area": "GeÖ",
+  "text": "Wer darf Fischbesatzmaßnahmen durchführen, sofern die Besatzmaßnahme sinnvoll ist?",
+  "options": [
+   "Immer der Gewässereigentümer.",
+   "Nur der Fischereiberechtigte / Fischereirechtsinhaber / Fischereipächter.",
+   "Jeder Erlaubnisscheininhaber"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ123",
+  "area": "GeÖ",
+  "text": "Weshalb sind Bisam und Nutria als gebietsfremde und invasive Art so problematisch?",
+  "options": [
+   "Sie ernähren sich teilweise von geschützten Großmuscheln und Amphibien.",
+   "Sie ernähren sich von Fischen und Fischlaich, wodurch die Bestände gefährdet werden können.",
+   "Sie ernähren sich von Pflanzen und tragen bei deren Zersetzung erhebliche Mengen an Nährstoffen ein."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ124",
+  "area": "GeÖ",
+  "text": "Wie lautet die richtige Reihenfolge der Regionen in einem Fließgewässer von der Quelle aus gesehen?",
+  "options": [
+   "Forellen-, Äschen-, Barben-, Brassen-(Blei, Brachsen), Kaulbarsch-/Flunderregion.",
+   "Forellen-, Äschen-, Barben-, Kaulbarsch-/Flunderregion, Brassen-(Blei, Brachsen)",
+   "Forellen-, Barben-, Äschen-, Brassen-(Blei, Brachsen), Kaulbarsch-/Flunderregion."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "GeÖ125",
+  "area": "GeÖ",
+  "text": "Wie lautet vereinfachend die richtige Reihenfolge der Nahrungskette in einem Gewässer?",
+  "options": [
+   "Raubfische und andere Räuber - Fried- und Jungfische - Phytoplankton - Zooplankton",
+   "Phytoplankton – Zooplankton – Fried- und Jungfische – Raubfische und andere Räuber",
+   "Zooplankton – Phytoplankton – Fried- und Jungfische – Raubfische und andere Räuber"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ126",
+  "area": "GeÖ",
+  "text": "Wie sollte sinnvoll angefüttert werden, ohne dass negative Folgen für die Gewässer entstehen?",
+  "options": [
+   "An mehreren Stellen in erreichbarer Entfernung und in ausreichender Menge, um von Fischen wahrgenommen zu werden.",
+   "In kleinen, dosierten Mengen.",
+   "In möglichst kurzer Zeit, unabhängig von der Menge."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ127",
+  "area": "GeÖ",
+  "text": "Womit beginnt die Nahrungskette in einem Gewässer?",
+  "options": [
+   "Ruderfußkrebse und Wasserflöhe.",
+   "Blau-, Grün- und Kieselalgen.",
+   "Raubfische und Räuber."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ128",
+  "area": "GeÖ",
+  "text": "Worauf sollte beim Watangeln geachtet werden?",
+  "options": [
+   "Man muss darauf achten, flache Uferbereiche generell nicht zu betreten.",
+   "Lebensräume heimischer Großmuscheln sollten nicht betreten werden.",
+   "Man sollte bevorzugt auf Kiesbänken bleiben, um durch die Trittbewegungen den Kies zu bewegen und so zu reinigen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ129",
+  "area": "GeÖ",
+  "text": "Worauf sollten Besatzfische vor der Besatzmaßnahme kontrolliert werden?",
+  "options": [
+   "Auf ihre Färbung und Gewicht.",
+   "Auf ihr Geschlecht.",
+   "Auf ihre Art und äußerlich erkennbare Krankheitsmerkmale."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "GeÖ130",
+  "area": "GeÖ",
+  "text": "Woraus besteht die Nahrung des Fischotters?",
+  "options": [
+   "Aus karpfenartigen Fischen.",
+   "Aus Fischen, Flusskrebsen, Amphibien und kleinen Wasservögeln.",
+   "Aus Fischen aller Arten bis etwa 25 cm Länge."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ131",
+  "area": "GeÖ",
+  "text": "Wovon ernähren sich Graureiher?",
+  "options": [
+   "Fische, Muscheln, Schnecken und großblättrige Wasserpflanzen.",
+   "Fische, Amphibien und kleinere Nagetiere.",
+   "Fische aller Arten bis etwa 15 cm Länge."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "GeÖ132",
+  "area": "GeÖ",
+  "text": "Wovon ernähren sich Kormorane?",
+  "options": [
+   "Fische aller Arten bis etwa 25 cm Länge.",
+   "Fische, Flusskrebse, Amphibien und kleine Wasservögel.",
+   "Fische aller Art und Größe."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk1",
+  "area": "Rk",
+  "text": "An welchen wasserbaulichen Anlagen darf aufgrund fischereilicher Vorschriften grundsätzlich nicht geangelt werden?",
+  "options": [
+   "An Schleusen und Anlegestellen.",
+   "An künstlichen Ufern mit einem Höhenunterschied von mehr als 1 m zur Wasseroberfläche.",
+   "An und in Fischwanderhilfen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk2",
+  "area": "Rk",
+  "text": "Dürfen Eingeweide geschlachteter Fische in das Gewässer geworfen werden?",
+  "options": [
+   "Ja, dadurch wird der Nährstoffgehalt des Wassers angereichert.",
+   "Nein, sie sind Abfall und müssen ordnungsgemäß entsorgt werden.",
+   "Ja, sie erhöhen das Nahrungsangebot für Raubfische."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk3",
+  "area": "Rk",
+  "text": "Dürfen Flusskrebse vorübergehend lebend aufbewahrt oder transportiert werden?",
+  "options": [
+   "Ja, auf einer trockenen Unterlage in einem dunklen Behältnis.",
+   "Ja, auf einer feuchten Unterlage in einem Transportbehältnis.",
+   "Nein, sie sind stets unverzüglich zu töten."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk4",
+  "area": "Rk",
+  "text": "Dürfen gemäß Waffengesetz beim Angeln stehende Messer mit mehr als 12 cm Klingenlänge mitgeführt werden?",
+  "options": [
+   "Ja, das Waffengesetz enthält keine Vorschriften zu stehenden Messern.",
+   "Nein, außerhalb von Gebäuden und umfriedeten Grundstücken sind stehende Messer nur bis zu einer Klingenlänge von 8,5 cm erlaubt.",
+   "Ja, solche Messer dürfen bei Fischerei und Jagd geführt werden, sonst nur in verschlossenen Behältnissen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk5",
+  "area": "Rk",
+  "text": "Gelten in den Bundesländern einheitliche Mindestmaße und Schonzeiten?",
+  "options": [
+   "Die Bundesländer können unterschiedliche Mindestmaße und Schonzeiten regeln.",
+   "Schonzeiten gelten bundesweit einheitlich, Mindestmaße bestimmen die Bundesländer.",
+   "Aus Gründen des Artenschutzes sind Mindestmaße und Schonzeiten überall in Deutschland einheitlich."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk6",
+  "area": "Rk",
+  "text": "Ist Wettfischen verboten?",
+  "options": [
+   "Ja, weil der „vernünftige Grund“ nach dem Tierschutzgesetz nicht gegeben ist.",
+   "Nein, Wettfischen ist nur eine andere Bezeichnung für Gemeinschaftsfischen.",
+   "Ja, weil die Ergebnisse zu Streit im Verein führen können."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk7",
+  "area": "Rk",
+  "text": "Können Fische Schmerzen und Leid empfinden?",
+  "options": [
+   "Fische können Leid empfinden. Ob Fische bewusst Schmerzen wahrnehmen können, ist nicht abschließend wissenschaftlich geklärt.",
+   "Fische sind empfindungslos, sie kennen weder Schmerzen noch Leid oder Stress.",
+   "Fische können Leid empfinden. Schmerzen nehmen sie gemäß den Ergebnissen der abgeschlossenen wissenschaftlichen Forschung überhaupt nicht wahr."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk8",
+  "area": "Rk",
+  "text": "Können Fische Stress empfinden?",
+  "options": [
+   "Fische empfinden Stress erheblich intensiver als andere Tiere, insbesondere Säugetiere.",
+   "Fische können Stress empfinden, etwa beim Drill und bei der Hälterung.",
+   "Fische sind empfindungslos, sie kennen weder Schmerzen noch Leid oder Stress."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk9",
+  "area": "Rk",
+  "text": "Nach welchen Gesichtspunkten soll Angelgerät zusammengestellt werden?",
+  "options": [
+   "Nach Zweckmäßigkeit und Tierschutz.",
+   "Nach Fischereirecht und Kosten.",
+   "Nach Zweckmäßigkeit und Kosten."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk10",
+  "area": "Rk",
+  "text": "Wann soll der Anhieb beim Biss erfolgen?",
+  "options": [
+   "Zwischen fünf und zehn Sekunden nach dem Biss, damit der Köder tief geschluckt wird.",
+   "Der günstigste Zeitpunkt ist je nach Fischart verschieden.",
+   "Unmittelbar nach dem Biss, um das zu tiefe Verschlucken des Köders zu vermeiden."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk11",
+  "area": "Rk",
+  "text": "Warum ist die Kenntnis über die Lage des Fischgehirns notwendig?",
+  "options": [
+   "Um den Schlag auf den Kopf bzw. Schädelknochen ausführen zu können und den Fisch tierschutzgerecht zu betäuben.",
+   "Um den Fisch mit dem ersten Schlag tierschutzgerecht zu töten.",
+   "Um mit einem gezielten Stich in den Kopf das schnelle Entbluten einzuleiten."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk12",
+  "area": "Rk",
+  "text": "Warum kann bei dem Zurücksetzen aller gefangenen Fische ein Verstoß gegen das Tierschutzgesetz vorliegen?",
+  "options": [
+   "Weil es zur guten anglerischen Praxis gehört, Fische mit tief geschlucktem Haken zu entnehmen und zu verwerten, unabhängig von der Größe und einer eventuellen Schonzeit.",
+   "Weil gegebenenfalls kein vernünftiger Grund für die Ausübung der Angelfischerei nach dem Tierschutzgesetz vorliegt.",
+   "Weil nur der Hegepflichtige darüber entscheiden darf, welche Fische zurückgesetzt werden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk13",
+  "area": "Rk",
+  "text": "Warum müssen ausgelegte Angeln ständig überwacht werden?",
+  "options": [
+   "Um sicherzustellen, dass der Köder an der gewünschten Stelle im Gewässer bleibt.",
+   "Damit die Rute in ihrer Position bleibt und ein gehakter Fisch ungehindert Schnur von der Rolle ziehen kann.",
+   "Damit dem gehakten Fisch durch vergebliche Fluchtversuche unnötiges Leiden erspart bleibt."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk14",
+  "area": "Rk",
+  "text": "Warum soll ein Fisch auf keinen Fall länger als notwendig lebend an der Luft gehalten werden?",
+  "options": [
+   "Weil der Fisch sonst Stresshormone ausschüttet, die seine Verwertbarkeit als Lebensmittel herabsetzen.",
+   "Weil Parasiten oder Krankheitserreger an und in den Fisch gelangen können.",
+   "Weil der Fisch dabei unnötigen Stress erleidet und im schlimmsten Fall erstickt."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk15",
+  "area": "Rk",
+  "text": "Warum soll ein gefangener Fisch nur mit nassen Händen angefasst werden?",
+  "options": [
+   "Damit möglichst keine Krankheitserreger oder Parasiten auf den Fisch übertragen werden.",
+   "Damit die schützende Schleimhaut des Fisches nicht geschädigt wird.",
+   "Damit man den Fisch sicherer halten kann."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk16",
+  "area": "Rk",
+  "text": "Was bedeutet Biotopschutz im Sinne des BNatSchG?",
+  "options": [
+   "Als Biotopschutz bezeichnet man die generelle Pflicht, Natur und Landschaft zu schützen.",
+   "Biotopschutz führt zu einem Verbot, in Brut- und Setzzeiten Wälder, naturnahe Wiesen und Gewässerrandstreifen zu betreten.",
+   "Der Schutz von bestimmten Teilen der Natur und Landschaft, die besondere Bedeutung als Lebensraum haben."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk17",
+  "area": "Rk",
+  "text": "Was bedeutet Hegepflicht?",
+  "options": [
+   "Die Pflicht, die Vielfalt an Tier- und Pflanzenarten im Gewässer und am Ufer zu erhöhen.",
+   "Die Pflicht, einen größtmöglichen Ertrag zu gewährleisten, der dem Bestand einer Art über einen unbestimmten Zeitraum entnommen werden kann.",
+   "Die Pflicht zur Erhaltung und Förderung eines der Größe, Beschaffenheit und Ertragsfähigkeit des Gewässers angepassten artenreichen und gesunden standortgerechten Fischbestandes."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk18",
+  "area": "Rk",
+  "text": "Was besagt § 1 Tierschutzgesetz?",
+  "options": [
+   "Niemand darf einem Tier ohne einen vernünftigen Grund Schmerzen, Leiden oder Schäden zufügen.",
+   "Niemand darf ohne Sachkunde ein Tier töten.",
+   "Niemand darf ohne vernünftigen Grund Pflanzen, Tiere oder Lebensräume beeinträchtigen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk19",
+  "area": "Rk",
+  "text": "Was ist beim Fischen an Bundeswasserstraßen zu beachten?",
+  "options": [
+   "Das Fischen ist nur von Booten mit Elektro- oder Verbrennungsmotor sowie vom Ufer aus gestattet.",
+   "Die Schifffahrt darf durch das Fischen nicht beeinträchtigt werden.",
+   "Das Fischen ist nur von verankerten oder sonst befestigten Booten sowie vom Ufer aus gestattet."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk20",
+  "area": "Rk",
+  "text": "Was ist ein Fischereipachtvertrag?",
+  "options": [
+   "Der Vertrag zwischen jedem einzelnen Angler oder Fischer mit dem Fischereiberechtigten, über den das Recht zum Fischfang für einen bestimmten Zeitraum übertragen wird.",
+   "Im Gegensatz zu einem Fischereivertrag regelt ein Fischereipachtvertrag auch die Nutzung der Ufer und angrenzenden Landflächen.",
+   "Ein Vertrag zur befristeten Übertragung eines Fischereirechts auf einen Pächter."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk21",
+  "area": "Rk",
+  "text": "Was ist vor dem Befahren von Gewässern mit Wasserfahrzeugen zu beachten?",
+  "options": [
+   "Es können Rechtsvorschriften bestehen, die das Befahren einschränken oder untersagen.",
+   "Das Fischen ist nur von verankerten oder sonst befestigten Booten aus gestattet.",
+   "Nur für Boote mit Elektro- oder Verbrennungsmotor benötigt man eine Erlaubnis des Gewässereigentümers oder Fischereipächters."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk22",
+  "area": "Rk",
+  "text": "Was muss neben den fischereirechtlichen Vorschriften beim Fischen ggf. besonders berücksichtigt werden?",
+  "options": [
+   "Bestimmungen zum Artenschutz und Tierschutz, um geschützte Arten zu erkennen und gefangene Fische sachgerecht zu behandeln.",
+   "Die landwirtschaftliche Nutzung der gewässerangrenzenden Flächen, um Schäden insbesondere im Pflanzenbau zu vermeiden.",
+   "Bestimmungen zum Jagdrecht, weil jedes Gewässer zu einem Jagdbezirk gehört."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk23",
+  "area": "Rk",
+  "text": "Was müssen Angler und Fischer beachten?",
+  "options": [
+   "Das Töten von Tieren ist in der Öffentlichkeitswahrnehmung ein sensibles und kontrovers diskutiertes Thema und sollte stets verantwortungsvoll erfolgen.",
+   "Ein jüngerer Angler sollte sich immer am Verhalten älterer Angler mit mehr Erfahrung orientieren.",
+   "Andere Personen sollten nicht erkennen können, wie viele Fische man gefangen hat und dem Gewässer entnimmt."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk24",
+  "area": "Rk",
+  "text": "Was sind Tagesfangbegrenzungen (Baglimits)?",
+  "options": [
+   "Begrenzung der Fangmenge in Kilogramm je Tag und Angler für eine bestimmte Fischart.",
+   "Begrenzung der Stückzahl je Tag und Angler für eine bestimmte Fischart.",
+   "Begrenzung der Fangtage je Angler für eine bestimmte Fischart."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk25",
+  "area": "Rk",
+  "text": "Was verlangt die Wasserrahmenrichtlinie (Richtlinie 2000/60/EG) der EU?",
+  "options": [
+   "Die Erreichung eines guten ökologischen und chemischen Zustands von natürlichen Oberflächengewässern bzw. des guten ökologischen Potenzials in stark veränderten oder künstlichen Oberflächengewässern.",
+   "Oberflächengewässer sauerstoff- und nährstoffreich zu halten, um so die Artenvielfalt zu erhöhen.",
+   "Einen dem Gewässer angepassten artenreichen, heimischen und gesunden Tier- und Pflanzenbestand aufzubauen und zu erhalten."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk26",
+  "area": "Rk",
+  "text": "Was versteht man im Fischereirecht unter dem Begriff ganzjährige Schonzeit?",
+  "options": [
+   "Zum Schutz der Pflanzen- und Tierwelt darf das Ufer eines Gewässers nicht betreten werden.",
+   "Die Fischart darf nicht gezielt befischt werden.",
+   "Das Gewässer darf nicht befischt werden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk27",
+  "area": "Rk",
+  "text": "Was versteht man im Fischereirecht unter dem Begriff Mindestmaß?",
+  "options": [
+   "Die Größe, die eine Fischart erreicht haben muss, um nicht mehr entnommen werden zu dürfen.",
+   "Die Größe, die eine Fischart erreicht haben muss, um entnommen werden zu dürfen.",
+   "Die Größe, die eine Fischart erreicht haben muss, um besetzt werden zu dürfen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk28",
+  "area": "Rk",
+  "text": "Was versteht man im Fischereirecht unter dem Begriff Schonzeit?",
+  "options": [
+   "Die Zeit, in der ein Gewässer nicht befischt werden darf.",
+   "Die Zeit, in der aus Hegegründen keine Erlaubnisscheine ausgegeben werden.",
+   "Die Zeit, in der eine Fischart nicht gezielt befischt werden darf."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk29",
+  "area": "Rk",
+  "text": "Was versteht man im Wasserrecht unter dem Begriff Gemeingebrauch?",
+  "options": [
+   "Das allen zustehende Recht, Gewässer ohne besondere Erlaubnis in einem bestimmten Ausmaß zu nutzen.",
+   "Der Begriff umfasst alle in dem Gewässer verbotenen Handlungen.",
+   "Gemeingebrauch sind Handlungen, die erlaubt sind, wenn ein gültiger Fischereischein und ein Erlaubnisschein vorliegen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk30",
+  "area": "Rk",
+  "text": "Was versteht man unter nachhaltiger Fischerei?",
+  "options": [
+   "Die Abschöpfung des natürlichen Fischertrages ohne Beeinträchtigung der Erhaltungsfähigkeit der Bestände.",
+   "Eine übermäßige Fischerei, die ohne Besatz zum Zusammenbruch der Bestände führt.",
+   "Eine Fischerei, bei der genau die Menge entnommener Fisch durch Besatz wieder aufgefüllt wird."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk31",
+  "area": "Rk",
+  "text": "Welche Anforderungen sind an das Betäuben und Töten von Fischen gestellt?",
+  "options": [
+   "Fische betäuben und töten darf nur, wer seit mindestens sechs Monaten einen Fischereischein besitzt.",
+   "Der Nachweis der Sachkunde (Kenntnisse und Fähigkeiten).",
+   "Fische betäuben und töten darf nur, wer einen gültigen Fischereischein besitzt."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk32",
+  "area": "Rk",
+  "text": "Welche Art des Angelns ist verboten?",
+  "options": [
+   "Wettfischen",
+   "Hegefischen.",
+   "Gemeinschaftsfischen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk33",
+  "area": "Rk",
+  "text": "Welche Auswirkungen hat ein Schutzgebiet auf die Fischerei?",
+  "options": [
+   "Fischereierlaubnisscheine sind wegen höherer Kosten für Naturschutz in der Regel teurer.",
+   "Die Fischereiausübung kann eingeschränkt oder verboten sein.",
+   "In Schutzgebieten ist stets jegliche Form der Fischerei verboten."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk34",
+  "area": "Rk",
+  "text": "Welche Eigentumsverhältnisse liegen bei Fischen in offenen Gewässern vor?",
+  "options": [
+   "Sie gehören dem Grundstückseigentümer.",
+   "Sie sind herrenlos.",
+   "Sie gehören dem Grundstückseigentümer, wenn das Gewässer höchstens 3 Hektar groß ist. Bei größeren Wasserflächen sind sie herrenlos."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk35",
+  "area": "Rk",
+  "text": "Welche Einschränkungen bei Freischneidearbeiten an Gewässern und auf anderen Flächen sind gemäß BNatSchG zu beachten?",
+  "options": [
+   "Das Gebot, in der Zeit vom 1. März bis 31. August nur handbetriebene Werkzeuge oder Maschinen mit Elektromotoren zu nutzen.",
+   "Das Gebot, in der Zeit vom 1. Oktober bis 31. März die geschützten Flächen höchstens in Kleingruppen bis drei Personen zu betreten.",
+   "Das grundsätzliche Verbot, Gehölze sowie Röhrichte in der Zeit vom 1. März bis 30. September zu schneiden oder zu beseitigen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk36",
+  "area": "Rk",
+  "text": "Welche Fanggeräte sind nach dem Fischereirecht grundsätzlich verboten?",
+  "options": [
+   "Schlepp- und Zugnetze.",
+   "Reusen und Langleinen.",
+   "Schlingen, Reißangeln, Harpunen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk37",
+  "area": "Rk",
+  "text": "Welche Fangmethode ist verboten?",
+  "options": [
+   "Fischen mit Haken mit Widerhaken.",
+   "Fischen mit totem Köderfisch aus demselben Gewässersystem.",
+   "Fischen mit lebendem Köderfisch."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk38",
+  "area": "Rk",
+  "text": "Welche Fische dürfen ohne vorherige Betäubung getötet werden?",
+  "options": [
+   "Alle Karpfenartigen.",
+   "Aale und Plattfische.",
+   "Nur Aale."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk39",
+  "area": "Rk",
+  "text": "Welche Flächen sind geschützte Biotope im Sinne des BNatSchG?",
+  "options": [
+   "Naturnahe Bereiche fließender und stehender Binnengewässer einschließlich ihrer Vegetation.",
+   "Kiesgruben und andere gewerbliche Flächen, von denen Teilbereiche zur Entwicklung einer Tier- und Pflanzenwelt aus der Nutzung genommen werden müssen.",
+   "Dauerhaft nicht mehr genutzte landwirtschaftliche Flächen, die sich naturnah entwickeln sollen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk40",
+  "area": "Rk",
+  "text": "Welche Pflicht ist mit dem Fischereirecht verbunden?",
+  "options": [
+   "Die Pflicht, regelmäßig Raubfische aus dem Gewässer zu entnehmen.",
+   "Die Hegepflicht.",
+   "Die Pflicht, regelmäßig den Fischfang auszuüben."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk41",
+  "area": "Rk",
+  "text": "Welche rechtlichen Folgen kann das Veröffentlichen von Fotos lebender Fische z.B. über soziale Netzwerke haben, auf denen der Augendrehreflex sichtbar ist?",
+  "options": [
+   "Es kann als Verstoß gegen das Tierschutzgesetz angezeigt werden.",
+   "Es kann zu einem Bußgeld führen, weil das Fotografieren lebender Fische nach dem Fischereigesetz nur unter Wasser erlaubt ist.",
+   "Es kann zu einer Nachfrage des Kreisveterinäramtes führen, weil der Augendrehreflex Hinweis auf eine Fischkrankheit ist."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk42",
+  "area": "Rk",
+  "text": "Welche Reihenfolge der Hilfsmittel ist bei der waidgerechten Entnahme zur Verwertung richtig?",
+  "options": [
+   "Landehilfe (z.B. Kescher), Hakenlöser/Hakenlösezange, Maßband, Schlagholz, scharfes Messer",
+   "Landehilfe (z.B. Kescher), Schlagholz, scharfes Messer, Waage, Hakenlöser/Hakenlösezange",
+   "Landehilfe (z. B. Kescher), Maßband, Schlagholz, scharfes Messer, Hakenlöser/Hakenlösezange"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk43",
+  "area": "Rk",
+  "text": "Welche Reihenfolge ist beim Töten eines Fisches richtig?",
+  "options": [
+   "Betäuben durch einen Schlag und Entbluten des Fisches durch einen Kiemenrundschnitt oder einen Herzstich (außer Aale und Plattfische).",
+   "Betäuben durch einen Schlag, einen die Wirbelsäule durchtrennenden Stich setzen und den Fisch sofort ausnehmen.",
+   "Kiemenrundschnitt oder Herzstich zum Betäuben und Entbluten setzen (außer Aale und Neunaugen)"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk44",
+  "area": "Rk",
+  "text": "Welche Verordnung muss beim Betäuben und Töten von Fischen beachtet werden?",
+  "options": [
+   "Bundeswildschutzverordnung",
+   "Bundesartenschutzverordnung",
+   "Tierschutz-Schlachtverordnung."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk45",
+  "area": "Rk",
+  "text": "Welchen Hintergrund hat die Einführung von Tagesfangbegrenzungen (Baglimits)?",
+  "options": [
+   "Hegemethode zur nachhaltigen anglerischen Nutzung von Fischbeständen",
+   "Methode zur Festlegung bestimmter Arten, die an einem Tag in dem Gewässer gefangen werden dürfen.",
+   "Methode zur Begrenzung der Zahl an Anglern je Gewässer."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk46",
+  "area": "Rk",
+  "text": "Welcher tierschutzrechtliche Grundsatz gilt für die Fischerei?",
+  "options": [
+   "Über einen Erlaubnisschein können die Vorschriften des Tierschutzgesetzes eingeschränkt werden.",
+   "Keinem Tier dürfen ohne vernünftigen Grund Schmerzen, Leiden oder Schäden zugefügt werden.",
+   "Das Tierschutzgesetz gilt nur für Säugetiere."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk47",
+  "area": "Rk",
+  "text": "Welches Hilfsmittel wird zum waidgerechten Betäuben des Fisches benutzt?",
+  "options": [
+   "Ein scharfkantiger Gegenstand.",
+   "Ein möglichst schwerer Gegenstand jeglicher Art.",
+   "Ein geeigneter stumpfer Gegenstand wie ein Schlagholz."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk48",
+  "area": "Rk",
+  "text": "Welches Hilfsmittel wird zur waidgerechten Tötung des Fisches benutzt?",
+  "options": [
+   "Jeder scharfkantige Gegenstand ist geeignet.",
+   "Ein möglichst schweres Schlagholz.",
+   "Ein geeignetes scharfes Messer."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk49",
+  "area": "Rk",
+  "text": "Wie muss ein maßiger Fisch, der verwertet werden soll, nach dem Anlanden behandelt werden?",
+  "options": [
+   "Der Fisch muss sofort betäubt und getötet werden, sofern nicht gehältert werden darf.",
+   "Der Fisch muss sofort gemessen und gewogen werden, die Daten sind unverzüglich auf der Fangmeldung einzutragen.",
+   "Der Fisch muss sofort auf Parasiten oder Krankheiten abgesucht und bei Befall unverzüglich zurückgesetzt werden."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk50",
+  "area": "Rk",
+  "text": "Wie müssen Aale getötet werden?",
+  "options": [
+   "Durch einen Stich in das Gehirn.",
+   "Durch einen die Wirbelsäule durchtrennenden Stich direkt hinter dem Kopf und sofortiges Herausnehmen der Eingeweide einschließlich des Herzens.",
+   "Durch Kiemenrundschnitt oder Herzstich."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk51",
+  "area": "Rk",
+  "text": "Wie müssen Flusskrebse, die verwertet werden dürfen, tierschutzgerecht getötet werden?",
+  "options": [
+   "Durch einen kräftigen Schlag auf das Nachhirn.",
+   "Sie sterben sofort, wenn sie plötzlich in um mindestens 10 Grad Celsius kälteres Wasser gesetzt werden.",
+   "Flusskrebse müssen einzeln in stark kochendes Wasser gegeben werden."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk52",
+  "area": "Rk",
+  "text": "Wie müssen Plattfische tierschutzgerecht getötet werden?",
+  "options": [
+   "Durch einen kräftigen Schlag auf das Nachhirn.",
+   "Durch einen schnellen Schnitt, der die Kehle und die Wirbelsäule durchtrennt.",
+   "Durch einen Stich in das Gehirn."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk53",
+  "area": "Rk",
+  "text": "Wie soll das Anlanden mittlerer und großer Fische erfolgen?",
+  "options": [
+   "Mit einem Senknetz (Senke).",
+   "Mit einem Wurfnetz.",
+   "Mit einem Unterfangkescher."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk54",
+  "area": "Rk",
+  "text": "Wie soll der Drill eines Fisches erfolgen?",
+  "options": [
+   "Angelschnur möglichst lose lassen, um die Gefahr eines Schnurbruches gering zu halten.",
+   "Angelschnur stets unter Spannung und den Drill so kurz wie möglich halten, ohne dass die Schnur reißt.",
+   "Angelschnur abwechselnd lose und unter Spannung halten, um den Drill abwechslungsreich zu gestalten."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Rk55",
+  "area": "Rk",
+  "text": "Wie soll ein Fisch, der nicht entnommen wird, behandelt werden?",
+  "options": [
+   "Der Fisch muss mit möglichst trockenen Händen sicher ergriffen, abgehakt, bis zum Ende des Fangtages gehältert und dann zurückgesetzt werden.",
+   "Der Fisch muss zügig abgehakt und für die Fangstatistik gemessen, gewogen sowie möglichst fotografiert werden.",
+   "Der Fisch muss vorsichtig mit nassen Händen abgehakt und wieder in das Fanggewässer zurückgesetzt werden."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk56",
+  "area": "Rk",
+  "text": "Wo sind die Schonmaße rechtlich geregelt?",
+  "options": [
+   "Innerhalb des Hoheitsgebietes in Fischereiverordnungen der Bundesländer, außerhalb in unmittelbar geltenden EU-Verordnungen.",
+   "Für heimische Arten im Fischereigesetz, für nichtheimische Arten in der Artenschutzverordnung.",
+   "In den jeweiligen Fischereigesetzen und Fischereiverordnungen der Länder oder im unmittelbar geltenden EU-Recht."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk57",
+  "area": "Rk",
+  "text": "Wo sind die Schonzeiten rechtlich geregelt?",
+  "options": [
+   "Vorrangig in den Fischereigesetzen und Fischereiverordnungen der Bundesländer, ergänzend in unmittelbar geltenden Vorschriften der EU und des Bundes",
+   "Für heimische Arten im Fischereigesetz, für nichtheimische Arten in der Artenschutzverordnung.",
+   "Innerhalb des Hoheitsgebietes in Fischereiverordnungen der Bundesländer, außerhalb in unmittelbar geltenden EU-Verordnungen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk58",
+  "area": "Rk",
+  "text": "Wo soll der Fischfang aus Gründen des Tierschutzes unterbleiben?",
+  "options": [
+   "An Orten, an denen das sichere Anlanden eines Fisches nicht möglich ist.",
+   "An sehr flachen Stellen.",
+   "An Stellen mit hohem Wellengang."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk59",
+  "area": "Rk",
+  "text": "Woran ist zu erkennen, dass ein Fisch tierschutzgerecht betäubt ist?",
+  "options": [
+   "Am Ausbleiben des Augendrehreflexes.",
+   "An unregelmäßigen oder fehlenden Bewegungen der Kiemendeckel.",
+   "An nur schwachen oder fehlenden Bewegungen der Flossen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Rk60",
+  "area": "Rk",
+  "text": "Worüber muss man sich vor dem Fischfang unbedingt informieren?",
+  "options": [
+   "Über die in dem Gewässer sowie am Ufer lebenden geschützten Tier- und Pflanzenarten.",
+   "Über das Wetter, insbesondere Windstärke und Niederschlagsmenge, sowie die Gewässerstruktur.",
+   "Über die vor Ort geltenden fischereirechtlichen und sonstigen Rechtsvorschriften, insbesondere Schonbestimmungen für Fische."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Rk61",
+  "area": "Rk",
+  "text": "Wozu ermächtigt das Fischereirecht?",
+  "options": [
+   "Zur Aneignung an zuvor herrenlosen Fischen.",
+   "Zur Aneignung an Fischen, Muscheln, Schnecken und Wasserpflanzen im Rahmen des Erlaubnisscheines.",
+   "Zur Aneignung von Fischen, die zuvor dem Grundstückseigentümer gehörte"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk1",
+  "area": "Gk",
+  "text": "Für welche Angelmethode ist die Multirolle besonders geeignet?",
+  "options": [
+   "Traditionell für das Meeresangeln, aber auch für das Spinnangeln.",
+   "Zum Stippangeln.",
+   "Die Multirolle wird ausschließlich beim Meeresangeln verwendet."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk2",
+  "area": "Gk",
+  "text": "Für welche Angelmethoden ist die Stationärrolle nicht geeignet?",
+  "options": [
+   "Fliegenfischen",
+   "Spinnfischen",
+   "Meeresangeln"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk3",
+  "area": "Gk",
+  "text": "Wann ist der Einsatz einer Laufpose einer Feststellpose vorzuziehen?",
+  "options": [
+   "Wenn Tiefe und Rutenläge gleich sind.",
+   "Wenn in einer Tiefe gefischt wird, welche die Rutenlänge übersteigt.",
+   "Wenn sehr weit ausgeworfen werden muss."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk4",
+  "area": "Gk",
+  "text": "Warum sollte eine Angelrute nicht über das angegebene Wurfgewicht belastet werden?",
+  "options": [
+   "Es besteht die Gefahr, dass die Schnur reißt.",
+   "Es besteht Bruchgefahr für die Rute.",
+   "Der Kraftaufwand für den Angler wird beim Drill zu groß."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk5",
+  "area": "Gk",
+  "text": "Warum sollte im Winter bei starkem Frost keine geflochtene Angelschnur benutzt werden?",
+  "options": [
+   "Weil die Schnur bei Frost elastischer wird.",
+   "Durch das Eindringen von Wasser in die Zwischenräume der Schnur kann die Schnur gefrieren und brechen.",
+   "Da bei Frost die Farbe der Schnur abblättert."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk6",
+  "area": "Gk",
+  "text": "Was bezeichnet man als „Drilling\"?",
+  "options": [
+   "Ein Vorfach mit drei Haken.",
+   "Wenn drei Fische auf einmal gefangen werden.",
+   "Ein zusammengesetzter Haken mit drei Spitzen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk7",
+  "area": "Gk",
+  "text": "Was ist bei den Schnurlaufringen immer wieder zu kontrollieren?",
+  "options": [
+   "Ob der Durchmesser der Ringe zur Schnurstärke passt.",
+   "Ob sie eingeschliffen sind und Rillen oder Risse aufweisen und ob die Ringbindungen noch fest sind.",
+   "Ob das Material durch UV-Strahlung ausgeblichen ist."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk8",
+  "area": "Gk",
+  "text": "Was ist bei einer Rute mit Kohlefaseranteil zu beachten?",
+  "options": [
+   "Die Rute leitet Strom.",
+   "Die Rute kann Rost ansetzen.",
+   "Die Rute kann abfärben."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk9",
+  "area": "Gk",
+  "text": "Was ist beim Angeln an Gewässern, in denen Berufsfischer tätig sind, zu beachten?",
+  "options": [
+   "Berufsfischer haben die Berechtigung das Angelgerät zu kontrollieren.",
+   "Es können sich Fanggeräte im Wasser befinden, die über Wasser schwer zu erkennen sind.",
+   "Es ist von einem sehr guten Fischbestand auszugehen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk10",
+  "area": "Gk",
+  "text": "Was ist charakteristisch für Trockenfliegen?",
+  "options": [
+   "Sie werden aus wasserabweisendem Material hergestellt.",
+   "Sie müssen nach dem Fischen speziell getrocknet werden.",
+   "Sie schwimmen auf der Wasseroberfläche."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk11",
+  "area": "Gk",
+  "text": "Was ist ein Knicklicht?",
+  "options": [
+   "Ein leuchtender Köder für Raubfische.",
+   "Eine Taschenlampe, die mehrere Farbeinstellungen hat.",
+   "Ein selbst leuchtender Bissanzeiger für das Nachtangeln."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk12",
+  "area": "Gk",
+  "text": "Was ist eine Köderfischsenke?",
+  "options": [
+   "Ein Fanggerät zum Fang von Kleinfischen.",
+   "Eine Art Blei zum Grundangeln.",
+   "Ein Lockmittel, das Köderfische anzieht."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk13",
+  "area": "Gk",
+  "text": "Was ist eine Ködernadel?",
+  "options": [
+   "Eine Nadel, um den Köder schonend aus dem Fischmaul zu lösen.",
+   "Eine Nadel zum Aufspießen von Ködern, um diese beim Transport zu sichern.",
+   "Eine Nadel zum Aufziehen des Köders auf den Angelhaken."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk14",
+  "area": "Gk",
+  "text": "Was ist eine monofile Angelschnur?",
+  "options": [
+   "Eine Angelschnur aus mehreren Fäden.",
+   "Monofile Schnüre sind stets hell gefärbt.",
+   "Eine einfädige Kunststoffschnur."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk15",
+  "area": "Gk",
+  "text": "Was ist eine multifile Angelschnur?",
+  "options": [
+   "Eine Schnur aus mehreren Farben.",
+   "Eine aus mehreren Fäden gedrehte oder geflochtene Schnur, die aus Kunststoff oder anderen Materialien besteht.",
+   "Eine Schnur, die biologisch abbaubar ist."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk16",
+  "area": "Gk",
+  "text": "Was ist eine Steckrute?",
+  "options": [
+   "Eine einteilige Rute, die in ein Futteral gesteckt wird.",
+   "Eine mehrteilige Rute, deren Teile ineinandergeschoben werden können.",
+   "Eine Angelrute, die aus zwei oder mehr zusammensteckbaren Teilen besteht."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk17",
+  "area": "Gk",
+  "text": "Was ist eine Teleskoprute?",
+  "options": [
+   "Eine mehrteilige Rute, deren Teile ineinandergeschoben werden können.",
+   "Eine besonders lange Angelrute.",
+   "Eine Angelrute, die aus zwei oder mehr zusammensteckbaren Teilen besteht."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk18",
+  "area": "Gk",
+  "text": "Was ist für die Multirolle charakteristisch?",
+  "options": [
+   "Die Schnurspule steht still",
+   "Die Schnurspule dreht sich.",
+   "Die Schnurspule hebt und senkt sich."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk19",
+  "area": "Gk",
+  "text": "Was ist für die Stationärrolle charakteristisch?",
+  "options": [
+   "Die Spule steht beim Einholen der Schnur fest.",
+   "Die Spule dreht sich um die eigene Achse.",
+   "Die Rollenachse steht nicht parallel zum Rutenschaft."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk20",
+  "area": "Gk",
+  "text": "Was ist für eine Feederrute charakteristisch?",
+  "options": [
+   "Posen lassen sich damit besonders gut auswerfen.",
+   "Sie ist federleicht.",
+   "Die sensible Endspitze zur Bissanzeige."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk21",
+  "area": "Gk",
+  "text": "Was können schadhafte Schnurlaufringe an der Angelrute zur Folge haben?",
+  "options": [
+   "Eine Beschädigung der Hauptschnur, die zum Abriss beim Drill führen kann.",
+   "Das Auswerfen des Köders wird beeinträchtigt.",
+   "Das Vorfach wird beschädigt. Die Hauptschnur nimmt keinen Schaden und kann nicht reißen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk22",
+  "area": "Gk",
+  "text": "Was sollte bei der Handhabung einer Teleskoprute beachten werden?",
+  "options": [
+   "Die Mittelteile werden zuletzt zusammengeschoben.",
+   "Sie muss nach dem Angeln mit einem Tuch getrocknet werden.",
+   "Die Spitze wird stets zuletzt eingeschoben; Vorsichtiges Zusammenschieben der einzelnen Teleskopteile."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk23",
+  "area": "Gk",
+  "text": "Was sollte beim Zusammenziehen eines Knotens bei einer monofilen Angelschnur beachtet werden?",
+  "options": [
+   "Um den Reibungswiderstand zu verringern, sollte die Schnur angefeuchtet werden.",
+   "Möglichst ruckartig anziehen, damit die Lagen ineinandergreifen.",
+   "Nicht zu fest anziehen, das erfolgt im Drill eines großen Fisches."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk24",
+  "area": "Gk",
+  "text": "Was sollte mit den ersten Metern der Hauptschnur gemacht werden, wenn diese aufgeraut sind?",
+  "options": [
+   "Der aufgeraute Abschnitt kann vorsichtig mit Schleifpapier geglättet werden",
+   "Der aufgeraute Abschnitt der Schnur sollte abgeschnitten und ordnungsgemäß entsorgt werden.",
+   "Solange die Schnur nur aufgeraut ist und nicht über die Hälfte angerissen, ist keine Handlung notwendig."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk25",
+  "area": "Gk",
+  "text": "Was versteht man unter Brandungsangeln?",
+  "options": [
+   "Eine besondere Art des Grundangelns vom Meeresstrand.",
+   "Das Angeln gegen den Wind.",
+   "Das Angeln bei Wellengang."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk26",
+  "area": "Gk",
+  "text": "Was versteht man unter Watfischen?",
+  "options": [
+   "Das Fischen im Wasser stehend oder im Wasser gehend.",
+   "Das lange Warten zwischen Biss und Anschlag.",
+   "Das Fischen vom Ufer aus."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk27",
+  "area": "Gk",
+  "text": "Was versteht man unter dem Begriff Pose?",
+  "options": [
+   "Ein Grundblei mit Auftrieb.",
+   "Die Körperhaltung des Anglers beim Wurf.",
+   "Ein auftreibender Bissanzeiger, der den Köder in einer bestimmten Wassertiefe hält."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk28",
+  "area": "Gk",
+  "text": "Was versteht man unter dem Begriff Schonhaken?",
+  "options": [
+   "Ein Haken ohne Spitze",
+   "Einen Haken ohne Widerhaken.",
+   "Ein Haken, der bei großen Fischen aufbiegt."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk29",
+  "area": "Gk",
+  "text": "Was versteht man unter dem Begriff Streetfishing?",
+  "options": [
+   "Das Angeln in städtischem Gebiet.",
+   "Wenn sich beim Angeln Fang an Fang reiht.",
+   "Das Angeln von einem Gehweg aus"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk30",
+  "area": "Gk",
+  "text": "Was versteht man unter dem Heißräuchern von Fisch?",
+  "options": [
+   "Das Räuchern bei über 65 Grad Celsius.",
+   "Das Räuchern bei nicht mehr als 20 Grad Celsius.",
+   "Wenn beim Braten von Fisch Rauch entsteht."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk31",
+  "area": "Gk",
+  "text": "Was versteht man unter dem Kalträuchern von Fisch?",
+  "options": [
+   "Wenn beim Braten von Fisch Rauch entsteht.",
+   "Das Räuchern bei über 65 Grad Celsius.",
+   "Das Räuchern bei nicht mehr als 20 Grad Celsius."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk32",
+  "area": "Gk",
+  "text": "Was versteht man unter den Begriffen Jerkbaits, Popper und Twister?",
+  "options": [
+   "Es handelt sich um Kunstköder zum Raubfischangeln.",
+   "Es handelt sich um Rutentypen für das Spinnangeln.",
+   "Es handelt sich um Karpfenköder aus Teig."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk33",
+  "area": "Gk",
+  "text": "Was versteht man unter einem Blinker?",
+  "options": [
+   "Einen Köder, der leuchtet.",
+   "Einen taumelnder Köder aus Metall.",
+   "Einen Köder, der um eine starre Achse rotiert."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk34",
+  "area": "Gk",
+  "text": "Was versteht man unter einem Boilie?",
+  "options": [
+   "Boilies sind aus Mais hergestellt, ähnlich wie Popcorn.",
+   "Boilies erwärmen das Wasser in ihrer Umgebung, um Fische anzulocken.",
+   "Boilies sind gekochte Teigkugeln zum Fang von Karpfenartigen (Cypriniden)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk35",
+  "area": "Gk",
+  "text": "Was versteht man unter einem Pilker?",
+  "options": [
+   "Ein Köder aus Gummi, der einen Fisch imitiert.",
+   "Ein Köder, der beim Brandungsangeln weit ausgeworfen wird.",
+   "Ein Pilker ist ein schwerer Metallköder, der durch Heben und Senken eine Beutefischbewegung imitiert."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk36",
+  "area": "Gk",
+  "text": "Was versteht man unter Schleppangeln?",
+  "options": [
+   "Das Angeln mit schwerer Ausrüstung.",
+   "Angeln vom fahrenden Boot, bei der Köder in größerem Abstand geführt werden.",
+   "Das Vertikalangeln unter dem Boot."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk37",
+  "area": "Gk",
+  "text": "Was wird als Rod-Pod bezeichnet?",
+  "options": [
+   "Ein Köder zum Raubfischangeln.",
+   "Ein Topf, in dem Ruten hochkant aufbewahrt werden.",
+   "Ein Rutenhalter, der vorwiegend beim Karpfenangeln eingesetzt wird."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk38",
+  "area": "Gk",
+  "text": "Welche allgemeine Regel für die Schnur- und Hakenwahl ist richtig?",
+  "options": [
+   "Schnur und Haken so stabil wie möglich.",
+   "Schnur so dünn wie möglich, Haken nicht größer als nötig.",
+   "Die Schnur nicht dünner als nötig, der Haken nicht kleiner als nötig."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk39",
+  "area": "Gk",
+  "text": "Welche allgemeine Regel gilt bei der Zusammenstellung von Haken, Schnur und Rute?",
+  "options": [
+   "Großer Haken, starke Schnur, weiche Rutenspitze; kleiner Haken, dünne Schnur, harte Rutenspitze.",
+   "Großer Haken, starke Schnur und steife Rutenspitze; kleiner Haken, dünne Schnur und weiche Rutenspitze.",
+   "Hakengröße, Schnurdurchmesser und Rute müssen nicht aufeinander abgestimmt sein."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk40",
+  "area": "Gk",
+  "text": "Welche allgemeine Regel ist bei der Wahl des Wirbels zu beachten?",
+  "options": [
+   "Der Wirbel sollte eine geringere Tragkraft als die Hauptschnur haben.",
+   "Der Wirbel sollte möglichst klein und unauffällig sein.",
+   "Der Wirbel sollte eine größere Tragfähigkeit als die Hauptschnur haben."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk41",
+  "area": "Gk",
+  "text": "Welche Angelhaken sollen beim Angeln auf Karpfenartige (Cypriniden) benutzt werden?",
+  "options": [
+   "Drillinge",
+   "Doppelhaken",
+   "Einfachhaken"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk42",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang kleiner Weißfische häufig angewandt?",
+  "options": [
+   "Brandungsangeln",
+   "Stippangeln",
+   "Spinnangeln"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk43",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Aal häufig angewandt?",
+  "options": [
+   "Fliegenfischen",
+   "Spinnangeln",
+   "Grundangeln"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk44",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Dorsch und Flunder häufig angewandt?",
+  "options": [
+   "Stippangeln",
+   "Brandungsangeln",
+   "Posenangeln"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk45",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Forellen häufig angewandt?",
+  "options": [
+   "Brandungsangeln",
+   "Stippangeln",
+   "Fliegenfischen"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk46",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Hecht und Zander häufig angewandt?",
+  "options": [
+   "Brandungsangeln",
+   "Stippangeln",
+   "Spinnangeln"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk47",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Hering häufig angewandt?",
+  "options": [
+   "Brandungsangeln",
+   "Paternosterangeln",
+   "Fliegenfischen"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk48",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Karpfen häufig angewandt?",
+  "options": [
+   "Grundangeln",
+   "Spinnangeln",
+   "Paternosterangeln"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk49",
+  "area": "Gk",
+  "text": "Welche Angelmethode wird für den Fang von Rotaugen häufig angewandt?",
+  "options": [
+   "Paternosterangeln",
+   "Spinnangeln",
+   "Posenangeln"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk50",
+  "area": "Gk",
+  "text": "Welche Besonderheit besitzt eine Selbsthakmontage?",
+  "options": [
+   "Der Angler kann sich bei dieser Montage leicht verletzen.",
+   "Der Anhieb kann erst spät nach dem Biss erfolgen.",
+   "Es muss kein unmittelbarer Anhieb nach dem Biss gesetzt werden."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk51",
+  "area": "Gk",
+  "text": "Welche Besonderheiten gibt es beim Streetfishing zu beachten?",
+  "options": [
+   "Es darf zu keiner Gefährdung von Passanten durch das Auswerfen oder Drillen kommen.",
+   "Nachts haben Angler reflektierende Kleidung zu tragen.",
+   "Die Straßenverkehrsordnung hebt das Fischereirecht auf."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk52",
+  "area": "Gk",
+  "text": "Welche Fischarten können mit einem toten Köderfisch beangelt werden?",
+  "options": [
+   "Schleie und Karpfen.",
+   "Zander, Aal, Hecht.",
+   "Alle Cypriniden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk53",
+  "area": "Gk",
+  "text": "Welche Gefahr besteht beim Watfischen und dem Tragen einer Wathose?",
+  "options": [
+   "Bei einem Sturz kann sich die Wathose mit Wasser füllen, wodurch es zum Ertrinken kommen kann.",
+   "Durch Überhitzung kann eine Dehydrierung des Anglers eintreten.",
+   "Bei einem Sturz drückt das Wasser die Hose an den Körper."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk54",
+  "area": "Gk",
+  "text": "Welche Köder werden in der Regel beim Grundangeln verwendet?",
+  "options": [
+   "Blinker, Spinner, Twister.",
+   "Künstliche Fliegen, Nymphen, Streamer.",
+   "Würmer, toter Köderfisch, Boilies."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk55",
+  "area": "Gk",
+  "text": "Welche Köder werden in der Regel beim Brandungsangeln verwendet?",
+  "options": [
+   "Maden, Mais, Teig.",
+   "Wattwürmer, Fetzenköder, Seeringelwürmer.",
+   "Blinker, Spinner, Twister."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk56",
+  "area": "Gk",
+  "text": "Welche Köder werden in der Regel beim Fliegenfischen verwendet?",
+  "options": [
+   "Künstliche Fliegen, Nymphen, Streamer.",
+   "Blinker, Spinner, Twister.",
+   "Wobbler"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk57",
+  "area": "Gk",
+  "text": "Welche Köder werden in der Regel beim Schleppangeln verwendet?",
+  "options": [
+   "Wobbler, Blinker, Gummifisch.",
+   "Watt- und Seeringelwurm",
+   "Maden, Mais, Teig."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk58",
+  "area": "Gk",
+  "text": "Welche Köder werden in der Regel beim Spinnangeln verwendet?",
+  "options": [
+   "Blinker, Spinner, Twister.",
+   "Mais und Made",
+   "Tauwurm, Mehlwurm, Mistwurm"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk59",
+  "area": "Gk",
+  "text": "Welche Köder werden in der Regel beim Stippangeln verwendet?",
+  "options": [
+   "Blinker, Spinner, Twister.",
+   "Watt- und Seeringelwurm",
+   "Maden, Mais, Teig."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk60",
+  "area": "Gk",
+  "text": "Welche Nachteile hat eine Steckrute gegenüber einer Teleskoprute?",
+  "options": [
+   "Die Steckrute hat in der Regel eine ungünstigere Transportlänge.",
+   "Die Steckrute ist anfälliger für Verschmutzungen.",
+   "Die Steckrute ist empfindlicher und anfälliger für Beschädigungen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk61",
+  "area": "Gk",
+  "text": "Welche Nachteile hat eine Teleskoprute gegenüber einer Steckrute?",
+  "options": [
+   "Die Rute hat bei gleicher Länge und gleichem Wurfgewicht eine schlechtere Aktion.",
+   "Die Rute ist kopflastig.",
+   "Die Rute hat eine kürzere Maximallänge."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk62",
+  "area": "Gk",
+  "text": "Welche Rutenringe werden am stärksten belastet?",
+  "options": [
+   "Alle Ringe werden gleich stark belastet.",
+   "Die nahe der Rolle gelegenen Ringe.",
+   "Spitzen- oder Endringe."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk63",
+  "area": "Gk",
+  "text": "Welche sind die wichtigsten Qualitätseinbußen bei einer zu lang andauernden unsachgemäßen Lagerung eines Fisches?",
+  "options": [
+   "Zunehmendes Keimwachstum und Veränderungen der Fleischbeschaffenheit.",
+   "Der Fisch verliert an Gewicht.",
+   "Erst nimmt das Keimwachstum zu, dann reduziert es sich wieder."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk64",
+  "area": "Gk",
+  "text": "Welchem Zweck dient die Schnurbremse bei einer Stationärrolle?",
+  "options": [
+   "Die Bremse blockiert, bevor der Fisch zu tief abtaucht.",
+   "Die Schnurbremse verhindert zu weite Würfe.",
+   "Der Grad des Bremsens kann der Reißfestigkeit der Schnur angepasst werden."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk65",
+  "area": "Gk",
+  "text": "Welchen Teil der Angelschnur bezeichnet der Angler als Vorfach?",
+  "options": [
+   "Nur die letzten 10 Zentimeter Schnur vor dem Haken.",
+   "Den letzten Meter der Hauptschnur.",
+   "Den Schnurteil zwischen Hauptschnur und Haken."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk66",
+  "area": "Gk",
+  "text": "Welchen Zweck hat ein Wirbel?",
+  "options": [
+   "Ein Wirbel vermeidet Schnurverdrehungen/Schnurdrall.",
+   "Der Wirbel verstärkt die Montage.",
+   "Durch den Wirbel entfallen schwer zu bindende Knoten."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk67",
+  "area": "Gk",
+  "text": "Welcher ist der wichtigste Gerätetest vor Beginn des Angelns?",
+  "options": [
+   "Überprüfung der Angel samt Montage durch Zugprobe und Einstellen der Bremse.",
+   "Hakengröße und Bremseinstellung müssen aufeinander abgestimmt werden.",
+   "Überprüfung der Rutenaktion durch Zugprobe."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk68",
+  "area": "Gk",
+  "text": "Welcher Kunstköder besitzt eine Tauchschaufel?",
+  "options": [
+   "Der Blinker",
+   "Der Wobbler",
+   "Der Spinner"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk69",
+  "area": "Gk",
+  "text": "Welches Bauteil der Angelrolle dient dazu, den Abriss der Schnur während des Drills zu verhindern?",
+  "options": [
+   "Die Kurbel",
+   "Die Schnurbremse",
+   "Der Bügel"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk70",
+  "area": "Gk",
+  "text": "Welches Blei wird in der Regel beim Brandungsangeln benutzt?",
+  "options": [
+   "Klemmblei",
+   "Krallenblei",
+   "Schrotblei"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk71",
+  "area": "Gk",
+  "text": "Welches Blei wird in der Regel beim Grundangeln benutzt?",
+  "options": [
+   "Klemmblei.",
+   "Blei, das im Bissanzeiger (Pose) integriert ist.",
+   "Sarg- und Birnenblei."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk72",
+  "area": "Gk",
+  "text": "Welches Blei wird in der Regel beim Posenangeln benutzt?",
+  "options": [
+   "Sarg- und Birnenblei.",
+   "Schrotbleie",
+   "Krallenblei"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk73",
+  "area": "Gk",
+  "text": "Welches Organ muss beim Ausnehmen eines Fisches separat entfernt werden?",
+  "options": [
+   "Die Schwimmblase",
+   "Der Magen",
+   "Die Niere."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk74",
+  "area": "Gk",
+  "text": "Wie beeinflussen Knoten die Tragfähigkeit der Schnur?",
+  "options": [
+   "Die Tragfähigkeit ist am Knoten höher.",
+   "Die Tragfähigkeit ist am Knoten geringer.",
+   "Die Tragfähigkeit verändert sich am Knoten nicht."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk75",
+  "area": "Gk",
+  "text": "Wie kann man Haken schonend aus dem Fischmaul entfernen?",
+  "options": [
+   "Durch schnelles ruckartiges Ziehen.",
+   "Lösezange, Hakenlöser.",
+   "Mit nassen Händen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk76",
+  "area": "Gk",
+  "text": "Wie nennt man eine Angelrolle mit rotierender Spule?",
+  "options": [
+   "Multirolle",
+   "Stationärrolle",
+   "Kapselrolle"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk77",
+  "area": "Gk",
+  "text": "Wie nennt man eine Angelrolle, bei der Rute und Rollenachse parallel zueinander stehen?",
+  "options": [
+   "Stationärrolle",
+   "Multirolle",
+   "Fliegenrolle"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk78",
+  "area": "Gk",
+  "text": "Wie sollte die Schnurbremse eingestellt sein?",
+  "options": [
+   "Nach der Reißfestigkeit der Vorfach- bzw. Hauptschnur.",
+   "So fest wie möglich, damit der Fisch keine Schnur abzieht.",
+   "Je kleiner der Haken, desto fester die Bremse."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk79",
+  "area": "Gk",
+  "text": "Wie werden Angelschnüre klassifiziert?",
+  "options": [
+   "Nach Farbe und Durchmesser.",
+   "Nach ihrem Durchmesser und ihrer Tragkraft.",
+   "Nach Durchmesser und Dehnbarkeit."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk80",
+  "area": "Gk",
+  "text": "Wie werden Fliegenschnüre klassifiziert?",
+  "options": [
+   "Nach der Länge.",
+   "Nach dem Gewicht (Schnurklassifizierung nach AFTMA).",
+   "Nach der Farbe (RAL Code)."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk81",
+  "area": "Gk",
+  "text": "Wodurch kann die senkrechte Stellung einer Pose im Wasser erreicht werden?",
+  "options": [
+   "Durch Beschwerung mit Gewichten oberhalb der Pose, die den Auftrieb der Pose nicht übersteigen.",
+   "Durch ein steiles Eintauchen der Pose nach dem Auswurf.",
+   "Durch Beschwerung mit Gewichten unterhalb der Pose, die den Auftrieb der Pose nicht übersteigen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk82",
+  "area": "Gk",
+  "text": "Wofür verwendet man einen Sbirolino?",
+  "options": [
+   "Für zielgenaue Würfe von kleinen Twistern im Nahbereich.",
+   "Zum weiten Auswerfen leichter Köder.",
+   "Zum Anfüttern mit Boilies."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk83",
+  "area": "Gk",
+  "text": "Woran erkennt man einen nicht mehr verzehrtauglichen Fisch?",
+  "options": [
+   "Wenn die Größe des Fisches erkennbar geschrumpft ist.",
+   "Wenn sich die Farbe des Fisches deutlich verändert hat.",
+   "An trüben Augen und einem starken Fischgeruch sowie einer schlechten Fleischbeschaffenheit (z.B. Überprüfung durch Drucktest)."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "Gk84",
+  "area": "Gk",
+  "text": "Worauf sollte beim Ausnehmen besonders geachtet werden?",
+  "options": [
+   "Dass beim Öffnen der Bauchdecke die Kiemen des Fisches nicht angeritzt werden.",
+   "Dass beim Öffnen der Bauchdecke die Gallenblase des Fisches nicht beschädigt wird.",
+   "Dass beim Öffnen der Bauchdecke der Fisch nicht unnötig verletzt wird."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "Gk85",
+  "area": "Gk",
+  "text": "Wovon sollte die Wahl der Angelschnur in erster Linie abhängen?",
+  "options": [
+   "Von der Zielfischart und der zu erwartenden Fischgröße sowie der Beschaffenheit des Angelgewässers.",
+   "Von der Zielfischart und der Wassertemperatur.",
+   "Von der Größe des Gewässers und der Zielfischart."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "Gk86",
+  "area": "Gk",
+  "text": "Wozu dient in der Montage die Beschwerung?",
+  "options": [
+   "Als Wurfgewicht und zum Austarieren der Tragkraft der Pose.",
+   "Damit sich die Pose nicht unnötig schnell abnutzt.",
+   "Damit beim Drill der Fisch nicht aus dem Wasser springt."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF1",
+  "area": "LsF",
+  "text": "Auf einem zugefrorenen See liegt eine 15 cm starke Schneedecke. Was wird zur Vermeidung von Sauerstoffmangel empfohlen?",
+  "options": [
+   "Das Schieben großflächiger Schneefenster",
+   "Das Schlagen vieler kleiner Eislöcher",
+   "Die Fütterung der Fische zur Konditionsstärkung"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF2",
+  "area": "LsF",
+  "text": "Aus welchen Gründen darf die obere Fischereibehörde Ausnahmen von den Bestimmungen über Mindestmaße und Schonzeiten zulassen?",
+  "options": [
+   "Bei Verbuttung von Fischbeständen.",
+   "Zur Förderung von Tourismus und Fremdenverkehr an Küstengewässern.",
+   "Für Lehr-, Versuchs- und Forschungszwecke."
+  ],
+  "correct": 2,
+  "note": "Das LFischG nennt wissenschaftliche Zwecke als Grund für Ausnahmen (§ 30)."
+ },
+ {
+  "id": "LsF3",
+  "area": "LsF",
+  "text": "Brauchen Personen ab vollendetem 14. Lebensjahr an jedem Gewässer in Schleswig-Holstein zum Angeln einen Fischereischein?",
+  "options": [
+   "Ja, grundsätzlich überall.",
+   "Nein, es gibt Ausnahmen an gewerblichen Angelteichen, auf gewerblichen Angelkuttern und an privaten Kleingewässern.",
+   "Nein, der Fischereiberechtigte kann Ausnahmen zulassen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF4",
+  "area": "LsF",
+  "text": "Braucht man an jedem Gewässer in Schleswig-Holstein einen Fischereierlaubnisschein?",
+  "options": [
+   "Ja",
+   "Nein, nur an Binnengewässern.",
+   "Nein, nur an Binnengewässern und Teilen von Küstengewässern mit selbständigen Fischereirechten."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF5",
+  "area": "LsF",
+  "text": "Darf ein Fischereiberechtigter die gesetzlich bestimmten Schonzeiten für sein Gewässer verändern?",
+  "options": [
+   "Ja, der Fischereiberechtigte ist für die Hege verantwortlich und kann Schonzeiten aus sachlichen Gründen erhöhen.",
+   "Ja, der Fischereiberechtigte ist für die Hege verantwortlich und kann Schonzeiten nach freiem Ermessen verändern.",
+   "Nein, die Vorgaben nach BiFVO und KüFVO gelten ausnahmslos."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF6",
+  "area": "LsF",
+  "text": "Darf ein Fischereiberechtigter die rechtlich bestimmten Mindestmaße für sein Gewässer verändern?",
+  "options": [
+   "Nein, die Vorgaben nach BiFVO und KüFVO gelten ausnahmslos.",
+   "Ja, der Fischereiberechtigte ist für die Hege verantwortlich und kann Mindestmaße aus sachlichen Gründen erhöhen.",
+   "Ja, der Fischereiberechtigte ist für die Hege verantwortlich und kann Mindestmaße nach freiem Ermessen verändern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF7",
+  "area": "LsF",
+  "text": "Den Fischereischein erteilt in Schleswig-Holstein grundsätzlich die obere Fischereibehörde. Wo kann der Fischereischein beantragt werden?",
+  "options": [
+   "für Angler bei der oberen Fischereibehörde, für Berufsfischer bei der obersten Fischereibehörde.",
+   "bei der für den Wohnort des Antragstellers zuständigen unteren Fischereibehörde.",
+   "über einen Onlinedienst im Internet sowie mit wenigen lokalen Ausnahmen bei der Ordnungsbehörde am Wohnort des Antragstellers."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF8",
+  "area": "LsF",
+  "text": "Die Aufsicht über die Fischerei ist eine Landesaufgabe. Von welchen Behörden wird sie wahrgenommen?",
+  "options": [
+   "Von der örtlich zuständigen Naturschutzbehörde und der oberen Fischereibehörde.",
+   "Von dem Wasserstraßen- und Schifffahrtsamt sowie der oberen Fischereibehörde.",
+   "Von der oberen Fischereibehörde und der Polizei."
+  ],
+  "correct": 2,
+  "note": "In Küstengewässern ist neben der oberen Fischereibehörde die Wasserschutzpolizei zuständig (§ 43 LFischG)."
+ },
+ {
+  "id": "LsF9",
+  "area": "LsF",
+  "text": "Dürfen Angelgeräte fangfertig an oder auf Gewässern mitgeführt werden, auf denen man nicht zum Fischfang berechtigt ist?",
+  "options": [
+   "Ja, aber nur, wenn mit diesen Geräten am gleichen Tag an anderen Gewässern geangelt wird.",
+   "Ja",
+   "Nein"
+  ],
+  "correct": 2,
+  "note": "§ 36 LFischG verbietet es, gebrauchsfertige Fanggeräte dort mitzuführen."
+ },
+ {
+  "id": "LsF10",
+  "area": "LsF",
+  "text": "Dürfen Kammschupper und Rundschupper in einem Behälter transportiert werden?",
+  "options": [
+   "Nein, weil die Kammschupper die Schleimhaut der Rundschupper verletzen können.",
+   "Nein, weil die Rundschupper die Schleimhaut der Kammschupper verletzen können.",
+   "Ja, solange die Fische gesund und erkennbar ohne Parasitenbefall sind."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF11",
+  "area": "LsF",
+  "text": "Erstreckt sich das Fischereirecht auch auf alle Entwicklungsstadien von Fischen im Sinne des LFischG?",
+  "options": [
+   "Ja.",
+   "Nein, auf den Laich der Fische erstreckt sich das Fischereirecht nicht.",
+   "Nein, nur auf alle Entwicklungsstadien der zoologisch zu den Fischen gehörenden Arten."
+  ],
+  "correct": 0,
+  "note": "Das Fischereirecht umfasst auch Laich und Brut (§ 3 LFischG)."
+ },
+ {
+  "id": "LsF12",
+  "area": "LsF",
+  "text": "Gibt es in Schleswig-Holstein Küstengewässer, an denen man zum Angeln einen Erlaubnisschein braucht?",
+  "options": [
+   "Ja, solche mit selbstständigen Fischereirechten, etwa die Schlei.",
+   "Nein, Küstengewässer sind frei zu beangeln.",
+   "Ja, ein Erlaubnisschein ist erforderlich in einem Streifen von 200 m zum Ufer."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF13",
+  "area": "LsF",
+  "text": "Gibt es in Schleswig-Holstein rechtliche Einschränkungen beim Nachtangeln?",
+  "options": [
+   "Nein, das Nachtangeln kann aber durch den Fischereiberechtigten oder Pächter eingeschränkt oder ausgeschlossen sein.",
+   "Nein, abgesehen von Schonzeiten kann Angeln nicht zeitlich eingeschränkt werden.",
+   "Ja, wenn Nachtangeln im Erlaubnisschein nicht ausdrücklich erlaubt ist muss das Angeln eine Stunde nach Sonnenuntergang eingestellt werden."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF14",
+  "area": "LsF",
+  "text": "Gibt es Teile von Flüssen, die nach dem LFischG als Küstengewässer gelten?",
+  "options": [
+   "Ja, bei allen Flüssen die letzten 3 km vor der Mündung.",
+   "Ja, sie sind in der Anlage zum LFischG genannt.",
+   "Nein, alle Flüsse sind Binnengewässer."
+  ],
+  "correct": 1,
+  "note": "Die Anlage nennt zum Beispiel Eider, Stör, Trave und Elbe."
+ },
+ {
+  "id": "LsF15",
+  "area": "LsF",
+  "text": "In einem Gewässer sterben mehrere Fischarten gleichzeitig. Was ist die vermutliche Ursache?",
+  "options": [
+   "Ein Umwelteinfluss",
+   "Eine Viruserkrankung",
+   "Ein Wurmbefall"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF16",
+  "area": "LsF",
+  "text": "In welchen Rechtsvorschriften sind die für den Fischfang verbotenen Mittel aufgeführt?",
+  "options": [
+   "Im Bundes- und im Landesnaturschutzgesetz.",
+   "Im Tierschutzgesetz.",
+   "Im Fischereigesetz sowie der Binnen- und der Küstenfischereiverordnung."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF17",
+  "area": "LsF",
+  "text": "Ist Angeln ohne Fischereierlaubnisschein eine Straftat, auch wenn kein Fangerfolg vorliegt?",
+  "options": [
+   "Ja, schon das Führen fangfertiger Geräte am Gewässer ist ohne Fischereierlaubnisschein verboten.",
+   "Nein, der Straftatbestand ist nur erfüllt, wenn weder ein Fischereischein noch ein Erlaubnisschein vorliegt.",
+   "Nein, erst der Fang eines Fisches erfüllt den Straftatbestand."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF18",
+  "area": "LsF",
+  "text": "Ist die Eisfischerei in Schleswig-Holstein erlaubt?",
+  "options": [
+   "Ja, wenn die Eisdicke 15 cm oder mehr beträgt.",
+   "Nein.",
+   "Ja, sie kann aber durch den Fischereiberechtigten oder Pächter eingeschränkt oder ausgeschlossen werden. Die Löcher im Eis müssen aber anschließend deutlich sichtbar gekennzeichnet werden."
+  ],
+  "correct": 2,
+  "note": "Die Pflicht zur Kennzeichnung der Löcher steht in § 11 der Binnenfischereiverordnung."
+ },
+ {
+  "id": "LsF19",
+  "area": "LsF",
+  "text": "Ist es in Schleswig-Holstein zulässig, an einem Gemeinschaftsfischen teilzunehmen?",
+  "options": [
+   "Nein, Gemeinschaftsfischen sind in Schleswig-Holstein grundsätzlich nicht erlaubt.",
+   "Ja, aber nur, wenn alle gefangenen Fische unverzüglich schonend zurückgesetzt werden.",
+   "Ja, sofern die rechtlichen Bedingungen für Gemeinschaftsfischen erfüllt sind."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF20",
+  "area": "LsF",
+  "text": "Ist in den Küstengewässern Schleswig-Holsteins der Gebrauch einer Harpune zum Fischfang zulässig?",
+  "options": [
+   "Nein",
+   "Ja",
+   "Ja, mit Ausnahmegenehmigung"
+  ],
+  "correct": 0,
+  "note": "Die Küstenfischereiverordnung verbietet stechende Fanggeräte wie Speere und Harpunen."
+ },
+ {
+  "id": "LsF21",
+  "area": "LsF",
+  "text": "Ist in Schleswig-Holstein der Fischfang in Fischwegen verboten?",
+  "options": [
+   "In Fischwegen gibt es keine Einschränkungen für den Fischfang.",
+   "In Fischwegen aller Art ist ausnahmslos jeder Fischfang verboten.",
+   "In Fischwegen ist Fischfang verboten, ausgenommen naturnahe Fischwege, die die ganze Gewässerbreite einnehmen."
+  ],
+  "correct": 2,
+  "note": "Das Verbot gilt auch 25 m ober- und unterhalb des Fischwegs (§ 34 LFischG)."
+ },
+ {
+  "id": "LsF22",
+  "area": "LsF",
+  "text": "Kann das Uferbetretungsrecht eingeschränkt oder aufgehoben werden?",
+  "options": [
+   "Ja, soweit das im öffentlichen Interesse oder zur Abwehr von Gefahren erforderlich ist.",
+   "Nein, das Uferbetretungsrecht gilt immer vorrangig.",
+   "Ja, der Grundstückseigentümer kann das im eigenen Ermessen entscheiden."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF23",
+  "area": "LsF",
+  "text": "Kann ein Fischereischein von der Ordnungsbehörde wieder eingezogen oder für ungültig erklärt werden?",
+  "options": [
+   "Nein, der Fischereischein gilt nach Erteilung lebenslang und kann nicht eingezogen werden.",
+   "Ja, wenn eine Straftat gleich welcher Art begangen wurde.",
+   "Ja, wenn Tatsachen bekannt werden, die eine Versagung rechtfertigen, etwa Verurteilungen wegen Fischwilderei, Urkundenfälschung oder Tierquälerei."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF24",
+  "area": "LsF",
+  "text": "Sind Mess- und Abhakmatten im Sinne des Tierschutzes sinnvoll?",
+  "options": [
+   "Ja, sie sind als schonende Unterlage zu verwenden, wenn Fische nach dem Fang fotografiert werden sollen.",
+   "Ja, sie können als schonende Unterlage für Fische genutzt werden, bei denen nach der Landung noch unklar ist, ob sie entnommen werden dürfen. Der Fisch kann darauf mit der gebotenen Sorgfalt behandelt werden.",
+   "Nein, sie dienen dem vereinfachten Messen und Wiegen, haben aber keine Bedeutung für den Tierschutz."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF25",
+  "area": "LsF",
+  "text": "Sollen beim Friedfischangeln Zwillings- oder Drillingshaken verwendet werden?",
+  "options": [
+   "Nein, die Verwendung wäre nicht tierschutzgerecht, da die Mehrfachhaken unnötige Verletzungen im Maul und Schlund des Fisches verursachen können.",
+   "Nein, weil der Fisch sie sofort bemerkt und den Köder nicht aufnimmt.",
+   "Ja, sie führen zu wesentlich besseren Fangerfolgen als Einzelhaken."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF26",
+  "area": "LsF",
+  "text": "Unterliegt Magnetfischen dem Fischereirecht?",
+  "options": [
+   "Nein, es ist aber eine dem Angeln ähnliche Betätigung und erfordert deshalb einen Fischereierlaubnisschein.",
+   "Ja, es darf nur von Personen ausgeübt werden, die einen gültigen Fischereischein sowie einen Erlaubnisschein für das Gewässer besitzen.",
+   "Nein, es ist kein Fischfang. Man benötigt aber die Erlaubnis des Gewässereigentümers sowie ggf. behördliche Genehmigungen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF27",
+  "area": "LsF",
+  "text": "Wann ist ein Gemeinschaftsfischen in Schleswig-Holstein zulässig?",
+  "options": [
+   "Wenn es dazu dient, Besatzfische für ein anderes Gewässer zu fangen.",
+   "Wenn der Fang sinnvoll verwertet wird und der Hegepflichtige der Veranstaltung zugestimmt hat.",
+   "Wenn die Fische nach Feststellung von Länge und Gewicht alle unverzüglich zurückgesetzt werden."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF28",
+  "area": "LsF",
+  "text": "Warum dürfen in Gewässern mit noch erhaltenen heimischen Krebsbeständen keine Aale besetzt werden?",
+  "options": [
+   "Flusskrebse gehören zum Nahrungsspektrum des Europäischen Aals.",
+   "Europäische Aale übertragen die Krebspest, die Krebsbestände vernichten können.",
+   "Der Bestand an Flusskrebsen wird beeinträchtigt, weil Aale und Flusskrebse Nahrungskonkurrenten sind."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF29",
+  "area": "LsF",
+  "text": "Warum unterscheidet man zwischen „offenen“ und „geschlossenen“ Gewässern?",
+  "options": [
+   "An offenen Gewässern darf kein Fischbesatz erfolgen.",
+   "Nur an offenen Binnengewässern besteht eine Hegepflicht.",
+   "Auf geschlossenen Gewässern darf man nur vom Ufer aus angeln."
+  ],
+  "correct": 1,
+  "note": "Die Hegepflicht gilt nur für offene Binnengewässer (§ 3 LFischG)."
+ },
+ {
+  "id": "LsF30",
+  "area": "LsF",
+  "text": "Was ist ein Hamen?",
+  "options": [
+   "Ein Fanggerät, das von einem Fischereifahrzeug durch das Wasser gezogen wird.",
+   "Eine Schnur, an der viele Haken mit kurzen Seitenarmen befestigt sind.",
+   "Ein Fischfanggerät mit beutelförmigem Netz, das von einem Rahmen umgeben ist und traditionell für den Aalfang benutzt wird."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF31",
+  "area": "LsF",
+  "text": "Was ist ein Schleppnetz?",
+  "options": [
+   "Ein Fanggerät, das von einer am Ufer befestigten Winde durch das Wasser gezogen wird.",
+   "Ein Fanggerät, das von einem Fischereifahrzeug durch das Wasser gezogen wird.",
+   "Ein Netzbeutel zum Abtransport gefangener Fische."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF32",
+  "area": "LsF",
+  "text": "Was ist ein Stellnetz?",
+  "options": [
+   "Ein Fanggerät, das von einer am Ufer befestigten Winde durch das Wasser gezogen wird.",
+   "Ein Fischfanggerät mit beutelförmigem Netz, das von einem Rahmen umgeben ist und traditionell für den Aalfang benutzt wird.",
+   "Ein passives Fanggerät, das von einem Fischereifahrzeug ausgesetzt wird und für eine bestimmte Zeit am Fangplatz verbleibt."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF33",
+  "area": "LsF",
+  "text": "Was ist eine Langleine?",
+  "options": [
+   "Eine auf einer großen Rollenspule befindliche Schnur von mindestens 250 m Länge.",
+   "Eine Schnur, an der viele Haken mit kurzen Seitenarmen befestigt sind.",
+   "Eine Leine zur Befestigung von Kennzeichnungsflaggen an Stellnetzen und Reusen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF34",
+  "area": "LsF",
+  "text": "Was ist eine Reuse?",
+  "options": [
+   "Ein Fanggerät, das von einer am Ufer befestigten Winde durch das Wasser gezogen wird.",
+   "Ein gestrecktes kegelförmiges Netz zum Fischfang, das am Gewässergrund befestigt wird und für eine bestimmte Zeit am Fangplatz verbleibt.",
+   "Ein meist quadratisches Netz, das senkrecht im Gewässer niedergelassen und schnell hochgezogen wird, insbesondere um Köderfische zu fangen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF35",
+  "area": "LsF",
+  "text": "Was ist Inhalt und Gegenstand des Fischereirechts?",
+  "options": [
+   "Es gibt die Befugnis, in einem Gewässer Pflanzen, Fische und Neunaugen zu hegen, zu fangen und sich anzueignen.",
+   "Es gibt die Befugnis, in einem Gewässer Fische, Neunaugen, Krebse und Muscheln zu hegen, zu fangen und sich anzueignen.",
+   "Es gibt die Befugnis, in einem Gewässer Fische und Amphibien zu hegen, zu fangen und sich anzueignen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF36",
+  "area": "LsF",
+  "text": "Was ist Magnetfischen?",
+  "options": [
+   "Kein Fischfang, sondern das Suchen nach Gegenständen aus Metall in einem Gewässer.",
+   "Fischfang mit Kunstködern, an denen Magnete die Haken in einer bestimmten Stellung halten.",
+   "Fischfang mit Kunstködern, denen Magnete eine besondere Beweglichkeit verleihen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF37",
+  "area": "LsF",
+  "text": "Was ist unter Verlandung zu verstehen?",
+  "options": [
+   "Das Zuschütten des Gewässers",
+   "Die Überflutung von Landflächen durch Anstau von Wasser.",
+   "Die langsame Verflachung eines Gewässers durch Pflanzenwachstum sowie Sand- und Staubeintrag."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF38",
+  "area": "LsF",
+  "text": "Was ist Ursache für die Eutrophierung von Gewässern?",
+  "options": [
+   "Die Nährstoffanreicherung",
+   "Die Einleitung von Pumpwässern aus Torfstichen",
+   "Die Kalkung von Teichen"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF39",
+  "area": "LsF",
+  "text": "Was sind ständige Fischereivorrichtungen?",
+  "options": [
+   "Leichte, bewegliche Fanggeräte, die über mindestens vier Wochen an einem Ort bleiben.",
+   "Baulich fest errichtete Fanggeräte, z.B. Aalfänge.",
+   "Leichte, bewegliche Fanggeräte, die über mindestens sechs Monate in einem Gewässer an wechselnden Orten bleiben."
+  ],
+  "correct": 1,
+  "note": "Gemeint sind dauerhaft am Ufer oder im Gewässerbett befestigte Anlagen (§ 18 LFischG)."
+ },
+ {
+  "id": "LsF40",
+  "area": "LsF",
+  "text": "Was versteht man unter Ausstickung?",
+  "options": [
+   "Das Fischsterben durch Sauerstoffmangel im Gewässer.",
+   "Eine Entfernung von Stickstoff aus dem Gewässer.",
+   "Das Ersticken der Fische an Land."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF41",
+  "area": "LsF",
+  "text": "Was versteht man unter dem Begriff Rachensperre?",
+  "options": [
+   "Eine krankhafte Veränderung der Kieferknochen, die das vollständige Schließen des Mauls verhindert.",
+   "Ein Hilfsmittel zum Offenhalten des Maules zum Hakenlösen bei Raubfischen.",
+   "Ein Verhalten von Raubfischen, bei denen sie reglos mit offenem Maul auf Beutetiere lauern."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF42",
+  "area": "LsF",
+  "text": "Was versteht man unter einem Fischschonbezirk?",
+  "options": [
+   "Ein naturschutzrechtlich geschützter Gewässerbereich, in dem regional festgelegte höhere Mindestmaße gelten.",
+   "Ein fischereirechtlich geschützter Gewässerteil, der für den Fischbestand in seiner Gesamtheit oder für bestimmte Fische, Neunaugen, Krebse oder Muscheln wichtig ist.",
+   "Ein naturschutzrechtlich geschützter Gewässerbereich, in dem alle Fischarten ganzjährig geschont sind."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF43",
+  "area": "LsF",
+  "text": "Was versteht man unter einem Laichschonbezirk?",
+  "options": [
+   "Ein naturschutzrechtlich zur Laichzeit von Fischen und Amphibien geschützter Gewässerteil",
+   "Ein fischereirechtlich geschützter Gewässerteil mit besonders geeigneten Laich- und Aufwuchsplätzen für Fische.",
+   "Ein naturschutzrechtlich zur Laichzeit der Amphibien geschützter Gewässerteil"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF44",
+  "area": "LsF",
+  "text": "Welche Anforderungen gelten bei der Verwendung von Köderfischen?",
+  "options": [
+   "Es gelten keine besonderen Anforderungen",
+   "Bei Verwendung in offenen Binnengewässern müssen die Köderfische aus dem Gewässersystem des Fanggewässers oder aus einer Aquakulturanlage stammen",
+   "Bei Verwendung in offenen Binnengewässern müssen die Köderfische tiefgefroren im Fachhandel beschafft werden"
+  ],
+  "correct": 1,
+  "note": "So steht es in § 8 der Binnenfischereiverordnung."
+ },
+ {
+  "id": "LsF45",
+  "area": "LsF",
+  "text": "Welche Angaben sollten bei der Entnahme von Wasserproben mit aufgenommen werden?",
+  "options": [
+   "Gewässer, Gemeinde, Gewässereigentümer, Datum, Wetter, entnommene Wassermenge, vermutetes Ergebnis der Untersuchung",
+   "Bundesland, Kreis oder kreisfreie Stadt, Gemeinde, Gewässer, Datum, Wetter",
+   "Gewässer und Entnahmestelle, Datum und Uhrzeit der Entnahme, Name und Anschrift des Probenehmers, wichtige Beobachtungen."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF46",
+  "area": "LsF",
+  "text": "Welche Art von Vorfach soll beim Raubfischangeln verwendet werden?",
+  "options": [
+   "In jedem Fall ein Stahlvorfach, möglichst ohne Knickstellen oder andere Beschädigungen.",
+   "Beim Spinnangeln ein Vorfach aus monofiler Schnur mit mindestens 30 cm Länge, um die Bewegung des Kunstköders nicht zu beeinträchtigen.",
+   "In jedem Fall ein Vorfach aus geflochtener Schnur mit mindestens 25 cm Länge und mindestens 10 kg Tragkraft."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF47",
+  "area": "LsF",
+  "text": "Welche Arten von Schonbezirken für die Fische gibt es?",
+  "options": [
+   "Fischschonbezirke und Laichschonbezirke.",
+   "Friedfischschonbezirke und Raubfischschonbezirke",
+   "Sommerlaicher-Schonbezirke und Winterlaicher-Schonbezirke"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF48",
+  "area": "LsF",
+  "text": "Welche Aussage zum Fischereipachtvertrag ist zutreffend?",
+  "options": [
+   "Fischereipachtverträge können mündlich oder schriftlich geschlossen werden, die Pachtzeit beträgt ausnahmslos mindestens 12 Jahre.",
+   "Fischereipachtverträge sind schriftlich abzuschließen, kürzere Pachtzeiten als 12 Jahre kann die obere Fischereibehörde zulassen.",
+   "Wer ein Fischereirecht pachten möchte muss seit mindestens drei Jahren einen gültigen Fischereischein besitzen."
+  ],
+  "correct": 1,
+  "note": "Ein Pachtvertrag läuft mindestens zwölf Jahre. Ausnahmen lässt die obere Fischereibehörde zu (§ 12 LFischG)."
+ },
+ {
+  "id": "LsF49",
+  "area": "LsF",
+  "text": "Welche Behältnisse sollten für die Entnahme von Wasserproben zur Beweissicherung und Untersuchung verwendet werden?",
+  "options": [
+   "Es sind Plastik- oder Aluminiumflaschen mit einem Volumen von 0,25 Liter zu verwenden, die zuvor mit Frischwasser ausgespült wurden.",
+   "Es sind Kanister mit einem Volumen von mindestens 3 Liter zu verwenden, die zuvor nicht mit ölhaltigen Inhalten in Berührung gekommen sind.",
+   "Es sind saubere Glas- oder Plastikflaschen mit einem Volumen von 1 Liter zu verwenden, die keine Reste des früheren Inhalts oder eines Spülmittels enthalten."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF50",
+  "area": "LsF",
+  "text": "Welche Behörde ist zuständig, Gebote und Verbote für Naturschutzgebiete zu regeln?",
+  "options": [
+   "Der Kreis oder die kreisfreie Stadt.",
+   "Die oberste Naturschutzbehörde.",
+   "Das Bundesamt für Naturschutz."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF51",
+  "area": "LsF",
+  "text": "Welche Daten sollten in einer Fangstatistik erfasst werden?",
+  "options": [
+   "Datum, Art, Länge, Gewicht oder Anzahl der Fische, Fischereiaufwand.",
+   "Datum, Art, vermutliches Alter, Köder, Besonderheiten, Wetter",
+   "Datum, Art, Ort, genauer Gewässerbereich, Wetter, Fangmethode, Gesamtgewicht"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF52",
+  "area": "LsF",
+  "text": "Welche Eigenschaften sind charakteristisch für einen Hecht/Schleiensee?",
+  "options": [
+   "Nährstoffreich und flach, stark verkrautet und klar.",
+   "Nährstoffreich und flach, stark verkrautet und trüb.",
+   "Nährstoffarm, klar, sauerstoffhaltig auch in größerer Tiefe."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF53",
+  "area": "LsF",
+  "text": "Welche Eigenschaften sind charakteristisch für einen Maränensee?",
+  "options": [
+   "Nährstoffreich und flach, stark verkrautet und klar.",
+   "Nährstoffreich und flach, stark verkrautet und trüb.",
+   "Nährstoffarm, klar, sauerstoffhaltig auch in größerer Tiefe."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF54",
+  "area": "LsF",
+  "text": "Welche Eigenschaften sind charakteristisch für einen Zandersee?",
+  "options": [
+   "Nährstoffreich und flach, stark verkrautet und klar.",
+   "Nährstoffreich und flach, stark verkrautet und trüb.",
+   "Nährstoffarm, klar, sauerstoffhaltig auch in größerer Tiefe."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF55",
+  "area": "LsF",
+  "text": "Welche Fischarten gehören zu den Barschartigen (Perciden)?",
+  "options": [
+   "Zander und Hecht.",
+   "Flussbarsch und Zander.",
+   "Kaulbarsch und Rotauge."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF56",
+  "area": "LsF",
+  "text": "Welche Fische sind keine heimischen Arten in den Gewässern des Landes Schleswig-Holstein?",
+  "options": [
+   "Karausche, Aland, Bitterling",
+   "Graskarpfen, Marmorkarpfen, Silberkarpfen, Schwarzmundgrundel",
+   "Rotfeder, Schlammpeitzger, Gründling"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF57",
+  "area": "LsF",
+  "text": "Welche Haiarten kommen regelmäßig in Nord- und Ostsee vor?",
+  "options": [
+   "Fuchshai, Ammenhai und Grundhai",
+   "Katzenhai, Dornhai und Heringshai.",
+   "Hundshai, Engelhai und Makrelenhai"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF58",
+  "area": "LsF",
+  "text": "Welche Krankheitsmerkmale lassen auf eine mögliche Infektion mit der Frühlingsvirämie (SVC) bei Karpfen schließen?",
+  "options": [
+   "Verkrümmte Körperhaltung, stark eingeschränkte Bewegungsfähigkeit",
+   "Glotzaugen, aufgetriebener Körper, Blutergüsse auf Organen und in der Muskulatur.",
+   "Perlartiger Hautausschlag."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF59",
+  "area": "LsF",
+  "text": "Welche Maßnahmen sind einzuleiten, wenn ein Fischsterben bemerkt wird?",
+  "options": [
+   "Die Polizei ist zu verständigen. Bei Verdacht auf meldepflichtige Fischkrankheiten ist auch die Veterinärbehörde in Kenntnis zu setzen. Zudem sollte die zuständige Wasserbehörde informiert werden.",
+   "Der örtliche Abfallbetrieb ist umgehend zu informieren, um die verendeten Fische unschädlich zu entsorgen. Zusätzlich ist es innerhalb einer Woche der oberen Fischereibehörde zu melden.",
+   "Die untere Wasserbehörde ist zu verständigen. Sie ermittelt die Ursache und koordiniert alle weiteren erforderlichen Maßnahmen."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF60",
+  "area": "LsF",
+  "text": "Welche Straftaten können dazu führen, dass einer Person der Fischereischein versagt oder entzogen wird, wenn diese rechtskräftig für die Straftat verurteilt wurde?",
+  "options": [
+   "Fischwilderei, Betrug, Urkundenfälschung.",
+   "Tierquälerei, Diebstahl, Unterschlagung.",
+   "Fischwilderei, Tierquälerei, fischereibezogene Fälschungsdelikte."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF61",
+  "area": "LsF",
+  "text": "Welcher Köder ist in Schleswig-Holstein verboten?",
+  "options": [
+   "Der lebende Köderfisch",
+   "Der Gummifisch",
+   "Der tote Köderfisch"
+  ],
+  "correct": 0,
+  "note": "Lebende Wirbeltiere sind als Köder verboten (§ 39 LFischG)."
+ },
+ {
+  "id": "LsF62",
+  "area": "LsF",
+  "text": "Welcher Lebensraum ist für den Wattwurm typisch?",
+  "options": [
+   "Sediment der Sand- und Schlickgründe nur der Nordsee.",
+   "Sediment der Sand- und Schlickgründe nur der Ostsee",
+   "Sediment der Sand- und Schlickgründe der Ost- und Nordsee."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF63",
+  "area": "LsF",
+  "text": "Wem ist der Fischereischein auf Verlangen vorzuzeigen?",
+  "options": [
+   "Amtlich bestätigten Fischereiaufsehern in Begleitung von Beamten der Landes- oder Bundespolizei.",
+   "Landes- und Bundespolizei sowie Zoll.",
+   "Polizei, Fischereiaufsehern, Fischereibehörden, Fischereirechtsinhabern und ggf. Fischereipächtern."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF64",
+  "area": "LsF",
+  "text": "Wem sind Fischereipachtverträge anzuzeigen oder zur Genehmigung vorzulegen?",
+  "options": [
+   "Der oberen Fischereibehörde.",
+   "Der örtlich zuständigen Naturschutzbehörde.",
+   "Der örtlich zuständigen Ordnungsbehörde."
+  ],
+  "correct": 0,
+  "note": "Der Verpächter legt den Vertrag innerhalb eines Monats der oberen Fischereibehörde vor (§ 12 LFischG)."
+ },
+ {
+  "id": "LsF65",
+  "area": "LsF",
+  "text": "Wer ist für die Untersuchung krankheitsverdächtiger Fische zuständig?",
+  "options": [
+   "Die obere Fischereibehörde.",
+   "Das örtlich zuständige Gesundheitsamt.",
+   "Das örtlich zuständige Veterinäramt."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF66",
+  "area": "LsF",
+  "text": "Weshalb ist in vielen Gewässern Schleswig-Holsteins Aalbesatz erforderlich?",
+  "options": [
+   "Wegen gestörter natürlicher Reproduktion des Aals in diesen Gewässern.",
+   "Wegen fehlenden Aufstiegs ausreichender Mengen an Jungaalen.",
+   "Wegen zu hoher Raubfischbestände"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF67",
+  "area": "LsF",
+  "text": "Wie heißt die in Schleswig-Holstein ursprüngliche einheimische Krebsart?",
+  "options": [
+   "Edelkrebs",
+   "Signalkrebs",
+   "Kamberkrebs"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF68",
+  "area": "LsF",
+  "text": "Wie ist das Fischereirecht der Binnenfischerei in Deutschland geregelt?",
+  "options": [
+   "Durch Landesrecht, insbesondere das LFischG und die BiFVO.",
+   "Durch die BiFVO sowie kommunale Vorschriften der Kreise und kreisfreien Städte.",
+   "Durch Bundesrecht, insbesondere das Seefischereigesetz."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF69",
+  "area": "LsF",
+  "text": "Wie muss ein Setzkescher beschaffen sein, um tierschutzgerecht angeln zu können?",
+  "options": [
+   "Er soll mindestens 3,50 m lang sein. Weitere Einzelheiten kann jeweils der Fischereiberechtigte des Gewässers regeln.",
+   "Er muss aus knotenlosem textilem Material bestehen, mindestens 3,50 m lang sein und einen Durchmesser von mindestens 0,50 m aufweisen.",
+   "Er muss mindestens 2,50 m lang sein und einen Durchmesser von mindestens 0,50 m aufweisen, das Material ist nicht vorgeschrieben."
+  ],
+  "correct": 1,
+  "note": "Diese Maße stehen in § 11 der Durchführungsverordnung zum LFischG."
+ },
+ {
+  "id": "LsF70",
+  "area": "LsF",
+  "text": "Wie müssen Material und Form einer für Fische vorgesehenen Hälterung beschaffen sein?",
+  "options": [
+   "Es gibt keine konkreten Vorgaben. Sie müssen aber vermeidbare Schädigungen der Fische ausschließen und Stress reduzieren.",
+   "Es sind zur Hälterung nur Setzkescher aus knotenlosem textilem Material und Rundbecken aus Kunststoff oder Glas (Aquarien) zugelassen.",
+   "Es gibt keine konkreten Vorgaben. Sie müssen es nur zulassen, dass viele Fische aufgenommen werden können und nach Möglichkeit unverletzt überleben."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF71",
+  "area": "LsF",
+  "text": "Wie sind Reihen von Stellnetzen und Aalreusen an ihren Enden in den schleswig-holsteinischen Küstengewässern zu kennzeichnen?",
+  "options": [
+   "Stellnetze mit zwei roten, Aalreusen mit zwei schwarzen Flaggen übereinander.",
+   "Mit einer schwarzen Flagge.",
+   "Mit einer roten Flagge."
+  ],
+  "correct": 0,
+  "note": "Zwei Flaggen übereinander stehen an den Enden einer Reihe, rot bei Netzen, schwarz bei Aalreusen."
+ },
+ {
+  "id": "LsF72",
+  "area": "LsF",
+  "text": "Wie soll mit kranken und verendeten Fischen im Gewässer verfahren werden?",
+  "options": [
+   "Die Fische sind herauszufangen und unschädlich zu entsorgen. Bei Verdacht auf eine meldepflichtige Fischkrankheit ist die örtlich zuständige Veterinärbehörde zu informieren.",
+   "Der Fischbestand ist sofort durch intensives Hegefischen zu verringern, um die Gefahr einer Ausbreitung der Krankheit zu verringern. Alle Fische sind unschädlich zu entsorgen.",
+   "Nach dem Verenden sind die Fische abzusammeln und sinnvoll zu verwerten, etwa durch Abgabe als Futtermittel an einen Wildpark."
+  ],
+  "correct": 0
+ },
+ {
+  "id": "LsF73",
+  "area": "LsF",
+  "text": "Wie unterscheidet sich der \"Zwergwels\" vom \"Europäischen Wels\"?",
+  "options": [
+   "Der Zwergwels hat keine Schwimmblase.",
+   "Die Schwanzflosse des Zwergwelses ist größer.",
+   "Der Zwergwels hat eine Fettflosse."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF74",
+  "area": "LsF",
+  "text": "Wo müssen bei einem Fischsterben in einem Fließgewässer Wasserproben zur Beweissicherung genommen werden?",
+  "options": [
+   "Es ist eine Probe unterhalb des Fischsterbens zu nehmen.",
+   "An der Stelle, wo das Fischsterben feststellbar ist sowie ober- und unterhalb aller in der Nähe befindlichen Einleitungen.",
+   "Es sind mindestens drei Proben direkt an der Stelle des Fischsterbens zu nehmen."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF75",
+  "area": "LsF",
+  "text": "Wofür werden die Mittel der Fischereiabgabe verwendet?",
+  "options": [
+   "Zur Finanzierung der Fischereiverwaltung.",
+   "Für Projekte zur Förderung der Fischerei, der Fischbestände und der Gewässer.",
+   "Zur Finanzierung der Fischereiaufsicht."
+  ],
+  "correct": 1
+ },
+ {
+  "id": "LsF76",
+  "area": "LsF",
+  "text": "Wozu dient der Hegeplan?",
+  "options": [
+   "Zur Bestimmung der jährlichen Besatzarten und -mengen.",
+   "Zur Festlegung nichtfischereilicher Naturschutzmaßnahmen an einem Gewässer für bis zu fünf Jahre.",
+   "Zur Festlegung fischereilicher Maßnahmen an einem Gewässer unter ökologischen Gesichtspunkten für bis zu fünf Jahre."
+  ],
+  "correct": 2,
+  "note": "Ein Hegeplan gilt drei bis fünf Jahre (§ 21 LFischG)."
+ },
+ {
+  "id": "LsF77",
+  "area": "LsF",
+  "text": "Zu welchen Zeiten muss die Krautung von Fließgewässern unterbleiben?",
+  "options": [
+   "Während der Frühjahrshochwasser.",
+   "Vom 1. Januar bis zum 15. April.",
+   "Vor und während der Schon- und Laichzeiten der jeweils vorkommenden Fischarten."
+  ],
+  "correct": 2
+ },
+ {
+  "id": "LsF78",
+  "area": "LsF",
+  "text": "Zwischen welchen Fischarten besteht eine starke Nahrungskonkurrenz?",
+  "options": [
+   "Zwischen Karpfen und Brassen.",
+   "Zwischen Schlei und Maräne.",
+   "Zwischen Brassen und Barsch."
+  ],
+  "correct": 0
+ }
+]

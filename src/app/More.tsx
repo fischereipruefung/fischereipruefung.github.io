@@ -1,14 +1,19 @@
 import { useRef, useState } from "react";
-import { exportState, importState, initialState } from "@/core/store";
-import type { AppState } from "@/core/store";
-import { PICTURED } from "@/data/species";
+import {
+  exportBackup,
+  importBackup,
+  initialState,
+  type Backup,
+} from "@/core/store";
+import { CATALOGS, type CatalogId } from "@/data/catalog";
+import { IMAGES } from "@/data/images";
 import { Back } from "./parts";
 import type { Store } from "./useStore";
 
-function download(state: AppState) {
+function download(backup: Backup) {
   const now = new Date();
   const url = URL.createObjectURL(
-    new Blob([exportState(state, now)], { type: "application/json" }),
+    new Blob([exportBackup(backup, now)], { type: "application/json" }),
   );
   const a = document.createElement("a");
   a.href = url;
@@ -18,14 +23,40 @@ function download(state: AppState) {
   window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
 }
 
-export function More({ state, update }: Store) {
+const names = (backup: Backup) =>
+  CATALOGS.filter((c) => backup.states[c.id])
+    .map((c) => c.name)
+    .join(", ");
+
+export function More({ catalog, update, choose, backup, restore }: Store) {
   const [message, setMessage] = useState("");
-  const [pending, setPending] = useState<AppState | null>(null);
+  const [pending, setPending] = useState<Backup | null>(null);
   const replace = useRef<HTMLDialogElement>(null);
   const reset = useRef<HTMLDialogElement>(null);
   return (
     <>
       <h1>Mehr</h1>
+      <h2 id="bundesland">Bundesland</h2>
+      <div className="field">
+        <select
+          aria-labelledby="bundesland"
+          value={catalog.id}
+          onChange={(e) => {
+            choose(e.target.value as CatalogId);
+            setMessage("");
+          }}
+        >
+          {CATALOGS.map((c) => (
+            <option key={c.id} value={c.id}>
+              {c.name}
+            </option>
+          ))}
+        </select>
+      </div>
+      <p>
+        Fragen, Prüfungsregeln und Lernstand gehören zum gewählten Bundesland.
+        Beim Wechsel bleibt dein Lernstand erhalten.
+      </p>
       <h2>Auf den Startbildschirm</h2>
       <p>
         <b>iPhone:</b> in Safari auf „Teilen“ und dann „Zum Home-Bildschirm“
@@ -38,13 +69,14 @@ export function More({ state, update }: Store) {
       <h2>Lernstand</h2>
       <p>
         Dein Lernstand liegt nur auf diesem Gerät. Mit einer Sicherungsdatei
-        nimmst du ihn auf ein anderes mit.
+        nimmst du ihn auf ein anderes mit. Sie enthält alle Bundesländer, in
+        denen du schon gelernt hast.
       </p>
       <div className="stack">
         <button
           type="button"
           className="button"
-          onClick={() => download(state)}
+          onClick={() => download(backup())}
         >
           Sicherung speichern
         </button>
@@ -58,7 +90,7 @@ export function More({ state, update }: Store) {
               const input = e.target;
               const file = input.files?.[0];
               if (!file) return;
-              const loaded = importState(await file.text());
+              const loaded = importBackup(await file.text());
               input.value = "";
               if (loaded) {
                 setMessage("");
@@ -82,36 +114,31 @@ export function More({ state, update }: Store) {
       </div>
       <p role="status">{message}</p>
       <h2>Über die App</h2>
-      <p>
-        Die 354 Fragen stammen aus Anlage 1 der Verordnung über die
-        Fischerprüfung in Nordrhein-Westfalen. Die Fragen F 4, 13, 44, 47 und 52
-        fehlen, weil sie seit dem 1. Juli 2026 gestrichen sind.
-      </p>
-      <p>
-        Der Katalog enthält keine Lösungen. Die Lösungen hier sind mit dem
-        Lösungsschlüssel abgeglichen, die Erklärungen sind nicht amtlich.
-      </p>
+      {catalog.about.map((text) => (
+        <p key={text}>{text}</p>
+      ))}
       <p>
         Dies ist kein Angebot einer Behörde oder eines Fischereiverbands. Die
         App sendet keine Daten.
       </p>
       <ul className="list links">
-        {PICTURED.length > 0 && (
-          <li>
-            <a href="#/mehr/bilder">Bildnachweise</a>
-          </li>
-        )}
         <li>
-          <a href="https://recht.nrw.de/lrgv/rechtsverordnung/03072026-verordnung-ueber-die-fischerpruefung/">
-            Verordnung über die Fischerprüfung
-          </a>
+          <a href="#/mehr/bilder">Bildnachweise</a>
         </li>
+        {catalog.links.map((l) => (
+          <li key={l.url}>
+            <a href={l.url}>{l.text}</a>
+          </li>
+        ))}
       </ul>
       <p className="muted small">Version {import.meta.env.VITE_APP_VERSION}</p>
 
       <dialog ref={replace} aria-labelledby="ersetzen">
         <h2 id="ersetzen">Lernstand ersetzen?</h2>
-        <p>Die Sicherung ersetzt deinen jetzigen Lernstand auf diesem Gerät.</p>
+        <p>
+          Die Sicherung ersetzt deinen jetzigen Lernstand auf diesem Gerät für:{" "}
+          {pending && names(pending)}.
+        </p>
         <div className="row pair">
           <button
             type="button"
@@ -124,7 +151,7 @@ export function More({ state, update }: Store) {
             type="button"
             className="button primary"
             onClick={() => {
-              if (pending) update(() => pending);
+              if (pending) restore(pending);
               replace.current?.close();
               setMessage("Sicherung geladen.");
             }}
@@ -136,8 +163,8 @@ export function More({ state, update }: Store) {
       <dialog ref={reset} aria-labelledby="loeschen">
         <h2 id="loeschen">Lernstand löschen?</h2>
         <p>
-          Fortschritt, Auswertung und Prüfungsergebnisse gehen verloren. Das
-          lässt sich nicht rückgängig machen.
+          Fortschritt, Auswertung und Prüfungsergebnisse für {catalog.name}{" "}
+          gehen verloren. Das lässt sich nicht rückgängig machen.
         </p>
         <div className="row pair">
           <button
@@ -151,7 +178,7 @@ export function More({ state, update }: Store) {
             type="button"
             className="button danger"
             onClick={() => {
-              update(initialState);
+              update(() => initialState(catalog));
               reset.current?.close();
               setMessage("Lernstand gelöscht.");
             }}
@@ -164,6 +191,10 @@ export function More({ state, update }: Store) {
   );
 }
 
+const CREDITS = Object.values(IMAGES)
+  .flatMap((i) => i ?? [])
+  .sort((a, b) => a.species.localeCompare(b.species, "de"));
+
 export function Credits() {
   return (
     <>
@@ -174,15 +205,10 @@ export function Credits() {
         teils zugeschnitten.
       </p>
       <ul className="list credits">
-        {PICTURED.map((s) => (
-          <li key={s.id}>
-            <b>{s.name}:</b> <a href={s.image!.source}>{s.image!.title}</a>,{" "}
-            {s.image!.author},{" "}
-            {s.image!.licenseUrl ? (
-              <a href={s.image!.licenseUrl}>{s.image!.license}</a>
-            ) : (
-              s.image!.license
-            )}
+        {CREDITS.map((i) => (
+          <li key={i.file}>
+            <b>{i.species}:</b> <a href={i.source}>{i.title}</a>, {i.author},{" "}
+            {i.licenseUrl ? <a href={i.licenseUrl}>{i.license}</a> : i.license}
           </li>
         ))}
       </ul>

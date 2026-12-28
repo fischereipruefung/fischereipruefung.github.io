@@ -30,6 +30,21 @@ it("enthält für Sachsen-Anhalt alle 619 Fragen", () => {
   expect(perArea("st")).toEqual([209, 108, 125, 177]);
 });
 
+it("enthält für Bayern die gültigen Textfragen und Bildfragen mit freiem Bild", () => {
+  // 974 Textfragen und 20 der 23 Bildfragen zu Fischarten
+  expect(perArea("by")).toEqual([338, 129, 133, 191, 203]);
+  const { questionById } = getCatalog("by");
+  // Im amtlichen PDF durchgestrichen
+  for (const id of ["1.132", "3.032", "5.054", "5.219", "B2.22"])
+    expect(questionById.has(id), id).toBe(false);
+  expect(questionById.get("1.026")).toMatchObject({ area: "1", correct: 2 });
+  expect(questionById.get("B2.3")).toMatchObject({
+    area: "1",
+    correct: 1,
+    image: "doebel",
+  });
+});
+
 it("zeigt zu jeder Bildfrage ein Bild", () => {
   for (const c of CATALOGS)
     for (const q of c.questions) {

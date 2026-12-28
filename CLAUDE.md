@@ -1,6 +1,6 @@
 # FischereiPrüfung
 
-Lern-App für die Fischerprüfung in Hessen, Nordrhein-Westfalen, Sachsen-Anhalt und Schleswig-Holstein als PWA. Aufbau nach dem Vorbild von `impfpass/impfpass.github.io`. Oberfläche, Kommentare und Commits auf Deutsch.
+Lern-App für die Fischerprüfung in Bayern, Hessen, Nordrhein-Westfalen, Sachsen-Anhalt und Schleswig-Holstein als PWA. Aufbau nach dem Vorbild von `impfpass/impfpass.github.io`. Oberfläche, Kommentare und Commits auf Deutsch.
 
 ## Befehle
 
@@ -11,12 +11,13 @@ Lern-App für die Fischerprüfung in Hessen, Nordrhein-Westfalen, Sachsen-Anhalt
 - `src/data/`: Bundesländer mit Fragen, Prüfungsregeln und Herkunft (`catalog.ts`, `questions/<land>.json`), Arten, Bildnachweise, Verwechslungspaare (`pairs.ts`), Rutenaufgaben.
 - `src/core/`: reine Funktionen ohne React: Kartenstapel, Prüfung, Auswertung, Speicher.
 - `src/app/`: Oberfläche. Seiten stehen als Hash in der Adresse (`App.tsx`).
-- `scripts/catalog/`: Texte der amtlichen Kataloge (`anlage1.txt` für NRW, `hessen.txt`, `sachsen-anhalt.txt`, `schleswig-holstein.txt`), Lösungen und Erklärungen (`answers.py` für NRW, `answers_sh.py`). `build.py` erzeugt daraus `src/data/questions/*.json`. Die JSON-Dateien nie von Hand ändern. Bei einem neuen amtlichen PDF zuerst `extract_<land>.py` ausführen.
+- `scripts/catalog/`: Texte der amtlichen Kataloge (`anlage1.txt` für NRW, `bayern.txt`, `hessen.txt`, `sachsen-anhalt.txt`, `schleswig-holstein.txt`), Lösungen und Erklärungen (`answers.py` für NRW, `answers_sh.py`). `build.py` erzeugt daraus `src/data/questions/*.json`. Die JSON-Dateien nie von Hand ändern. Bei einem neuen amtlichen PDF zuerst `extract_<land>.py` ausführen.
 - `docs/dev-log/`: Entwicklungsnotizen, eine Datei je Thema mit Datum im Namen und einem Abschnitt „Offen“. Nach größeren Änderungen ergänzen.
 
 ## Regeln
 
 - Lösungen NRW: Korrekturen in `scripts/catalog/answers.py` eintragen und `python3 scripts/catalog/build.py` ausführen. Der User hat alle 354 am 27.12.2026 mit dem Lösungsschlüssel abgeglichen. Danach nichts mehr ohne Rücksprache ändern.
+- Bayern: Fragen und Lösungen amtlich, der Katalog erscheint jedes Jahr neu. Durchgestrichene Fragen stehen in `bayern.txt` mit `[gestrichen]` und fallen weg. Die amtlichen Bilder sind geschützt. Fragen zu Fischarten bekommen eigene Bilder (`BAVARIAN_PICTURES` in `build.py`), die zu Insektenlarven, Gerät und Knoten fehlen.
 - Lösungen Hessen: amtlich, im PDF fett gedruckt, in `hessen.txt` mit Stern.
 - Sachsen-Anhalt: Lösungen amtlich, im Katalog steht die richtige Antwort immer zuerst. Der Wortlaut darf nicht geändert werden (§ 62 UrhG), auch keine Tippfehler. Die Quelle muss genannt bleiben. `passPerArea` fehlt, weil es keine Mindestzahl je Fachgebiet gibt.
 - Lösungen Schleswig-Holstein: Der Katalog nennt keine. 382 kommen aus wortgleichen Fragen in Hessen, 167 sind abgeleitet und stehen in `answers_sh.py`. Der User hat am 28.12.2026 die 15 unsicheren davon geprüft, danach nichts mehr ohne Rücksprache ändern. Die App sagt das unter „Mehr“.

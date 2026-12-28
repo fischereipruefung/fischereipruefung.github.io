@@ -1,3 +1,4 @@
+import by from "./questions/by.json";
 import he from "./questions/he.json";
 import nw from "./questions/nw.json";
 import sh from "./questions/sh.json";
@@ -51,6 +52,39 @@ export interface Catalog extends Source {
 }
 
 const SOURCES = [
+  {
+    id: "by",
+    name: "Bayern",
+    areas: [
+      { id: "1", name: "Fischkunde" },
+      { id: "2", name: "Gewässerkunde" },
+      { id: "3", name: "Schutz und Pflege der Fischgewässer, Fischhege" },
+      {
+        id: "4",
+        name: "Fanggeräte, fischereiliche Praxis, Behandlung gefangener Fische",
+      },
+      { id: "5", name: "Rechtsvorschriften" },
+    ],
+    questions: by,
+    // Art. 48 BayFiG, § 4 Abs. 4 und § 8 Abs. 1 AVBayFiG (Fassung ab 1.6.2025):
+    // höchstens ein Viertel aller und die Hälfte je Prüfungsgebiet falsch
+    exam: { perArea: 12, minutes: 60, passTotal: 45, passPerArea: 6 },
+    practical: false,
+    about: [
+      `Die ${by.length} Fragen und ihre Lösungen stammen aus den Prüfungsfragen 2026 der Staatlichen Fischerprüfung in Bayern (Bayerische Landesanstalt für Landwirtschaft, Stand 11. März 2026). Im Katalog durchgestrichene Fragen sind nicht dabei.`,
+      `Die amtlichen Bilder sind geschützt. Zu ${by.filter((q) => "image" in q).length} Fischarten zeigt die App deshalb andere Bilder als die Prüfung. Die übrigen Bildfragen fehlen, also ${23 - by.filter((q) => "image" in q).length} Fischarten sowie alle zu Insektenlarven, Angelgerät und Knoten. Du findest sie im amtlichen Katalog.`,
+    ],
+    links: [
+      {
+        text: "Prüfungsfragen 2026 (Download-Seite)",
+        url: "https://fischerpruefung-online.bayern.de/fprApp/verwaltung/Downloads",
+      },
+      {
+        text: "Verordnung zur Ausführung des Bayerischen Fischereigesetzes",
+        url: "https://www.gesetze-bayern.de/Content/Document/BayAVFiG/true",
+      },
+    ],
+  },
   {
     id: "he",
     name: "Hessen",

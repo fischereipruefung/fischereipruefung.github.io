@@ -10714,6 +10714,90 @@
   "correct": 1
  },
  {
+  "id": "B1.1",
+  "area": "2",
+  "text": "Welche Insektenlarve ist hier dargestellt?",
+  "options": [
+   "Steinfliegenlarve",
+   "Kleinlibellenlarve",
+   "Eintagsfliegenlarve"
+  ],
+  "correct": 2,
+  "drawing": "eintagsfliege.svg"
+ },
+ {
+  "id": "B1.2",
+  "area": "2",
+  "text": "Welche Insektenlarve ist hier dargestellt?",
+  "options": [
+   "Eintagsfliegenlarve",
+   "Steinfliegenlarve",
+   "Kleinlibellenlarve"
+  ],
+  "correct": 2,
+  "drawing": "kleinlibelle.svg"
+ },
+ {
+  "id": "B1.3",
+  "area": "2",
+  "text": "Welche Insektenlarve ist hier dargestellt?",
+  "options": [
+   "Eintagsfliegenlarve",
+   "Steinfliegenlarve",
+   "Kleinlibellenlarve"
+  ],
+  "correct": 1,
+  "drawing": "steinfliege.svg"
+ },
+ {
+  "id": "B1.4",
+  "area": "2",
+  "text": "Welche Insektenlarve ist hier dargestellt?",
+  "options": [
+   "Köcherfliegenlarve ohne Köcher",
+   "Kleinlibellenlarve",
+   "Eintagsfliegenlarve"
+  ],
+  "correct": 0,
+  "drawing": "koecherfliege_ohne.svg"
+ },
+ {
+  "id": "B1.5",
+  "area": "2",
+  "text": "Welche Insektenlarve ist hier dargestellt?",
+  "options": [
+   "Köcherfliegenlarve mit Köcher",
+   "Großlibellenlarve",
+   "Larve des Schlammröhrenwurms"
+  ],
+  "correct": 0,
+  "drawing": "koecherfliege_mit.svg"
+ },
+ {
+  "id": "B1.6",
+  "area": "2",
+  "text": "Welche Insektenlarve ist hier dargestellt?",
+  "options": [
+   "Großlibellenlarve",
+   "Larve des Wasserläufers",
+   "Köcherfliegenlarve ohne Köcher"
+  ],
+  "correct": 0,
+  "drawing": "grosslibelle.svg"
+ },
+ {
+  "id": "B2.1",
+  "area": "1",
+  "text": "Welche Fischart ist hier abgebildet?",
+  "options": [
+   "Bachforelle",
+   "Seesaibling",
+   "Bachsaibling"
+  ],
+  "correct": 1,
+  "image": "seesaibling"
+ },
+ {
   "id": "B2.2",
   "area": "1",
   "text": "Welche Fischart ist hier abgebildet?",
@@ -10870,6 +10954,18 @@
   "image": "schneider"
  },
  {
+  "id": "B2.15",
+  "area": "1",
+  "text": "Welche Fischart ist hier abgebildet?",
+  "options": [
+   "Zingel",
+   "Schrätzer",
+   "Streber"
+  ],
+  "correct": 1,
+  "image": "schraetzer"
+ },
+ {
   "id": "B2.16",
   "area": "1",
   "text": "Welche Fischart ist hier abgebildet?",
@@ -10904,6 +11000,18 @@
   ],
   "correct": 2,
   "image": "hecht"
+ },
+ {
+  "id": "B2.19",
+  "area": "1",
+  "text": "Welche Fischart ist hier abgebildet?",
+  "options": [
+   "Wildkarpfen",
+   "Lederkarpfen",
+   "Spiegelkarpfen"
+  ],
+  "correct": 2,
+  "image": "spiegelkarpfen"
  },
  {
   "id": "B2.20",
@@ -10952,5 +11060,281 @@
   ],
   "correct": 2,
   "image": "aland"
+ },
+ {
+  "id": "B3.1",
+  "area": "4",
+  "text": "Bei welcher Art der Fischerei wird dieser Rollentyp eingesetzt?",
+  "options": [
+   "beim Fliegenfischen",
+   "beim Spinnfischen",
+   "beim Hochseefischen"
+  ],
+  "correct": 0,
+  "drawing": "fliegenrolle.svg"
+ },
+ {
+  "id": "B3.2",
+  "area": "4",
+  "text": "Charakteristisch für die Stationärrolle ist",
+  "options": [
+   "der Schnurfangbügel für die Schnurführung",
+   "der Rollenfuß",
+   "die direkte Wicklung der Schnur auf dem Spulenkern"
+  ],
+  "correct": 0,
+  "drawing": "stationaerrolle.svg"
+ },
+ {
+  "id": "B3.3",
+  "area": "4",
+  "text": "Bei welcher Art der Fischerei wird dieser Rollentyp vorwiegend eingesetzt?",
+  "options": [
+   "Fliegenfischen",
+   "Grundangeln",
+   "Spinnfischen"
+  ],
+  "correct": 2,
+  "drawing": "multirolle.svg"
+ },
+ {
+  "id": "B3.4",
+  "area": "4",
+  "text": "Mit diesem künstlichen Köder („dropshot“) fischt man auf",
+  "options": [
+   "Zander",
+   "Elritzen",
+   "Nasen"
+  ],
+  "correct": 0,
+  "drawing": "gummifisch.svg"
+ },
+ {
+  "id": "B3.5",
+  "area": "4",
+  "text": "Was ist hier abgebildet?",
+  "options": [
+   "Futterkorb",
+   "Madenkörbchen",
+   "Futterspirale"
+  ],
+  "correct": 0,
+  "drawing": "futterkorb.svg"
+ },
+ {
+  "id": "B3.6",
+  "area": "4",
+  "text": "Die abgebildete Montage gehört zur Ausrüstung beim",
+  "options": [
+   "Spinnfischen",
+   "Fliegenfischen",
+   "Stippfischen"
+  ],
+  "correct": 0,
+  "drawing": "spinnmontage.svg"
+ },
+ {
+  "id": "B3.8",
+  "area": "4",
+  "text": "Abgebildet ist hier ein",
+  "options": [
+   "Echolot",
+   "elektronischer Bissanzeiger",
+   "Gerät zur Messung der Schnurlänge"
+  ],
+  "correct": 1,
+  "drawing": "bissanzeiger.svg"
+ },
+ {
+  "id": "B3.9",
+  "area": "4",
+  "text": "Bei welcher Montage wird dieser Haken eingesetzt?",
+  "options": [
+   "Haarmontage",
+   "Flugangel",
+   "Spinnfischen"
+  ],
+  "correct": 0,
+  "drawing": "haarmontage.svg"
+ },
+ {
+  "id": "B3.10",
+  "area": "4",
+  "text": "Bei der abgebildeten Fliege handelt es sich um",
+  "options": [
+   "eine Nymphe",
+   "eine Trockenfliege",
+   "einen Streamer"
+  ],
+  "correct": 1,
+  "drawing": "trockenfliege.svg"
+ },
+ {
+  "id": "B3.11",
+  "area": "4",
+  "text": "Die abgebildete Unterwasserposenmontage dient zum Fang von",
+  "options": [
+   "Welsen",
+   "Karpfen",
+   "Forellen"
+  ],
+  "correct": 0,
+  "drawing": "welsmontage.svg"
+ },
+ {
+  "id": "B3.12",
+  "area": "4",
+  "text": "Das abgebildete Gerät dient als",
+  "options": [
+   "Werkzeug zum Aufspüren von Tauwürmern",
+   "Landehilfe bei Raubfischen",
+   "Hakenlöser"
+  ],
+  "correct": 1,
+  "drawing": "lipgrip.svg"
+ },
+ {
+  "id": "B3.13",
+  "area": "4",
+  "text": "Was charakterisiert den abgebildeten Spinnköder?",
+  "options": [
+   "Er besitzt eine Tauchschaufel.",
+   "Er besitzt ein rotierendes Metallblatt.",
+   "Er besitzt keine beweglichen Teile."
+  ],
+  "correct": 1,
+  "drawing": "spinner.svg"
+ },
+ {
+  "id": "B3.14",
+  "area": "4",
+  "text": "Wofür wird der abgebildete Spezialkescher überwiegend eingesetzt?",
+  "options": [
+   "zum Hältern von Fischen beim Bootsangeln",
+   "zum waidgerechten Anlanden von Fischen an Steilufern und Spundwänden",
+   "zum Anlanden von Fischen, die aufgrund ihres Gewichts mit dem Teleskopkescher nicht gelandet werden können"
+  ],
+  "correct": 1,
+  "drawing": "spundwandkescher.svg"
+ },
+ {
+  "id": "B3.15",
+  "area": "4",
+  "text": "Bei welcher Angelmethode wird der abgebildete Unterfangkescher hauptsächlich eingesetzt?",
+  "options": [
+   "beim Stippfischen",
+   "beim Karpfenfischen",
+   "beim Fliegenfischen"
+  ],
+  "correct": 2,
+  "drawing": "watkescher.svg"
+ },
+ {
+  "id": "B3.16",
+  "area": "4",
+  "text": "Der abgebildete Köder ist",
+  "options": [
+   "ein taumelnder Reizköder aus Metall.",
+   "eine Fischimitation aus Gummi oder Weichplastik.",
+   "eine große Kunstfliege."
+  ],
+  "correct": 0,
+  "drawing": "blinker.svg"
+ },
+ {
+  "id": "B3.17",
+  "area": "4",
+  "text": "Bei welcher Angelmethode wird der abgebildete Kunstköder meist eingesetzt?",
+  "options": [
+   "beim Grundangeln",
+   "beim Fliegenfischen",
+   "beim Spinnfischen"
+  ],
+  "correct": 2,
+  "drawing": "wobbler.svg"
+ },
+ {
+  "id": "B4.1",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Hakenschaftknoten",
+   "Schlaufenverbindungsknoten",
+   "Blutknoten"
+  ],
+  "correct": 2,
+  "drawing": "blutknoten.webp"
+ },
+ {
+  "id": "B4.2",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Rapalaknoten",
+   "Blutknoten",
+   "Hakenschaftknoten"
+  ],
+  "correct": 2,
+  "drawing": "hakenschaftknoten.webp"
+ },
+ {
+  "id": "B4.3",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Blutknoten",
+   "Hakenschaftknoten",
+   "Rapalaknoten"
+  ],
+  "correct": 2,
+  "drawing": "rapalaknoten.webp"
+ },
+ {
+  "id": "B4.4",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Hakenschaftknoten",
+   "Rapalaknoten",
+   "Schlaufenverbindungsknoten"
+  ],
+  "correct": 2,
+  "drawing": "schlaufenverbindung.webp"
+ },
+ {
+  "id": "B4.5",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Schlaufenverbindungsknoten",
+   "Blutknoten",
+   "Spulenachsenknoten"
+  ],
+  "correct": 2,
+  "drawing": "spulenachsenknoten.webp"
+ },
+ {
+  "id": "B4.6",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Chirurgenknoten",
+   "Rapalaknoten",
+   "Blutknoten"
+  ],
+  "correct": 0,
+  "drawing": "chirurgenknoten.webp"
+ },
+ {
+  "id": "B4.7",
+  "area": "4",
+  "text": "Welcher Knoten ist hier abgebildet?",
+  "options": [
+   "Stopperknoten",
+   "Blutknoten",
+   "Clinch- oder Klammerknoten"
+  ],
+  "correct": 2,
+  "drawing": "clinchknoten.webp"
  }
 ]

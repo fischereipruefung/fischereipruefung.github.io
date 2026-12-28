@@ -31,11 +31,11 @@ it("enthält für Sachsen-Anhalt alle 619 Fragen", () => {
 });
 
 it("enthält für Bayern die gültigen Textfragen und Bildfragen mit freiem Bild", () => {
-  // 974 Textfragen und 20 der 23 Bildfragen zu Fischarten
-  expect(perArea("by")).toEqual([338, 129, 133, 191, 203]);
+  // 974 Textfragen, 23 zu Fischarten am Bild, 29 mit Zeichnung
+  expect(perArea("by")).toEqual([341, 135, 133, 214, 203]);
   const { questionById } = getCatalog("by");
   // Im amtlichen PDF durchgestrichen
-  for (const id of ["1.132", "3.032", "5.054", "5.219", "B2.22"])
+  for (const id of ["1.132", "3.032", "5.054", "5.219", "B2.22", "B3.7"])
     expect(questionById.has(id), id).toBe(false);
   expect(questionById.get("1.026")).toMatchObject({ area: "1", correct: 2 });
   expect(questionById.get("B2.3")).toMatchObject({
@@ -43,14 +43,34 @@ it("enthält für Bayern die gültigen Textfragen und Bildfragen mit freiem Bild
     correct: 1,
     image: "doebel",
   });
+  expect(questionById.get("B1.3")).toMatchObject({
+    area: "2",
+    correct: 1,
+    drawing: "steinfliege.svg",
+  });
+  expect(questionById.get("B4.7")).toMatchObject({
+    area: "4",
+    correct: 2,
+    drawing: "clinchknoten.webp",
+  });
 });
 
 it("zeigt zu jeder Bildfrage ein Bild", () => {
   for (const c of CATALOGS)
     for (const q of c.questions) {
       if (q.image) expect(IMAGES[q.image], `${c.id} ${q.id}`).toBeDefined();
-      else expect(q.text, `${c.id} ${q.id}`).not.toMatch(/abgebildet/);
+      else if (!q.drawing)
+        expect(q.text, `${c.id} ${q.id}`).not.toMatch(
+          /abgebildet|dargestellt/i,
+        );
     }
+});
+
+it("nutzt jede Zeichnung für genau eine Frage", () => {
+  const used = CATALOGS.flatMap((c) =>
+    c.questions.flatMap((q) => q.drawing ?? []),
+  );
+  expect(used.sort()).toEqual(readdirSync("public/zeichnungen").sort());
 });
 
 it.each(CATALOGS)("hat für $name eine lösbare Prüfung", (c) => {

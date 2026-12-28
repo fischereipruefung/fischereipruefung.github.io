@@ -3,8 +3,8 @@
 Aufruf: python3 scripts/catalog/extract_bayern.py PRUEFUNGSFRAGEN.pdf
 Nötig ist pdfplumber. Das PDF ist eine Tabelle mit den Spalten Sortierung,
 richtige Antwort, (Bild,) Frage und Antwort A bis C. Durchgestrichene Fragen gelten nicht
-mehr, das Skript kennzeichnet sie mit [gestrichen]. Von den Bildfragen liest es
-nur die zu den Fischarten (B2), alle Bilder sind geschützt. Danach build.py starten.
+mehr, das Skript kennzeichnet sie mit [gestrichen]. Die Bilder zu den Bildfragen
+(B1 bis B4) sind geschützt, das Skript liest nur den Text. Danach build.py starten.
 Quelle: https://fischerpruefung-online.bayern.de/fprApp/verwaltung/Downloads
 """
 
@@ -21,8 +21,13 @@ AREAS = {
     "3": "Schutz und Pflege der Fischgewässer, Fischhege",
     "4": "Fanggeräte, fischereiliche Praxis, Behandlung gefangener Fische",
     "5": "Rechtsvorschriften",
+    "B1": "Insektenlarven am Bild",
     "B2": "Fischarten am Bild",
+    "B3": "Angelgerät am Bild",
+    "B4": "Knoten am Bild",
 }
+# Im PDF mitten im Wort umbrochen
+BROKEN = {"Schlaufenverbindungskno ten": "Schlaufenverbindungsknoten", "Unterwasserposen-montage": "Unterwasserposenmontage"}
 ROW_ID = re.compile(r"(\d|B\d)\.(\d+)")
 
 
@@ -34,7 +39,10 @@ def cell(words):
         lines.setdefault(top, []).append(w["text"])
     text = "\n".join(" ".join(line) for line in lines.values())
     text = re.sub(r"(?<=\w)-\n(?!(?:und|oder|bzw)\b)", "-", text)
-    return re.sub(r"\s+(?=[?,;.])", "", re.sub(r"\s+", " ", text))
+    text = re.sub(r"\s+(?=[?,;.])", "", re.sub(r"\s+", " ", text))
+    for wrong, right in BROKEN.items():
+        text = text.replace(wrong, right)
+    return text
 
 
 def column_starts(words):

@@ -4998,6 +4998,38 @@ a) Giebel
 *b) Zobel
 c) Edelkrebs
 
+# B1: Insektenlarven am Bild
+
+1. Welche Insektenlarve ist hier dargestellt?
+a) Steinfliegenlarve
+b) Kleinlibellenlarve
+*c) Eintagsfliegenlarve
+
+2. Welche Insektenlarve ist hier dargestellt?
+a) Eintagsfliegenlarve
+b) Steinfliegenlarve
+*c) Kleinlibellenlarve
+
+3. Welche Insektenlarve ist hier dargestellt?
+a) Eintagsfliegenlarve
+*b) Steinfliegenlarve
+c) Kleinlibellenlarve
+
+4. Welche Insektenlarve ist hier dargestellt?
+*a) Köcherfliegenlarve ohne Köcher
+b) Kleinlibellenlarve
+c) Eintagsfliegenlarve
+
+5. Welche Insektenlarve ist hier dargestellt?
+*a) Köcherfliegenlarve mit Köcher
+b) Großlibellenlarve
+c) Larve des Schlammröhrenwurms
+
+6. Welche Insektenlarve ist hier dargestellt?
+*a) Großlibellenlarve
+b) Larve des Wasserläufers
+c) Köcherfliegenlarve ohne Köcher
+
 # B2: Fischarten am Bild
 
 1. Welche Fischart ist hier abgebildet?
@@ -5119,3 +5151,127 @@ c) Giebel
 a) Hasel
 b) Aitel (Döbel)
 *c) Nerfling (Aland)
+
+# B3: Angelgerät am Bild
+
+1. Bei welcher Art der Fischerei wird dieser Rollentyp eingesetzt?
+*a) beim Fliegenfischen
+b) beim Spinnfischen
+c) beim Hochseefischen
+
+2. Charakteristisch für die Stationärrolle ist
+*a) der Schnurfangbügel für die Schnurführung
+b) der Rollenfuß
+c) die direkte Wicklung der Schnur auf dem Spulenkern
+
+3. Bei welcher Art der Fischerei wird dieser Rollentyp vorwiegend eingesetzt?
+a) Fliegenfischen
+b) Grundangeln
+*c) Spinnfischen
+
+4. Mit diesem künstlichen Köder („dropshot“) fischt man auf
+*a) Zander
+b) Elritzen
+c) Nasen
+
+5. Was ist hier abgebildet?
+*a) Futterkorb
+b) Madenkörbchen
+c) Futterspirale
+
+6. Die abgebildete Montage gehört zur Ausrüstung beim
+*a) Spinnfischen
+b) Fliegenfischen
+c) Stippfischen
+
+7. [gestrichen] Welchen der abgebildeten Haken bezeichnet man als Schonhaken?
+*a) c)
+b) a)
+c) b)
+
+8. Abgebildet ist hier ein
+a) Echolot
+*b) elektronischer Bissanzeiger
+c) Gerät zur Messung der Schnurlänge
+
+9. Bei welcher Montage wird dieser Haken eingesetzt?
+*a) Haarmontage
+b) Flugangel
+c) Spinnfischen
+
+10. Bei der abgebildeten Fliege handelt es sich um
+a) eine Nymphe
+*b) eine Trockenfliege
+c) einen Streamer
+
+11. Die abgebildete Unterwasserposenmontage dient zum Fang von
+*a) Welsen
+b) Karpfen
+c) Forellen
+
+12. Das abgebildete Gerät dient als
+a) Werkzeug zum Aufspüren von Tauwürmern
+*b) Landehilfe bei Raubfischen
+c) Hakenlöser
+
+13. Was charakterisiert den abgebildeten Spinnköder?
+a) Er besitzt eine Tauchschaufel.
+*b) Er besitzt ein rotierendes Metallblatt.
+c) Er besitzt keine beweglichen Teile.
+
+14. Wofür wird der abgebildete Spezialkescher überwiegend eingesetzt?
+a) zum Hältern von Fischen beim Bootsangeln
+*b) zum waidgerechten Anlanden von Fischen an Steilufern und Spundwänden
+c) zum Anlanden von Fischen, die aufgrund ihres Gewichts mit dem Teleskopkescher nicht gelandet werden können
+
+15. Bei welcher Angelmethode wird der abgebildete Unterfangkescher hauptsächlich eingesetzt?
+a) beim Stippfischen
+b) beim Karpfenfischen
+*c) beim Fliegenfischen
+
+16. Der abgebildete Köder ist
+*a) ein taumelnder Reizköder aus Metall.
+b) eine Fischimitation aus Gummi oder Weichplastik.
+c) eine große Kunstfliege.
+
+17. Bei welcher Angelmethode wird der abgebildete Kunstköder meist eingesetzt?
+a) beim Grundangeln
+b) beim Fliegenfischen
+*c) beim Spinnfischen
+
+# B4: Knoten am Bild
+
+1. Welcher Knoten ist hier abgebildet?
+a) Hakenschaftknoten
+b) Schlaufenverbindungsknoten
+*c) Blutknoten
+
+2. Welcher Knoten ist hier abgebildet?
+a) Rapalaknoten
+b) Blutknoten
+*c) Hakenschaftknoten
+
+3. Welcher Knoten ist hier abgebildet?
+a) Blutknoten
+b) Hakenschaftknoten
+*c) Rapalaknoten
+
+4. Welcher Knoten ist hier abgebildet?
+a) Hakenschaftknoten
+b) Rapalaknoten
+*c) Schlaufenverbindungsknoten
+
+5. Welcher Knoten ist hier abgebildet?
+a) Schlaufenverbindungsknoten
+b) Blutknoten
+*c) Spulenachsenknoten
+
+6. Welcher Knoten ist hier abgebildet?
+*a) Chirurgenknoten
+b) Rapalaknoten
+c) Blutknoten
+
+7. Welcher Knoten ist hier abgebildet?
+a) Stopperknoten
+b) Blutknoten
+*c) Clinch- oder Klammerknoten

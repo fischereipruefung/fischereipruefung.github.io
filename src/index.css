@@ -368,6 +368,10 @@ button {
   background: #fff;
   object-fit: contain;
 }
+/* Papierton der Zeichnungen, damit kein Rand entsteht */
+.drawing {
+  background: #f4f1e8;
+}
 .compare {
   display: grid;
   gap: 0.75rem;

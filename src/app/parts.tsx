@@ -1,6 +1,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { ArrowLeft, Check, X } from "lucide-react";
 import { percent, type Tally } from "@/core/stats";
+import type { Question } from "@/data/catalog";
 import { IMAGES } from "@/data/images";
 
 export function Back({ to, children }: { to: string; children: ReactNode }) {
@@ -28,6 +29,23 @@ export function Picture({ id }: { id: string }) {
       />
     )
   );
+}
+
+/** Bild zu einer Prüfungsfrage: eigene Zeichnung oder Bild einer Art. */
+export function QuestionPicture({ question: q }: { question: Question }) {
+  if (q.drawing)
+    return (
+      <img
+        key={q.drawing}
+        className="fish drawing"
+        src={`/zeichnungen/${q.drawing}`}
+        alt="Zeichnung zur Frage"
+        width={960}
+        height={600}
+        loading="lazy"
+      />
+    );
+  return q.image && <Picture id={q.image} />;
 }
 
 /** Fortschritt als Pose auf der Wasserlinie. */

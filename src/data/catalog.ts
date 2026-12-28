@@ -20,6 +20,8 @@ export interface Question {
   correct: number;
   /** Bild zur Frage, Schlüssel in `images.json`. */
   image?: string;
+  /** Eigene Zeichnung zur Frage, Datei in `public/zeichnungen`. */
+  drawing?: string;
   note?: string;
 }
 
@@ -72,7 +74,7 @@ const SOURCES = [
     practical: false,
     about: [
       `Die ${by.length} Fragen und ihre Lösungen stammen aus den Prüfungsfragen 2026 der Staatlichen Fischerprüfung in Bayern (Bayerische Landesanstalt für Landwirtschaft, Stand 11. März 2026). Im Katalog durchgestrichene Fragen sind nicht dabei.`,
-      `Die amtlichen Bilder sind geschützt. Zu ${by.filter((q) => "image" in q).length} Fischarten zeigt die App deshalb andere Bilder als die Prüfung. Die übrigen Bildfragen fehlen, also ${23 - by.filter((q) => "image" in q).length} Fischarten sowie alle zu Insektenlarven, Angelgerät und Knoten. Du findest sie im amtlichen Katalog.`,
+      `Die amtlichen Bilder sind geschützt, die App zeigt deshalb andere als die Prüfung: freie Bilder der Fischarten und eigene Zeichnungen von Insektenlarven, Angelgerät und Knoten. Sieh dir die Originale vor der Prüfung im amtlichen Katalog an.`,
     ],
     links: [
       {

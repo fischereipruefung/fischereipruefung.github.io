@@ -7,10 +7,12 @@ import { IMAGES } from "@/data/images";
 import { PAIR_QUESTIONS } from "@/data/pairs";
 import { SPECIES } from "@/data/species";
 import { App } from "./App";
+import { QuestionPicture } from "./parts";
 
 const NW = getCatalog("nw");
 const HE = getCatalog("he");
 const SH = getCatalog("sh");
+const BY = getCatalog("by");
 
 beforeEach(() => localStorage.setItem(CHOICE_KEY, "nw"));
 
@@ -131,6 +133,13 @@ describe("Bundesland", () => {
     const rules = screen.getByText(/60 Fragen in 120 Minuten/).textContent;
     expect(rules).toContain("ab 45 richtigen Antworten.");
     expect(rules).not.toContain("mindestens");
+  });
+
+  it("zeigt in Bayern zu Geräten und Knoten eine Zeichnung", () => {
+    render(<QuestionPicture question={BY.questionById.get("B4.7")!} />);
+    const image = screen.getByRole("img");
+    expect(image.getAttribute("src")).toBe("/zeichnungen/clinchknoten.webp");
+    expect(image.getAttribute("alt")).toBe("Zeichnung zur Frage");
   });
 
   it("zeigt in Schleswig-Holstein zu Artenfragen das Bild", () => {

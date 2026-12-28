@@ -49,6 +49,17 @@ BAVARIAN_PICTURES = {
     "Schleie": "schleie",
     "Nerfling (Aland)": "aland",
 }
+# Eigene Zeichnungen aus scripts/drawings in der Reihenfolge der Fragen, ein Strich heißt gestrichen
+BAVARIAN_DRAWINGS = {
+    "B1": "eintagsfliege.svg kleinlibelle.svg steinfliege.svg koecherfliege_ohne.svg koecherfliege_mit.svg grosslibelle.svg",
+    "B3": "fliegenrolle.svg stationaerrolle.svg multirolle.svg gummifisch.svg futterkorb.svg spinnmontage.svg - bissanzeiger.svg"
+    " haarmontage.svg trockenfliege.svg welsmontage.svg lipgrip.svg spinner.svg spundwandkescher.svg watkescher.svg"
+    " blinker.svg wobbler.svg",
+    "B4": "blutknoten.webp hakenschaftknoten.webp rapalaknoten.webp schlaufenverbindung.webp spulenachsenknoten.webp"
+    " chirurgenknoten.webp clinchknoten.webp",
+}
+# Prüfungsgebiet der Bildfragen, nach dem Ausbildungsplan der LfL
+BAVARIAN_AREAS = {"B1": "2", "B2": "1", "B3": "4", "B4": "4"}
 
 
 def join(a, b):
@@ -139,9 +150,11 @@ def bayern():
         if q["text"].startswith("[gestrichen]"):
             continue
         area, number = q["id"].split(".")
-        if area == "B2":
-            # Die amtlichen Bilder sind geschützt, die App zeigt ein eigenes
-            q["area"] = "1"
+        # Die amtlichen Bilder sind geschützt, die App zeigt eigene
+        q["area"] = BAVARIAN_AREAS.get(area, area)
+        if area in BAVARIAN_DRAWINGS:
+            q["drawing"] = BAVARIAN_DRAWINGS[area].split()[int(number) - 1]
+        elif area == "B2":
             q["image"] = BAVARIAN_PICTURES[q["options"][q["correct"]]]
             if q["image"] not in images:
                 without.append(q["image"])
@@ -149,7 +162,7 @@ def bayern():
         else:
             q["id"] = f"{area}.{number:0>3}"
         out.append(q)
-    assert all("correct" in q for q in out) and len(out) + len(without) == 974 + 23, (len(out), without)
+    assert all("correct" in q for q in out) and len(out) + len(without) == 974 + 23 + 29, (len(out), without)
     if without:
         print("by: noch ohne Bild:", *without)
     return out

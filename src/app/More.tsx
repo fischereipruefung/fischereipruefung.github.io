@@ -201,8 +201,10 @@ export function Credits() {
       <Back to="mehr">Mehr</Back>
       <h1>Bildnachweise</h1>
       <p>
-        Alle Bilder stammen von Wikimedia Commons und iNaturalist. Sie wurden
-        verkleinert, teils gedreht und zugeschnitten.
+        Alle Bilder der Arten stammen von Wikimedia Commons und iNaturalist. Sie
+        wurden verkleinert, teils gedreht und zugeschnitten. Die Zeichnungen von
+        Insektenlarven, Angelgerät und Knoten sind eigene Arbeiten unter der
+        MIT-Lizenz.
       </p>
       <ul className="list credits">
         {CREDITS.map((i) => (

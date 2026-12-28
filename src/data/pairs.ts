@@ -2,7 +2,8 @@ import { SPECIES_BY_ID } from "./species";
 
 // Merkmale geprüft an:
 // - Fischereibehörde Sachsen, „Artenkunde verwechselbare Fischarten“
-//   (Rotauge/Rotfeder, Brassen/Güster, Döbel/Aland/Hasel)
+//   (Rotauge/Rotfeder, Brassen/Güster, Döbel/Aland/Hasel, Karausche/Giebel,
+//   Nase/Zährte, Schmerlenarten)
 // - Blinker, „40 Fische unterscheiden“ (Flossenfarben, Auge)
 // - LANUV NRW, LANUV-Info 10, 2011 (Lachs/Meerforelle)
 // - Österreichs Fischerei 16, S. 112-116, und LUNG Mecklenburg-Vorpommern,
@@ -28,6 +29,13 @@ export const PAIR_GROUPS: PairGroup[] = [
     name: "Bachforelle, Meerforelle und Lachs",
     species: ["bachforelle", "meerforelle", "lachs"],
   },
+  { id: "kar", name: "Karausche und Giebel", species: ["karausche", "giebel"] },
+  { id: "nas", name: "Nase und Zährte", species: ["nase", "zaehrte"] },
+  {
+    id: "sch",
+    name: "Schmerle, Schlammpeitzger und Steinbeißer",
+    species: ["schmerle", "schlammpeitzger", "steinbeisser"],
+  },
   // Die Prüfung zeigt nur eine gemeinsame Tafel „Bach-/Flussneunauge“
   { id: "neu", name: "Neunaugen", species: ["neunauge"] },
 ];
@@ -46,6 +54,9 @@ const ROT = ["Rotauge", "Rotfeder"];
 const BRA = ["Brassen", "Güster"];
 const DOE = ["Döbel", "Aland", "Hasel"];
 const SALM = ["Lachs", "Meerforelle"];
+const KAR = ["Karausche", "Giebel"];
+const NAS = ["Nase", "Zährte"];
+const SCH = ["Schmerle", "Schlammpeitzger", "Steinbeißer"];
 const NEU = ["Bachneunauge", "Flussneunauge", "Meerneunauge"];
 
 const LIST: [string, string, string[], number, string][] = [
@@ -167,6 +178,76 @@ const LIST: [string, string, string[], number, string][] = [
     ["Bachforelle", ...SALM],
     0,
     "Lachs und Meerforelle sind sonst silbrig und zeigen rote Flecken nur im Laichkleid.",
+  ],
+  [
+    "kar-rueckenflosse",
+    "Bei welchem Fisch ist der Rand der Rückenflosse nach außen gewölbt?",
+    KAR,
+    0,
+    "Beim Giebel ist er leicht nach innen gewölbt.",
+  ],
+  [
+    "kar-farbe",
+    "Welcher Fisch ist messingfarben bis bronzebraun?",
+    KAR,
+    0,
+    "Der Giebel ist heller und eher silbrig.",
+  ],
+  [
+    "kar-koerper",
+    "Welcher Fisch ist gestreckter und ähnelt in der Form einem Karpfen?",
+    KAR,
+    1,
+    "Die Karausche ist gedrungen und hochrückig. Bartfäden haben beide nicht, anders als der Karpfen.",
+  ],
+  [
+    "nas-lippen",
+    "Welcher Fisch hat stark verhornte, scharfkantige Lippen?",
+    NAS,
+    0,
+    "Die Lippen der Zährte sind nicht verhornt. Unterständig ist das Maul bei beiden.",
+  ],
+  [
+    "nas-afterflosse",
+    "Welcher Fisch hat die längere Afterflosse?",
+    NAS,
+    1,
+    "Die Zährte hat dort 17 bis 20 geteilte Strahlen, die Nase nur 10 bis 12.",
+  ],
+  [
+    "nas-flossen",
+    "Welcher Fisch hat rötliche Flossen und eine graue Rückenflosse?",
+    NAS,
+    0,
+    "Bei der Zährte ist die Afterflosse gelblich. Zur Laichzeit haben die Männchen einen orangefarbenen Bauch.",
+  ],
+  [
+    "sch-zehn",
+    "Welcher Fisch hat zehn Bartfäden?",
+    SCH,
+    1,
+    "Sechs sitzen am Oberkiefer und vier am Unterkiefer. Schmerle und Steinbeißer haben nur sechs.",
+  ],
+  [
+    "sch-flecken",
+    "Welcher Fisch ist sandfarben mit einer Reihe großer dunkler Flecken an der Seite?",
+    SCH,
+    2,
+    "Schmerle und Schlammpeitzger sind graubraun und dunkel gezeichnet.",
+  ],
+  [
+    "sch-koerper",
+    "Bei welchem Fisch sind Kopf und Körper seitlich stark zusammengedrückt?",
+    SCH,
+    2,
+    "Die Schmerle ist walzenförmig mit abgeflachtem Kopf, der Schlammpeitzger vorn drehrund.",
+  ],
+  [
+    "sch-schwanzflosse",
+    "Welcher Fisch hat eine leicht nach innen eingebuchtete Schwanzflosse?",
+    SCH,
+    0,
+    "Beim Schlammpeitzger ist sie fast halbrund, beim Steinbeißer leicht nach außen gebogen.",
   ],
   [
     "neu-kiemen",

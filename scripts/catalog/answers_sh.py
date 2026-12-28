@@ -9,11 +9,16 @@ die übrigen 167. Sie sind nicht amtlich, sondern abgeleitet aus:
   Bild zu, das die App statt der geschützten Zeichnung zeigt.
 - LsF: LFischG (Stand Juli 2023), LFischG-DVO (September 2021), BiFVO (Mai 2021)
   und KüFVO (Dezember 2018), sonst Fachwissen.
+
+Am 28.12.2026 mit den amtlichen Lösungen aus Hessen, Sachsen-Anhalt und
+Brandenburg, den abgeglichenen aus NRW und dem Gesetzestext verglichen, siehe
+docs/dev-log/2026-12-28-bundeslaender.md. SFk 49 ist die Zope: Die Zeichnung hat
+rund 69 Schuppen in der Seitenlinie (Zope 66 bis 73, Zobel 47 bis 52).
 """
 
 ANSWERS = {
     "AFk": "10c 21b 38c 42b 59a 77c 107b",
-    "SFk": "1b 2c 3a 4b 5b 6a 7c 8a 9c 10b 11c 12a 13a 14a 15a 16c 17a 18c 19c 20b 21c 22a 23a 24b 25b 26a 27b 28c 29b 30b 31b 32c 33b 34c 35b 36b 37a 38c 39a 40a 41b 42b 43a 44c 45b 46b 47b 48b 49b 50a 51a 52a 53b 54c 55a 56c 57c 58a 59b 60c 61c 62a 63c 64a 65b",
+    "SFk": "1b 2c 3a 4b 5b 6a 7c 8a 9c 10b 11c 12a 13a 14a 15a 16c 17a 18c 19c 20b 21c 22a 23a 24b 25b 26a 27b 28c 29b 30b 31b 32c 33b 34c 35b 36b 37a 38c 39a 40a 41b 42b 43a 44c 45b 46b 47b 48b 49c 50a 51a 52a 53b 54c 55a 56c 57c 58a 59b 60c 61c 62a 63c 64a 65b",
     "GeÖ": "1b 42c 75a 84c 101a 127b",
     "Rk": "37c 49a 51c",
     "Gk": "1a 8a 17a 32a 65c 69b 71c 82b",
@@ -28,7 +33,7 @@ aesche stint aal schlammpeitzger wels finte flussbarsch
 giebel gruendling hasel hecht karausche wildkarpfen kaulbarsch
 maifisch meerforelle meerneunauge moderlieschen muehlkoppe zwergstichling quappe
 rapfen regenbogenforelle rotauge rotfeder nordseeschnaepel schleie schneider
-zwergwels schwarzmundgrundel spiegelkarpfen steinbeisser ukelei zander zobel
+zwergwels schwarzmundgrundel spiegelkarpfen steinbeisser ukelei zander zope
 guester wittling kabeljau flunder scholle kliesche steinbutt
 makrele hornhecht koehler wolfsbarsch meeraesche aalmutter petermaennchen
 sandaal stoer

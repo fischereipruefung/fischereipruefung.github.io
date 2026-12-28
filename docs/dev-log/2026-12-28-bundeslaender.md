@@ -22,12 +22,17 @@ Der User wollte die App möglichst für alle Bundesländer, mit Auswahl unter �
 - 549 Fragen, davon 78 landesspezifisch. Der Katalog nennt keine Lösungen.
 - 382 Fragen stehen wortgleich mit denselben Antworten im hessischen Katalog, ihre Lösungen sind übernommen. Die übrigen 167 hat Claude abgeleitet: 65 aus den Zeichnungen, die landesspezifischen soweit möglich aus LFischG, LFischG-DVO, BiFVO und KüFVO, den Rest aus Fachwissen.
 - Das Land gibt die Fragen zur freien Verwendung frei, im PDF steht bei den Zeichnungen aber ein Urhebervermerk von Dänekas Grafik. Die App zeigt deshalb freie Bilder derselben Arten von Wikimedia Commons.
+- Zweite Prüfung der 167 abgeleiteten Lösungen, alle bis auf SFk 49 bestätigt:
+  - 57 stimmen mit der Lösung einer inhaltsgleichen oder sehr ähnlichen Frage aus Hessen, NRW, Sachsen-Anhalt oder Brandenburg überein.
+  - 31 folgen aus Gesetz oder Verordnung oder einer Fachquelle.
+  - Die 65 Zeichnungen wurden ein zweites Mal bestimmt. SFk 49 ist die Zope, nicht der Zobel: Die Seitenlinie zeigt rund 69 Schuppen, das Maul ist endständig. Zur Kontrolle hat die Zeichnung des Döbels (SFk 11) rund 45, wie es zur Art passt.
+  - 14 bleiben ohne Beleg, siehe „Offen“.
 - Prüfung: 6 × 10 Fragen, 90 Minuten, 45 richtig, je Sachgebiet 6. Drei Kursanbieter nennen diese Zahlen übereinstimmend, Gesetz und Verordnung nennen keine.
 
 ## Offen
 
 - Für 21 Bildfragen in Schleswig-Holstein fehlt noch ein freies Bild, `build.py` lässt sie weg. Die Bilder sind auf Wikimedia Commons ausgesucht, der Server hat die Abrufe am 28.12. aber stark gebremst.
-- Die 167 abgeleiteten Lösungen für Schleswig-Holstein mit einer unabhängigen Quelle abgleichen. Unsicher ist vor allem SFk 49 (Zobel oder Zope).
+- 14 abgeleitete Lösungen für Schleswig-Holstein haben keinen Beleg, nur Fachwissen: LsF 10, 13, 24, 26, 30, 32, 33, 34, 36, 49, 57, 62, 65 und 72. Der User prüft sie.
 - Eine amtliche Quelle für die Prüfungsregeln in Schleswig-Holstein suchen.
 - Etappe 2: Bayern, Sachsen-Anhalt und Brandenburg.
 - Sachsen, Baden-Württemberg, Mecklenburg-Vorpommern und Saarland erst nach Rückfrage bei den Herausgebern. Für die übrigen Länder ist kein aktueller Katalog frei zugänglich.

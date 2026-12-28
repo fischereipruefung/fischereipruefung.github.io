@@ -18,7 +18,7 @@ Lern-App für die Fischerprüfung in Hessen, Nordrhein-Westfalen und Schleswig-H
 
 - Lösungen NRW: Korrekturen in `scripts/catalog/answers.py` eintragen und `python3 scripts/catalog/build.py` ausführen. Der User hat alle 354 am 27.12.2026 mit dem Lösungsschlüssel abgeglichen. Danach nichts mehr ohne Rücksprache ändern.
 - Lösungen Hessen: amtlich, im PDF fett gedruckt, in `hessen.txt` mit Stern.
-- Lösungen Schleswig-Holstein: Der Katalog nennt keine. 382 kommen aus wortgleichen Fragen in Hessen, 167 sind abgeleitet und stehen in `answers_sh.py`. Die App sagt das unter „Mehr“.
+- Lösungen Schleswig-Holstein: Der Katalog nennt keine. 382 kommen aus wortgleichen Fragen in Hessen, 167 sind abgeleitet und stehen in `answers_sh.py`. Der User hat am 28.12.2026 die 15 unsicheren davon geprüft, danach nichts mehr ohne Rücksprache ändern. Die App sagt das unter „Mehr“.
 - Die Zeichnungen im Katalog von Schleswig-Holstein sind geschützt (Dänekas Grafik) und dürfen nicht in die App. `build.py` lässt Bildfragen weg, solange in `images.json` kein freies Bild der Art steht, und nennt sie. Zahlen im README danach anpassen.
 - Ein neues Bundesland braucht einen Eintrag in `catalog.ts`, seine Fragen über `build.py` und einen Beleg für Prüfungsregeln und Nutzungsrecht. Artentest und Rutenbau gibt es nur mit `practical: true`.
 - Wiederholung (Entscheidung des Users): Falsche Karten kommen nach zehn anderen wieder und sind nach zwei richtigen Antworten in Folge erledigt, richtige kommen erst im nächsten Durchgang.

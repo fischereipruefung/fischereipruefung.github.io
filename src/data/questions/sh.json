@@ -5542,7 +5542,8 @@
    "Es sind Kanister mit einem Volumen von mindestens 3 Liter zu verwenden, die zuvor nicht mit ölhaltigen Inhalten in Berührung gekommen sind.",
    "Es sind saubere Glas- oder Plastikflaschen mit einem Volumen von 1 Liter zu verwenden, die keine Reste des früheren Inhalts oder eines Spülmittels enthalten."
   ],
-  "correct": 2
+  "correct": 2,
+  "note": "Auch Behörden in Bayern und Niedersachsen nennen saubere Flaschen aus Glas oder Kunststoff mit mindestens 1 Liter. Wie viel Wasser insgesamt nötig ist, geben sie verschieden an."
  },
  {
   "id": "LsF50",

@@ -14,6 +14,8 @@ Am 28.12.2026 mit den amtlichen Lösungen aus Hessen, Sachsen-Anhalt und
 Brandenburg, den abgeglichenen aus NRW und dem Gesetzestext verglichen, siehe
 docs/dev-log/2026-12-28-bundeslaender.md. SFk 49 ist die Zope: Die Zeichnung hat
 rund 69 Schuppen in der Seitenlinie (Zope 66 bis 73, Zobel 47 bis 52).
+Der User hat die 14 Lösungen ohne Beleg und SFk 49 am selben Tag geprüft. Für
+LsF 49 kam danach ein Beleg aus Bayern und Niedersachsen dazu.
 """
 
 ANSWERS = {
@@ -52,6 +54,7 @@ NOTES = {
     "LsF39": "Gemeint sind dauerhaft am Ufer oder im Gewässerbett befestigte Anlagen (§ 18 LFischG).",
     "LsF44": "So steht es in § 8 der Binnenfischereiverordnung.",
     "LsF48": "Ein Pachtvertrag läuft mindestens zwölf Jahre. Ausnahmen lässt die obere Fischereibehörde zu (§ 12 LFischG).",
+    "LsF49": "Auch Behörden in Bayern und Niedersachsen nennen saubere Flaschen aus Glas oder Kunststoff mit mindestens 1 Liter. Wie viel Wasser insgesamt nötig ist, geben sie verschieden an.",
     "LsF61": "Lebende Wirbeltiere sind als Köder verboten (§ 39 LFischG).",
     "LsF64": "Der Verpächter legt den Vertrag innerhalb eines Monats der oberen Fischereibehörde vor (§ 12 LFischG).",
     "LsF69": "Diese Maße stehen in § 11 der Durchführungsverordnung zum LFischG.",

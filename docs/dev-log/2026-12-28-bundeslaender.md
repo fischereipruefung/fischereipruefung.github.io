@@ -26,13 +26,13 @@ Der User wollte die App möglichst für alle Bundesländer, mit Auswahl unter �
   - 57 stimmen mit der Lösung einer inhaltsgleichen oder sehr ähnlichen Frage aus Hessen, NRW, Sachsen-Anhalt oder Brandenburg überein.
   - 31 folgen aus Gesetz oder Verordnung oder einer Fachquelle.
   - Die 65 Zeichnungen wurden ein zweites Mal bestimmt. SFk 49 ist die Zope, nicht der Zobel: Die Seitenlinie zeigt rund 69 Schuppen, das Maul ist endständig. Zur Kontrolle hat die Zeichnung des Döbels (SFk 11) rund 45, wie es zur Art passt.
-  - 14 bleiben ohne Beleg, siehe „Offen“.
+  - 14 blieben ohne Beleg: LsF 10, 13, 24, 26, 30, 32, 33, 34, 36, 49, 57, 62, 65 und 72. Der User hat sie und SFk 49 geprüft und nur LsF 49 wegen der Literangaben beanstandet.
+  - LsF 49 (Gefäß für Wasserproben) bleibt bei c. Niedersachsen nennt [Flaschen aus Polyethylen oder Glas mit mindestens 1 Liter](https://www.laves.niedersachsen.de/download/139334/Anlage_M.pdf), Bayern [mindestens 1 Liter, ersatzweise saubere Mineralwasserflaschen aus Glas oder PET](https://www.lfu.bayern.de/analytik_stoffe/umweltschadensfaelle/fischsterben/probenahme/doc/hb_tgewa_2024_anlage4.pdf). Die Mengen sind nicht einheitlich, ein [zweites Blatt aus Niedersachsen](https://www.laves.niedersachsen.de/download/139332/Informationsblatt_Fischsterben.pdf) verlangt 2 Liter je Probe. Eine Quelle aus Schleswig-Holstein fand sich nicht.
 - Prüfung: 6 × 10 Fragen, 90 Minuten, 45 richtig, je Sachgebiet 6. Drei Kursanbieter nennen diese Zahlen übereinstimmend, Gesetz und Verordnung nennen keine.
 
 ## Offen
 
 - Für 21 Bildfragen in Schleswig-Holstein fehlt noch ein freies Bild, `build.py` lässt sie weg. Die Bilder sind auf Wikimedia Commons ausgesucht, der Server hat die Abrufe am 28.12. aber stark gebremst.
-- 14 abgeleitete Lösungen für Schleswig-Holstein haben keinen Beleg, nur Fachwissen: LsF 10, 13, 24, 26, 30, 32, 33, 34, 36, 49, 57, 62, 65 und 72. Der User prüft sie.
 - Eine amtliche Quelle für die Prüfungsregeln in Schleswig-Holstein suchen.
 - Etappe 2: Bayern, Sachsen-Anhalt und Brandenburg.
 - Sachsen, Baden-Württemberg, Mecklenburg-Vorpommern und Saarland erst nach Rückfrage bei den Herausgebern. Für die übrigen Länder ist kein aktueller Katalog frei zugänglich.

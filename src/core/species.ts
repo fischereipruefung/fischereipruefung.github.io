@@ -1,3 +1,4 @@
+import { lookalikes } from "@/data/pairs";
 import { PICTURED, SPECIES, type Species } from "@/data/species";
 import { shuffle, type Random } from "./random";
 
@@ -7,13 +8,22 @@ export const TEST_PASS = 4;
 
 const EXTRA_CRABS = ["Signalkrebs", "Steinkrebs", "Wollhandkrabbe"];
 
-/** Vier Namen zur Auswahl, falsche möglichst aus derselben Gruppe. */
+/**
+ * Vier Namen zur Auswahl. Leicht verwechselbare Arten sind immer dabei, die
+ * übrigen falschen stammen möglichst aus derselben Gruppe.
+ */
 export function nameChoices(s: Species, random: Random = Math.random) {
   const others = SPECIES.filter((o) => o.id !== s.id);
   const near = others.filter((o) => o.group === s.group).map((o) => o.name);
   if (s.group === "krebse") near.push(...EXTRA_CRABS);
   const far = others.filter((o) => o.group !== s.group).map((o) => o.name);
-  const wrong = [...shuffle(near, random), ...shuffle(far, random)].slice(0, 3);
+  const wrong = [
+    ...new Set([
+      ...lookalikes(s.id),
+      ...shuffle(near, random),
+      ...shuffle(far, random),
+    ]),
+  ].slice(0, 3);
   return shuffle([s.name, ...wrong], random);
 }
 

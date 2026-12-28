@@ -14,6 +14,7 @@ import {
   SpeciesList,
   SpeciesTest,
 } from "./Practice";
+import { PairCards } from "./Pairs";
 import { RodView } from "./Rods";
 import { StatsView } from "./StatsView";
 import { useHash } from "./useHash";
@@ -45,6 +46,8 @@ function Page({ route, store }: { route: string; store: Store }) {
       return <SpeciesList />;
     case "praxis/arten":
       return <SpeciesCards {...store} />;
+    case "praxis/verwechslung":
+      return <PairCards {...store} />;
     case "praxis/artentest":
       return <SpeciesTest {...store} />;
     case "auswertung":

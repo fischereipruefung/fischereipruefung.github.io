@@ -69,7 +69,7 @@ h2 {
 }
 h3 {
   font-size: 1rem;
-  margin: 0.25rem 0 0.5rem;
+  margin: 1.25rem 0 0.5rem;
 }
 h1:focus {
   outline: none;
@@ -365,8 +365,30 @@ button {
   background: #fff;
   object-fit: contain;
 }
+.compare {
+  display: grid;
+  gap: 0.75rem;
+}
+.compare figure {
+  margin: 0;
+}
+.compare img {
+  display: block;
+  width: 100%;
+  height: 9rem;
+  border-radius: 0.4rem;
+  background: #fff;
+  object-fit: contain;
+}
+.compare figcaption {
+  margin-top: 0.2rem;
+  font-weight: 650;
+}
 .review {
   margin-top: 1rem;
+}
+.card h3 {
+  margin-top: 0.25rem;
 }
 .review .card:not(:has(> header)) {
   padding-top: 1rem;

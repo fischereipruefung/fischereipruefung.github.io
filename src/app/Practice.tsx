@@ -4,6 +4,7 @@ import { answerCard, deckProgress, nextCard, restart } from "@/core/deck";
 import { drawTest, nameChoices, TEST_PASS, TEST_SIZE } from "@/core/species";
 import { addAnswer } from "@/core/stats";
 import type { AppState } from "@/core/store";
+import { PAIR_QUESTIONS } from "@/data/pairs";
 import { ROD_TASKS } from "@/data/rods";
 import { PICTURED, SPECIES, SPECIES_BY_ID, type Species } from "@/data/species";
 import { Back, ChoiceCard, Waterline } from "./parts";
@@ -49,6 +50,14 @@ export function PracticeStart({ state }: Store) {
               Artentest mit {TEST_SIZE} Bildern
             </a>
           </div>
+          <h3>Verwechslungspaare</h3>
+          <p>
+            {PAIR_QUESTIONS.length} Fragen zu Merkmalen, die ähnliche Arten
+            unterscheiden. Nach der Antwort siehst du die Arten im Vergleich.
+          </p>
+          <a className="button" href="#/praxis/verwechslung">
+            Verwechslungspaare üben
+          </a>
         </>
       )}
       <ul className="list links">

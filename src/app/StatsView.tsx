@@ -1,5 +1,6 @@
 import { hardest, percent, sumTallies } from "@/core/stats";
 import { AREAS, labelOf, QUESTIONS, QUESTION_BY_ID } from "@/data/catalog";
+import { PAIR_QUESTIONS } from "@/data/pairs";
 import { SPECIES } from "@/data/species";
 import { RightWrong } from "./parts";
 import type { Store } from "./useStore";
@@ -71,6 +72,13 @@ export function StatsView({ state }: Store) {
         tally={sumTallies(
           state.speciesStats,
           SPECIES.map((s) => s.id),
+        )}
+      />
+      <h2>Verwechslungspaare</h2>
+      <RightWrong
+        tally={sumTallies(
+          state.pairStats,
+          PAIR_QUESTIONS.map((q) => q.id),
         )}
       />
     </>

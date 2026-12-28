@@ -2,6 +2,7 @@ import { act, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { loadState } from "@/core/store";
 import { QUESTIONS } from "@/data/catalog";
+import { PAIR_QUESTIONS } from "@/data/pairs";
 import { SPECIES } from "@/data/species";
 import { App } from "./App";
 
@@ -87,4 +88,16 @@ it("wertet den Artentest mit sechs Bildern aus", async () => {
     "Bestanden",
   );
   expect(Object.keys(saved().speciesStats)).toHaveLength(6);
+});
+
+it("übt Verwechslungspaare und zeigt danach den Vergleich", async () => {
+  const user = userEvent.setup();
+  go("praxis/verwechslung");
+  const text = screen.getByRole("heading", { level: 1 }).textContent;
+  const q = PAIR_QUESTIONS.find((x) => x.text === text)!;
+  expect(document.querySelector("figure")).toBeNull();
+  await user.click(screen.getByRole("button", { name: q.options[q.correct] }));
+  expect(screen.getByText(q.note)).toBeInstanceOf(HTMLElement);
+  expect(document.querySelector("figure")).not.toBeNull();
+  expect(saved().pairStats[q.id]).toEqual({ right: 1, wrong: 0 });
 });

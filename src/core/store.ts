@@ -1,4 +1,5 @@
 import { AREAS, QUESTION_BY_ID, type AreaId } from "@/data/catalog";
+import { PAIR_BY_ID } from "@/data/pairs";
 import { SPECIES_BY_ID } from "@/data/species";
 import { emptyDeck, type Deck } from "./deck";
 import type { Exam, ExamResult } from "./exam";
@@ -13,8 +14,11 @@ export interface AppState {
   areas: AreaId[];
   questions: Deck;
   species: Deck;
+  /** Fragen zu leicht verwechselbaren Arten. */
+  pairs: Deck;
   questionStats: Tallies;
   speciesStats: Tallies;
+  pairStats: Tallies;
   /** Laufende Prüfungssimulation. */
   exam: Exam | null;
   /** Zuletzt abgegebene Prüfung, zum Durchsehen. */
@@ -26,8 +30,10 @@ export const initialState = (): AppState => ({
   areas: AREAS.map((a) => a.id),
   questions: emptyDeck(),
   species: emptyDeck(),
+  pairs: emptyDeck(),
   questionStats: {},
   speciesStats: {},
+  pairStats: {},
   exam: null,
   lastExam: null,
   results: [],
@@ -107,8 +113,10 @@ export function readState(v: unknown): AppState {
   }
   s.questions = readDeck(v.questions, q);
   s.species = readDeck(v.species, f);
+  s.pairs = readDeck(v.pairs, (id) => PAIR_BY_ID.has(id));
   s.questionStats = readTallies(v.questionStats, q);
   s.speciesStats = readTallies(v.speciesStats, f);
+  s.pairStats = readTallies(v.pairStats, (id) => PAIR_BY_ID.has(id));
   s.exam = readExam(v.exam);
   s.lastExam = readExam(v.lastExam);
   s.results = readResults(v.results);

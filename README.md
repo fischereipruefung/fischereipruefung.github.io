@@ -4,7 +4,7 @@ Web-App zum Lernen für die Fischerprüfung in Nordrhein-Westfalen. Sie läuft i
 
 - **Lernkarten:** 354 Fragen in zufälliger Reihenfolge, einzelne Sachgebiete wählbar. Falsch beantwortete Fragen kommen nach zehn anderen wieder, bis sie zweimal in Folge stimmen. Richtig beantwortete kommen erst im nächsten Durchgang.
 - **Prüfungssimulation:** 60 Fragen in 60 Minuten mit den Regeln der Verordnung.
-- **Praktischer Teil:** Fischarten am Bild erkennen, Gerät für die zehn Rutenbau-Aufgaben zusammenstellen.
+- **Praktischer Teil:** Fischarten am Bild erkennen, Verwechslungspaare üben, Gerät für die zehn Rutenbau-Aufgaben zusammenstellen.
 - **Auswertung:** richtig, falsch und Prozent, insgesamt und je Sachgebiet.
 
 Der Lernstand bleibt auf dem Gerät. Die App sendet keine Daten.

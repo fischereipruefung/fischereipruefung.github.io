@@ -1,7 +1,8 @@
 import { existsSync } from "node:fs";
 import { AREAS, QUESTIONS, QUESTION_BY_ID } from "./catalog";
+import { PAIR_BY_ID, PAIR_GROUPS, PAIR_QUESTIONS } from "./pairs";
 import { CHOICES, MAX_POINTS, PARTS, PASS_POINTS, ROD_TASKS } from "./rods";
-import { PICTURED, SPECIES } from "./species";
+import { PICTURED, SPECIES, SPECIES_BY_ID } from "./species";
 
 it("enthält die 354 seit Juli 2026 gültigen Fragen", () => {
   const count = AREAS.map(
@@ -42,4 +43,23 @@ it("hat zehn Rutenaufgaben mit 28 Punkten und wählbaren Lösungen", () => {
       expect(t.accept[p.id].length, `${t.id} ${p.id}`).toBeGreaterThan(0);
       for (const a of t.accept[p.id]) expect(CHOICES[p.id]).toContain(a);
     }
+});
+
+it("hat zu jeder Verwechslungsgruppe gültige Fragen und Arten", () => {
+  expect(PAIR_BY_ID.size).toBe(PAIR_QUESTIONS.length);
+  for (const g of PAIR_GROUPS) {
+    for (const s of g.species) expect(SPECIES_BY_ID.has(s), s).toBe(true);
+    expect(
+      PAIR_QUESTIONS.some((q) => q.group === g.id),
+      g.id,
+    ).toBe(true);
+  }
+  for (const q of PAIR_QUESTIONS) {
+    expect(
+      PAIR_GROUPS.some((g) => g.id === q.group),
+      q.id,
+    ).toBe(true);
+    expect(q.options[q.correct], q.id).toBeTruthy();
+    expect(new Set(q.options).size, q.id).toBe(q.options.length);
+  }
 });

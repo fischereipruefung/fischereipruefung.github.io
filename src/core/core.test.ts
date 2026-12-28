@@ -136,6 +136,11 @@ describe("Praxis", () => {
     }
   });
 
+  it("stellt verwechselbare Arten immer gemeinsam zur Wahl", () => {
+    const names = nameChoices(SPECIES.find((s) => s.id === "doebel")!);
+    expect(names).toEqual(expect.arrayContaining(["Döbel", "Aland", "Hasel"]));
+  });
+
   it("bietet vier verschiedene Artnamen mit dem richtigen an", () => {
     for (const s of SPECIES) {
       const c = nameChoices(s);
@@ -152,6 +157,8 @@ describe("Speicher", () => {
       areas: ["B" as const],
       questions: answerCard(answerCard(emptyDeck(), "A1", false), "B2", true),
       questionStats: addAnswer({}, "A1", false),
+      pairs: answerCard(emptyDeck(), "rot-maul", true),
+      pairStats: addAnswer({}, "rot-maul", true),
       exam: createExam(QUESTIONS, 5),
       results: [gradeExam(createExam(QUESTIONS, 5), 9)],
     };

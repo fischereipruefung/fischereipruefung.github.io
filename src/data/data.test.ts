@@ -22,9 +22,8 @@ it("enthält für Hessen alle 563 Fragen", () => {
   expect(perArea("he")).toEqual([156, 162, 94, 115, 36]);
 });
 
-it("enthält für Schleswig-Holstein alle Fragen, zu denen es ein Bild gibt", () => {
-  // Zu 21 der 65 Bildfragen fehlt noch ein freies Bild
-  expect(perArea("sh")).toEqual([127, 44, 132, 61, 86, 78]);
+it("enthält für Schleswig-Holstein alle 549 Fragen mit Bildern", () => {
+  expect(perArea("sh")).toEqual([127, 65, 132, 61, 86, 78]);
 });
 
 it("zeigt zu jeder Bildfrage ein Bild", () => {

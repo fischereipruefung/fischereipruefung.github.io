@@ -121,9 +121,9 @@ const SOURCES = [
     exam: { perArea: 10, minutes: 90, passTotal: 45, passPerArea: 6 },
     practical: false,
     about: [
-      `Die ${sh.length} Fragen stammen aus dem Fragenkatalog des Landes Schleswig-Holstein. Der ganze Katalog hat 549 und besteht aus dem bundeseinheitlichen Teil (Stand Oktober 2023) und den landesspezifischen Fragen (Stand Januar 2026).`,
+      `Die ${sh.length} Fragen stammen aus dem Fragenkatalog des Landes Schleswig-Holstein. Er besteht aus dem bundeseinheitlichen Teil (Stand Oktober 2023) und den landesspezifischen Fragen (Stand Januar 2026).`,
       `Der Katalog enthält keine Lösungen. 382 Fragen stehen wortgleich im Katalog des Landes Hessen, ihre Lösungen sind von dort übernommen. Die übrigen ${sh.length - 382} Lösungen und alle Erklärungen sind nicht amtlich, sondern aus Gesetzestexten, den amtlichen Zeichnungen und Fachwissen abgeleitet.`,
-      `Die amtlichen Zeichnungen der Fische sind geschützt. Die App zeigt deshalb andere Bilder als die Prüfung. Zu ${549 - sh.length} der 65 Bildfragen fehlt noch ein freies Bild, sie sind deshalb noch nicht dabei.`,
+      "Die amtlichen Zeichnungen der Fische sind geschützt. Die App zeigt deshalb zu den 65 Bildfragen andere Bilder als die Prüfung. Sieh dir die Zeichnungen vor der Prüfung im amtlichen Katalog an.",
       "Zeit und Bestehensgrenze der Simulation folgen den Angaben mehrerer Kursanbieter, eine amtliche Quelle dazu fehlt. Seit dem 1. Oktober 2025 musst du vor der Prüfung an einem Praxistag teilnehmen.",
     ],
     links: [

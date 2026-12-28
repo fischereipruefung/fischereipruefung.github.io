@@ -201,8 +201,8 @@ export function Credits() {
       <Back to="mehr">Mehr</Back>
       <h1>Bildnachweise</h1>
       <p>
-        Alle Bilder stammen von Wikimedia Commons. Sie wurden verkleinert und
-        teils zugeschnitten.
+        Alle Bilder stammen von Wikimedia Commons und iNaturalist. Sie wurden
+        verkleinert, teils gedreht und zugeschnitten.
       </p>
       <ul className="list credits">
         {CREDITS.map((i) => (

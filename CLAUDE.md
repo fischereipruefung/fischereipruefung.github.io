@@ -25,7 +25,7 @@ Lern-App für die Fischerprüfung in Hessen, Nordrhein-Westfalen und Schleswig-H
 - Prüfungsregeln je Land stehen mit Quelle in `catalog.ts`. NRW nach der Fassung vom 3.7.2026: 60 Fragen, 45 richtig, je Sachgebiet mindestens 6. Rutenbau mindestens 25 von 28 Punkten, Arten 4 von 6.
 - Artmerkmale nur mit Fachquelle aufnehmen. Die Quellen der Verwechslungspaare stehen im Kommentar von `pairs.ts`. Verwechselbare Arten bietet die Artenauswahl immer gemeinsam an (`lookalikes`).
 - Keine Anfragen an Dritte zur Laufzeit (CSP in `vite/csp.ts`), kein Konto, kein Server.
-- Neue Bilder nur mit freier Lizenz und vollständigem Eintrag in `src/data/images.json`.
+- Neue Bilder nur mit freier Lizenz und vollständigem Eintrag in `src/data/images.json`. Quellen sind Wikimedia Commons (bremst Abrufe stark) und die offenen Daten von iNaturalist (`inaturalist-open-data` auf S3, nur bestätigte Beobachtungen). Vor dem Einbau jedes Bild ansehen und mit den Artmerkmalen vergleichen.
 - Die Schlüssel im localStorage und die Adresse nicht ändern, sonst ist der Lernstand installierter Apps weg. `fischereipruefung` ist NRW, die anderen Länder haben `fischereipruefung-<land>`, die Auswahl steht in `fischereipruefung-land`.
 - Grundschrift 18 px, Tippflächen mindestens 44 px. Nur `<main>` rollt, die Leiste steht fest darunter.
 

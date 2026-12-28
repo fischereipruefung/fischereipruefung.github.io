@@ -1409,6 +1409,18 @@
   "image": "aland"
  },
  {
+  "id": "SFk2",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Petermännchen",
+   "Maifisch",
+   "Atlantischer Hering"
+  ],
+  "correct": 2,
+  "image": "hering"
+ },
+ {
   "id": "SFk3",
   "area": "SFk",
   "text": "Welche Fischart ist abgebildet?",
@@ -1479,6 +1491,18 @@
   ],
   "correct": 0,
   "image": "bitterling"
+ },
+ {
+  "id": "SFk9",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Hasel",
+   "Streber",
+   "Blaubandbärbling"
+  ],
+  "correct": 2,
+  "image": "blaubandbaerbling"
  },
  {
   "id": "SFk10",
@@ -1553,6 +1577,18 @@
   "image": "aesche"
  },
  {
+  "id": "SFk16",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Atlantischer Hering",
+   "Wittling",
+   "Europäischer Stint"
+  ],
+  "correct": 2,
+  "image": "stint"
+ },
+ {
   "id": "SFk17",
   "area": "SFk",
   "text": "Welche Fischart ist abgebildet?",
@@ -1587,6 +1623,18 @@
   ],
   "correct": 2,
   "image": "wels"
+ },
+ {
+  "id": "SFk20",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Atlantischer Hering",
+   "Finte",
+   "Schnäpel"
+  ],
+  "correct": 1,
+  "image": "finte"
  },
  {
   "id": "SFk21",
@@ -1707,6 +1755,18 @@
   ],
   "correct": 1,
   "image": "meerforelle"
+ },
+ {
+  "id": "SFk31",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Aal",
+   "Meerneunauge",
+   "Bach- und Flussneunauge"
+  ],
+  "correct": 1,
+  "image": "meerneunauge"
  },
  {
   "id": "SFk32",
@@ -1841,6 +1901,42 @@
   "image": "schneider"
  },
  {
+  "id": "SFk43",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Schwarzer Zwergwels",
+   "Europäischer Wels (Waller)",
+   "Afrikanischer Raubwels"
+  ],
+  "correct": 0,
+  "image": "zwergwels"
+ },
+ {
+  "id": "SFk44",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Steinbeißer",
+   "Schneider",
+   "Schwarzmundgrundel"
+  ],
+  "correct": 2,
+  "image": "schwarzmundgrundel"
+ },
+ {
+  "id": "SFk45",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Wildkarpfen",
+   "Spiegelkarpfen",
+   "Schuppenkarpfen"
+  ],
+  "correct": 1,
+  "image": "spiegelkarpfen"
+ },
+ {
   "id": "SFk46",
   "area": "SFk",
   "text": "Welche Fischart ist abgebildet?",
@@ -1877,6 +1973,18 @@
   "image": "zander"
  },
  {
+  "id": "SFk49",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Güster",
+   "Zobel",
+   "Zope"
+  ],
+  "correct": 2,
+  "image": "zope"
+ },
+ {
   "id": "SFk50",
   "area": "SFk",
   "text": "Welche Fischart ist abgebildet?",
@@ -1887,6 +1995,18 @@
   ],
   "correct": 0,
   "image": "guester"
+ },
+ {
+  "id": "SFk51",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Wittling",
+   "Dorsch (Kabeljau)",
+   "Köhler"
+  ],
+  "correct": 0,
+  "image": "wittling"
  },
  {
   "id": "SFk52",
@@ -1913,6 +2033,42 @@
   "image": "flunder"
  },
  {
+  "id": "SFk54",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Flunder",
+   "Kliesche",
+   "Scholle"
+  ],
+  "correct": 2,
+  "image": "scholle"
+ },
+ {
+  "id": "SFk55",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Kliesche",
+   "Flunder",
+   "Scholle"
+  ],
+  "correct": 0,
+  "image": "kliesche"
+ },
+ {
+  "id": "SFk56",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Heilbutt",
+   "Flunder",
+   "Steinbutt"
+  ],
+  "correct": 2,
+  "image": "steinbutt"
+ },
+ {
   "id": "SFk57",
   "area": "SFk",
   "text": "Welche Fischart ist abgebildet?",
@@ -1923,6 +2079,102 @@
   ],
   "correct": 2,
   "image": "makrele"
+ },
+ {
+  "id": "SFk58",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Hornhecht",
+   "Meerneunauge",
+   "Aal"
+  ],
+  "correct": 0,
+  "image": "hornhecht"
+ },
+ {
+  "id": "SFk59",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Wittling",
+   "Köhler",
+   "Dorsch (Kabeljau)"
+  ],
+  "correct": 1,
+  "image": "koehler"
+ },
+ {
+  "id": "SFk60",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Kaulbarsch",
+   "Zander",
+   "Wolfsbarsch"
+  ],
+  "correct": 2,
+  "image": "wolfsbarsch"
+ },
+ {
+  "id": "SFk61",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Wolfsbarsch",
+   "Äsche",
+   "Meeräsche"
+  ],
+  "correct": 2,
+  "image": "meeraesche"
+ },
+ {
+  "id": "SFk62",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Aalmutter",
+   "Aal",
+   "Meerneunauge"
+  ],
+  "correct": 0,
+  "image": "aalmutter"
+ },
+ {
+  "id": "SFk63",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Atlantischer Hering",
+   "Wittling",
+   "Petermännchen"
+  ],
+  "correct": 2,
+  "image": "petermaennchen"
+ },
+ {
+  "id": "SFk64",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Sandaal",
+   "Aalmutter",
+   "Aal"
+  ],
+  "correct": 0,
+  "image": "sandaal"
+ },
+ {
+  "id": "SFk65",
+  "area": "SFk",
+  "text": "Welche Fischart ist abgebildet?",
+  "options": [
+   "Wels",
+   "Atlantischer Stör",
+   "Graskarpfen"
+  ],
+  "correct": 1,
+  "image": "stoer"
  },
  {
   "id": "GeÖ1",

@@ -21,7 +21,7 @@ Der User wollte die App möglichst für alle Bundesländer, mit Auswahl unter �
 
 - 549 Fragen, davon 78 landesspezifisch. Der Katalog nennt keine Lösungen.
 - 382 Fragen stehen wortgleich mit denselben Antworten im hessischen Katalog, ihre Lösungen sind übernommen. Die übrigen 167 hat Claude abgeleitet: 65 aus den Zeichnungen, die landesspezifischen soweit möglich aus LFischG, LFischG-DVO, BiFVO und KüFVO, den Rest aus Fachwissen.
-- Das Land gibt die Fragen zur freien Verwendung frei, im PDF steht bei den Zeichnungen aber ein Urhebervermerk von Dänekas Grafik. Die App zeigt deshalb freie Bilder derselben Arten von Wikimedia Commons.
+- Das Land gibt die Fragen zur freien Verwendung frei, im PDF steht bei den Zeichnungen aber ein Urhebervermerk von Dänekas Grafik. Die App zeigt deshalb freie Bilder derselben Arten. Weil Wikimedia Commons die Abrufe stark gebremst hat, kommen die meisten neuen aus den offenen Daten von iNaturalist, nur Beobachtungen mit bestätigter Bestimmung. Jedes Bild ist einzeln mit den Merkmalen der Art verglichen.
 - Zweite Prüfung der 167 abgeleiteten Lösungen, alle bis auf SFk 49 bestätigt:
   - 57 stimmen mit der Lösung einer inhaltsgleichen oder sehr ähnlichen Frage aus Hessen, NRW, Sachsen-Anhalt oder Brandenburg überein.
   - 31 folgen aus Gesetz oder Verordnung oder einer Fachquelle.
@@ -32,7 +32,6 @@ Der User wollte die App möglichst für alle Bundesländer, mit Auswahl unter �
 
 ## Offen
 
-- Für 21 Bildfragen in Schleswig-Holstein fehlt noch ein freies Bild, `build.py` lässt sie weg. Die Bilder sind auf Wikimedia Commons ausgesucht, der Server hat die Abrufe am 28.12. aber stark gebremst.
 - Eine amtliche Quelle für die Prüfungsregeln in Schleswig-Holstein suchen.
 - Etappe 2: Bayern, Sachsen-Anhalt und Brandenburg.
 - Sachsen, Baden-Württemberg, Mecklenburg-Vorpommern und Saarland erst nach Rückfrage bei den Herausgebern. Für die übrigen Länder ist kein aktueller Katalog frei zugänglich.

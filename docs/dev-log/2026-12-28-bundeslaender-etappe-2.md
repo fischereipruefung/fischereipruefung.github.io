@@ -14,7 +14,7 @@
 - Von 998 Textfragen sind 24 im PDF durchgestrichen (5 rot, 19 blau), eine Erklärung dazu fehlt dort. Viele davon betreffen den Jugendfischereischein und Schonbestimmungen. Die App lässt alle weg, es bleiben 974.
 - Alle Zeichen der Textfragen stimmen mit dem Text überein, den `pdftotext` liefert, es fehlt keins.
 - Die Texte sind laut Landesanstalt frei verfügbar, die Bilder geschützt. Alle 23 gültigen Fragen zu Fischarten haben freie Bilder und zählen zum Gebiet Fischkunde, das ist eine Annahme. Fragen zu Insektenlarven zählen zu Gewässerkunde, die zu Gerät und Knoten zum Gebiet 4, so ordnet sie der Ausbildungsplan ein.
-- Auf Wunsch des Users gibt es zu den 29 gültigen Fragen über Insektenlarven, Angelgerät und Knoten eigene Zeichnungen (`scripts/drawings/`). Sie sind nach Merkmalen und Knotenanleitungen gezeichnet, nicht nach den geschützten Bildern. Bei Spinner und Spundwandkescher fehlen Drehpfeil und Umgebung mit Absicht, sie würden die Antwort verraten.
+- Auf Wunsch des Users gibt es zu den 29 gültigen Fragen über Insektenlarven, Angelgerät und Knoten eigene Zeichnungen (`scripts/drawings/`). Sie sind nach Merkmalen und Knotenanleitungen gezeichnet, nicht nach den geschützten Bildern. Bei Spinner und Spundwandkescher fehlen Drehpfeil und Umgebung mit Absicht, sie würden die Antwort verraten. Der User hat alle Zeichnungen am 28.12.2026 angesehen, sie passen.
 - Prüfung: 5 × 12 Fragen, 60 Minuten, höchstens ein Viertel aller Fragen und höchstens die Hälfte je Gebiet falsch (Art. 48 BayFiG, §§ 4 und 8 AVBayFiG). Die Namen der Gebiete stehen im Ausbildungsplan der Landesanstalt vom März 2022.
 
 ## Offen

@@ -11,7 +11,7 @@ export const pwaOptions: Partial<VitePWAOptions> = {
     name: "FischereiPrüfung",
     short_name: "FischereiPrüfung",
     description:
-      "Lernkarten und Prüfungssimulation für die Fischerprüfung in Hessen, Nordrhein-Westfalen und Schleswig-Holstein",
+      "Lernkarten und Prüfungssimulation für die Fischerprüfung in Hessen, Nordrhein-Westfalen, Sachsen-Anhalt und Schleswig-Holstein",
     lang: "de",
     start_url: "/#/lernen",
     scope: "/",

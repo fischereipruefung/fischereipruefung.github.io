@@ -19,6 +19,7 @@ import {
 
 const NW = getCatalog("nw");
 const HE = getCatalog("he");
+const ST = getCatalog("st");
 
 const ids = Array.from({ length: 30 }, (_, i) => `k${i}`);
 
@@ -121,6 +122,12 @@ describe("Prüfung", () => {
     const passed = (wrong: number[]) => graded(HE, wrong);
     expect(passed([3, 3, 3, 3, 3])).toMatchObject({ right: 45, passed: true });
     expect(passed([4, 0, 0, 0, 0])).toMatchObject({ right: 56, passed: false });
+  });
+
+  it("verlangt in Sachsen-Anhalt nur 45 richtige, egal in welchem Sachgebiet", () => {
+    const passed = (wrong: number[]) => graded(ST, wrong);
+    expect(passed([15, 0, 0, 0])).toMatchObject({ right: 45, passed: true });
+    expect(passed([4, 4, 4, 4])).toMatchObject({ right: 44, passed: false });
   });
 
   it("wertet offene Fragen als falsch und läuft nach der Prüfungszeit ab", () => {

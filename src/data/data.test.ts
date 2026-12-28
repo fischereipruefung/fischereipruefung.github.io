@@ -26,6 +26,10 @@ it("enthält für Schleswig-Holstein alle 549 Fragen mit Bildern", () => {
   expect(perArea("sh")).toEqual([127, 65, 132, 61, 86, 78]);
 });
 
+it("enthält für Sachsen-Anhalt alle 619 Fragen", () => {
+  expect(perArea("st")).toEqual([209, 108, 125, 177]);
+});
+
 it("zeigt zu jeder Bildfrage ein Bild", () => {
   for (const c of CATALOGS)
     for (const q of c.questions) {

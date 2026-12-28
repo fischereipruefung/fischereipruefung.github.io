@@ -125,6 +125,14 @@ describe("Bundesland", () => {
     );
   });
 
+  it("nennt in Sachsen-Anhalt keine Mindestzahl je Sachgebiet", () => {
+    localStorage.setItem(CHOICE_KEY, "st");
+    go("pruefung");
+    const rules = screen.getByText(/60 Fragen in 120 Minuten/).textContent;
+    expect(rules).toContain("ab 45 richtigen Antworten.");
+    expect(rules).not.toContain("mindestens");
+  });
+
   it("zeigt in Schleswig-Holstein zu Artenfragen das Bild", () => {
     localStorage.setItem(CHOICE_KEY, "sh");
     localStorage.setItem(

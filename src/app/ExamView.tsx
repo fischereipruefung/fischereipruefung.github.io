@@ -31,9 +31,9 @@ export function ExamStart({ catalog, state, update }: Store) {
       <p className="muted">{catalog.name}</p>
       <p>
         {size} Fragen in {minutes} Minuten, {perArea} aus jedem Sachgebiet.
-        Bestanden ist sie ab {passTotal} richtigen Antworten, davon mindestens{" "}
-        {passPerArea} je Sachgebiet. Das Ergebnis siehst du erst nach der
-        Abgabe.
+        Bestanden ist sie ab {passTotal} richtigen Antworten
+        {passPerArea && `, davon mindestens ${passPerArea} je Sachgebiet`}. Das
+        Ergebnis siehst du erst nach der Abgabe.
       </p>
       <a
         className="button primary"
@@ -291,7 +291,15 @@ export function ExamResultView({ catalog, state }: Store) {
           {catalog.areas.map((a) => (
             <tr key={a.id}>
               <th scope="row">{a.name}</th>
-              <td className={result.areas[a.id] >= passPerArea ? "ok" : "bad"}>
+              <td
+                className={
+                  passPerArea === undefined
+                    ? undefined
+                    : result.areas[a.id] >= passPerArea
+                      ? "ok"
+                      : "bad"
+                }
+              >
                 {result.areas[a.id]} von {perArea}
               </td>
             </tr>

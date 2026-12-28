@@ -5,6 +5,7 @@ anlage1.txt (Nordrhein-Westfalen) stammt aus dem PDF (pdftotext -layout), die
 Lösungen stehen in answers.py. hessen.txt erzeugt extract_hessen.py, dort steht
 vor der richtigen Antwort ein Stern. schleswig-holstein.txt erzeugt
 extract_schleswig_holstein.py, die Lösungen kommen aus Hessen und answers_sh.py.
+sachsen-anhalt.txt erzeugt extract_sachsen_anhalt.py, dort ist immer a richtig.
 """
 
 import json
@@ -137,7 +138,17 @@ def schleswig_holstein(he):
     return out
 
 
+def sachsen_anhalt():
+    out = parse("sachsen-anhalt.txt", r"^# (\w+):")
+    assert all(q["correct"] == 0 for q in out) and len(out) == 619, len(out)
+    for q in out:
+        # Im PDF fehlt an zwei Stellen ein Leerzeichen, sonst bleibt der Wortlaut (§ 62 UrhG)
+        q["options"] = [re.sub(r"\b(von|des)(?=(Wasservögeln|Gewässers)\b)", r"\1 ", o) for o in q["options"]]
+    return out
+
+
 he = hessen()
 write("nw", nordrhein_westfalen())
 write("he", he)
 write("sh", schleswig_holstein(he))
+write("st", sachsen_anhalt())

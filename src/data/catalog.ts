@@ -1,6 +1,7 @@
 import he from "./questions/he.json";
 import nw from "./questions/nw.json";
 import sh from "./questions/sh.json";
+import st from "./questions/st.json";
 
 export interface Area {
   id: string;
@@ -26,7 +27,8 @@ export interface ExamRules {
   perArea: number;
   minutes: number;
   passTotal: number;
-  passPerArea: number;
+  /** Fehlt, wenn es je Sachgebiet keine Mindestzahl gibt. */
+  passPerArea?: number;
 }
 
 interface Source {
@@ -101,6 +103,35 @@ const SOURCES = [
       {
         text: "Verordnung über die Fischerprüfung",
         url: "https://recht.nrw.de/lrgv/rechtsverordnung/03072026-verordnung-ueber-die-fischerpruefung/",
+      },
+    ],
+  },
+  {
+    id: "st",
+    name: "Sachsen-Anhalt",
+    areas: [
+      { id: "Fk", name: "Fischkunde" },
+      { id: "Gw", name: "Gewässerkunde" },
+      { id: "Gs", name: "Gesetzeskunde" },
+      { id: "Gr", name: "Gerätekunde" },
+    ],
+    questions: st,
+    // §§ 7, 8 und 11 der Fischerprüfungsordnung, 15 je Fachgebiet laut
+    // Leistungsbeschreibung im Bundesportal
+    exam: { perArea: 15, minutes: 120, passTotal: 45 },
+    practical: false,
+    about: [
+      `Die ${st.length} Fragen und ihre Lösungen stammen aus dem Fragenkatalog zur Fischerprüfung des Landes Sachsen-Anhalt (Ministerium für Wirtschaft, Tourismus, Landwirtschaft und Forsten, Stand 28. April 2022). Der Wortlaut ist unverändert, die Nummern gibt es nur in dieser App.`,
+      "Zur Prüfung gehört auch ein mündlicher Teil, den die App nicht abbildet.",
+    ],
+    links: [
+      {
+        text: "Fischerprüfung in Sachsen-Anhalt",
+        url: "https://fischerpruefung.sachsen-anhalt.de/",
+      },
+      {
+        text: "Fischerprüfungsordnung",
+        url: "https://lexaris.de/book/version/documentflat/head/1313828",
       },
     ],
   },

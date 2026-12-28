@@ -7,6 +7,13 @@
 - Das Deckblatt erlaubt die Weiterverwendung nach § 5 Abs. 2 UrhG, mit Quellenangabe und ohne Änderungen. Ergänzt sind nur zwei fehlende Leerzeichen und ein Semikolon an der Stelle eines Zeilenwechsels.
 - Neun Fragentexte kommen mehrfach vor, jeweils mit anderen Antworten.
 - Prüfung: 4 × 15 Fragen, 120 Minuten, 45 richtig, keine Mindestzahl je Fachgebiet (Fischerprüfungsordnung, Bundesportal). Dazu kommt ein mündlicher Teil, den die App nicht abbildet.
+- Vergleich mit dem Recht vom Dezember 2026, auf Wunsch des Users: Keine Lösung zu Gesetzeskunde, Schonzeiten, Mindestmaßen und Fanggeräten ist überholt.
+  - Der amtliche Katalog ist am 28.12.2026 noch derselbe, der Text stimmt Zeichen für Zeichen überein.
+  - Fischereigesetz: zuletzt geändert am 21. März 2026 (GVBl. LSA S. 104). Friedfischfischereischein ab 8, Fischereischein ab 12 Jahren, kein Jugendfischereischein mehr. Danach fragt der Katalog nicht. Text bei [anwalt24](https://www.anwalt24.de/gesetze/fischg).
+  - Fischereiordnung: laut [umweltdigital](https://www.umweltdigital.de/ce/fischereiordnung-des-landes-sachsen-anhalt/vo-norm-complex.html) zuletzt geändert am 6. März 2013. Alle Maße und Schonzeiten des Katalogs stimmen mit [schonzeiten.de](https://schonzeiten.de/schonzeiten-fische-sachsen-anhalt-angeln-mindestmasse/) (1.12.2026) überein.
+  - Gs56 fragt nach einer „anzeigepflichtigen“ Fischseuche. Seit dem 11. März 2026 heißt es nach der [Tierseuchenmeldeverordnung](https://www.gesetze-im-internet.de/tierseuchmeldv/BJNR03D0B0026.html) „meldepflichtig“, die Lösung IHN bleibt richtig. Die App zeigt dazu einen Hinweis (`SAXONY_ANHALT_NOTES` in `build.py`).
+  - Bundesrecht (Tierschutz-Schlachtverordnung, Tierschutztransportverordnung, Fischseuchenverordnung, Artenschutz, Wasser- und Strafrecht) stimmt ebenfalls mit den Lösungen überein.
+  - Gs85 nennt Forst- und Feldkulturen, die in § 17 des Fischereigesetzes nicht stehen, auch nicht in der Fassung von 2017. Die Lösung ist amtlich und bleibt.
 
 ## Bayern
 
@@ -20,4 +27,4 @@
 ## Offen
 
 - **Brandenburg:** vom User am 28.12.2026 zurückgestellt. Der Katalog (Stand 1. Januar 2010, 597 gültige Fragen) ist ausgelesen, das Ministerium verlangt aber für jede Weiterverwendung eine Zustimmung.
-- Der Katalog von Sachsen-Anhalt ist von 2022. Fragen zur Gesetzeskunde sind nicht gegen spätere Änderungen der Fischereiordnung geprüft.
+- Sachsen-Anhalt: Das amtliche Landesrecht (landesrecht.sachsen-anhalt.de) war nicht abrufbar, der Vergleich stützt sich auf Abdrucke. Ohne Beleg blieb Gs89 (Dienstausweis der Fischereiaufseher).

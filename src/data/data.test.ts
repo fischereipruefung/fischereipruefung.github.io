@@ -28,6 +28,11 @@ it("enthält für Schleswig-Holstein alle 549 Fragen mit Bildern", () => {
 
 it("enthält für Sachsen-Anhalt alle 619 Fragen", () => {
   expect(perArea("st")).toEqual([209, 108, 125, 177]);
+  // Wortlaut von 2022 mit Hinweis auf das Recht von 2026
+  expect(getCatalog("st").questionById.get("Gs56")).toMatchObject({
+    text: "Welche Fischseuche ist anzeigepflichtig?",
+    note: expect.stringContaining("meldepflichtig"),
+  });
 });
 
 it("enthält für Bayern die gültigen Textfragen und Bildfragen mit freiem Bild", () => {

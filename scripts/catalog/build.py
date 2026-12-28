@@ -23,6 +23,13 @@ OUT = DATA / "questions"
 REMOVED = {"F4", "F13", "F44", "F47", "F52"}
 FIXES = [("l0°C", "10 °C"), ("l8°C", "18 °C"), ("11 ,5", "11,5"), ("Wieviel ", "Wie viel "), ("wieviel ", "wie viel ")]
 
+# Hinweise zu Fragen aus Sachsen-Anhalt, deren Recht sich seit dem Katalog von
+# 2022 geändert hat. Der Wortlaut selbst bleibt unverändert (§ 62 UrhG).
+SAXONY_ANHALT_NOTES = {
+    # Tierseuchenmeldeverordnung vom 10.3.2026, Anlage 1 Teil 2 Nr. 3
+    "Gs56": "Hinweis der App, nicht amtlich: Seit dem 11. März 2026 heißen diese Seuchen „meldepflichtig“ statt „anzeigepflichtig“. IHN gehört weiter dazu, SVC nicht.",
+}
+
 # Lösungen der bayerischen Bildfragen und die Bilder der App in images.json
 BAVARIAN_PICTURES = {
     "Seesaibling": "seesaibling",
@@ -208,6 +215,8 @@ def sachsen_anhalt():
     for q in out:
         # Im PDF fehlt an zwei Stellen ein Leerzeichen, sonst bleibt der Wortlaut (§ 62 UrhG)
         q["options"] = [re.sub(r"\b(von|des)(?=(Wasservögeln|Gewässers)\b)", r"\1 ", o) for o in q["options"]]
+        if q["id"] in SAXONY_ANHALT_NOTES:
+            q["note"] = SAXONY_ANHALT_NOTES[q["id"]]
     return out
 
 

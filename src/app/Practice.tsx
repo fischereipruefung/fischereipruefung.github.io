@@ -7,19 +7,22 @@ import type { AppState } from "@/core/store";
 import { PAIR_QUESTIONS } from "@/data/pairs";
 import { ROD_TASKS } from "@/data/rods";
 import { PICTURED, SPECIES, SPECIES_BY_ID, type Species } from "@/data/species";
-import { Back, ChoiceCard, Waterline } from "./parts";
+import { Back, ChoiceCard, Picture, Waterline } from "./parts";
 import type { Store } from "./useStore";
 
 const IDS = PICTURED.map((s) => s.id);
 
-export function PracticeStart({ state }: Store) {
+export function PracticeStart({ catalog, state }: Store) {
   const p = deckProgress(state.species, IDS);
   return (
     <>
-      <h1>Praktischer Teil</h1>
+      <h1>{catalog.practical ? "Praktischer Teil" : "Artenkunde"}</h1>
+      <p className="muted">{catalog.name}</p>
       <h2>Fischarten</h2>
       <p>
-        In der Prüfung musst du {TEST_PASS} von {TEST_SIZE} Bildtafeln erkennen.
+        {catalog.practical
+          ? `In der Prüfung musst du ${TEST_PASS} von ${TEST_SIZE} Bildtafeln erkennen.`
+          : "Die Prüfung ist hier nur schriftlich. Mit den Bildern lernst du, die Arten auseinanderzuhalten."}
       </p>
       {PICTURED.length < TEST_SIZE ? (
         <p className="notice">
@@ -30,8 +33,9 @@ export function PracticeStart({ state }: Store) {
         <>
           <Waterline done={p.done} total={p.total} label="Arten geschafft" />
           <p className="muted small">
-            {p.done} von {p.total} Arten geschafft. Die Bilder hier sind andere
-            als in der Prüfung.
+            {p.done} von {p.total} Arten geschafft.
+            {catalog.practical &&
+              " Die Bilder hier sind andere als in der Prüfung."}
           </p>
           {PICTURED.length < SPECIES.length && (
             <p className="notice">
@@ -46,9 +50,11 @@ export function PracticeStart({ state }: Store) {
             <a className="button primary" href="#/praxis/arten">
               Arten lernen
             </a>
-            <a className="button" href="#/praxis/artentest">
-              Artentest mit {TEST_SIZE} Bildern
-            </a>
+            {catalog.practical && (
+              <a className="button" href="#/praxis/artentest">
+                Artentest mit {TEST_SIZE} Bildern
+              </a>
+            )}
           </div>
           <h3>Verwechslungspaare</h3>
           <p>
@@ -68,6 +74,14 @@ export function PracticeStart({ state }: Store) {
           </a>
         </li>
       </ul>
+      {catalog.practical && <RodTasks />}
+    </>
+  );
+}
+
+function RodTasks() {
+  return (
+    <>
       <h2>Rutenbau</h2>
       <p>Stelle zu einer der zehn Aufgaben Gerät und Zubehör zusammen.</p>
       <ul className="list links">
@@ -88,16 +102,20 @@ export function PracticeStart({ state }: Store) {
   );
 }
 
-export function SpeciesList() {
+export function SpeciesList({ catalog }: Store) {
   return (
     <>
-      <Back to="praxis">Praktischer Teil</Back>
+      <Back to="praxis">Praxis</Back>
       <h1>Arten und ihre Merkmale</h1>
-      <p>Diese {SPECIES.length} Arten können in der Prüfung vorkommen.</p>
+      <p>
+        {catalog.practical
+          ? `Diese ${SPECIES.length} Arten können in der Prüfung vorkommen.`
+          : `Diese ${SPECIES.length} Arten gehören zur Prüfung in Nordrhein-Westfalen und dienen hier zur Übung.`}
+      </p>
       <ul className="review">
         {SPECIES.map((s) => (
           <li key={s.id} className="card">
-            {s.image && <Picture species={s} />}
+            <Picture id={s.id} />
             <SpeciesNote species={s} />
           </li>
         ))}
@@ -117,19 +135,6 @@ const show = (species: Species): Current => ({
   options: nameChoices(species),
   picked: null,
 });
-
-function Picture({ species }: { species: Species }) {
-  return (
-    <img
-      className="fish"
-      src={`/arten/${species.image!.file}`}
-      alt="Abbildung der gesuchten Art"
-      width={960}
-      height={600}
-      loading="lazy"
-    />
-  );
-}
 
 function SpeciesNote({ species }: { species: Species }) {
   return (
@@ -155,7 +160,7 @@ export function SpeciesCards({ state, update }: Store) {
   if (!current)
     return (
       <>
-        <Back to="praxis">Praktischer Teil</Back>
+        <Back to="praxis">Praxis</Back>
         <h1>Alle Arten erkannt</h1>
         <p>Im neuen Durchgang kommen alle {IDS.length} Arten wieder.</p>
         <button
@@ -174,7 +179,7 @@ export function SpeciesCards({ state, update }: Store) {
   const { species, options, picked } = current;
   return (
     <>
-      <Back to="praxis">Praktischer Teil</Back>
+      <Back to="praxis">Praxis</Back>
       <Waterline done={p.done} total={p.total} label="Arten geschafft" />
       <p className="muted small">
         {p.done} von {p.total} geschafft
@@ -199,7 +204,7 @@ export function SpeciesCards({ state, update }: Store) {
         }}
         after={<SpeciesNote species={species} />}
       >
-        <Picture species={species} />
+        <Picture id={species.id} />
       </ChoiceCard>
       {picked !== null && (
         <button
@@ -224,7 +229,7 @@ export function SpeciesTest({ update }: Store) {
   if (at >= cards.length)
     return (
       <>
-        <Back to="praxis">Praktischer Teil</Back>
+        <Back to="praxis">Praxis</Back>
         <h1 className={right >= TEST_PASS ? "ok" : "bad"}>
           {right >= TEST_PASS ? "Bestanden" : "Nicht bestanden"}
         </h1>
@@ -234,7 +239,7 @@ export function SpeciesTest({ update }: Store) {
         <ul className="review">
           {cards.map((c) => (
             <li key={c.species.id} className="card">
-              <Picture species={c.species} />
+              <Picture id={c.species.id} />
               <SpeciesNote species={c.species} />
               {c.options[c.picked!] !== c.species.name && (
                 <p>
@@ -260,7 +265,7 @@ export function SpeciesTest({ update }: Store) {
   const c = cards[at];
   return (
     <>
-      <Back to="praxis">Praktischer Teil</Back>
+      <Back to="praxis">Praxis</Back>
       <article className="card">
         <header>
           <span>Artentest</span>
@@ -269,7 +274,7 @@ export function SpeciesTest({ update }: Store) {
           </span>
         </header>
         <h1>Welche Art ist das?</h1>
-        <Picture species={c.species} />
+        <Picture id={c.species.id} />
         <div className="options">
           {c.options.map((o, i) => (
             <button

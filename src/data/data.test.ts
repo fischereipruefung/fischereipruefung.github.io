@@ -1,36 +1,70 @@
-import { existsSync } from "node:fs";
-import { AREAS, QUESTIONS, QUESTION_BY_ID } from "./catalog";
+import { readdirSync } from "node:fs";
+import { CATALOGS, getCatalog, type CatalogId } from "./catalog";
+import { IMAGES } from "./images";
 import { PAIR_BY_ID, PAIR_GROUPS, PAIR_QUESTIONS } from "./pairs";
 import { CHOICES, MAX_POINTS, PARTS, PASS_POINTS, ROD_TASKS } from "./rods";
 import { PICTURED, SPECIES, SPECIES_BY_ID } from "./species";
 
-it("enthält die 354 seit Juli 2026 gültigen Fragen", () => {
-  const count = AREAS.map(
-    (a) => QUESTIONS.filter((q) => q.area === a.id).length,
-  );
-  expect(count).toEqual([53, 73, 77, 45, 41, 65]);
-  expect(QUESTION_BY_ID.size).toBe(354);
+const perArea = (id: CatalogId) => {
+  const { areas, questions } = getCatalog(id);
+  return areas.map((a) => questions.filter((q) => q.area === a.id).length);
+};
+
+it("enthält für NRW die 354 seit Juli 2026 gültigen Fragen", () => {
+  expect(perArea("nw")).toEqual([53, 73, 77, 45, 41, 65]);
+  const { questionById } = getCatalog("nw");
+  expect(questionById.size).toBe(354);
   for (const id of ["F4", "F13", "F44", "F47", "F52"])
-    expect(QUESTION_BY_ID.has(id)).toBe(false);
+    expect(questionById.has(id)).toBe(false);
 });
 
-it("jede Frage hat drei verschiedene Antworten und eine Lösung", () => {
-  for (const q of QUESTIONS) {
+it("enthält für Hessen alle 563 Fragen", () => {
+  expect(perArea("he")).toEqual([156, 162, 94, 115, 36]);
+});
+
+it("enthält für Schleswig-Holstein alle 549 Fragen mit Bildern", () => {
+  expect(perArea("sh")).toEqual([127, 65, 132, 61, 86, 78]);
+});
+
+it("zeigt zu jeder Bildfrage ein Bild", () => {
+  for (const c of CATALOGS)
+    for (const q of c.questions) {
+      if (q.image) expect(IMAGES[q.image], `${c.id} ${q.id}`).toBeDefined();
+      else expect(q.text, `${c.id} ${q.id}`).not.toMatch(/abgebildet/);
+    }
+});
+
+it.each(CATALOGS)("hat für $name eine lösbare Prüfung", (c) => {
+  expect(c.questionById.size).toBe(c.questions.length);
+  for (const a of c.areas)
+    expect(
+      c.questions.filter((q) => q.area === a.id).length,
+      a.name,
+    ).toBeGreaterThanOrEqual(c.exam.perArea);
+  expect(c.areas.length * c.exam.perArea).toBe(60);
+});
+
+it.each(CATALOGS)("hat für $name drei Antworten und eine Lösung", (c) => {
+  for (const q of c.questions) {
     expect(q.text, q.id).not.toBe("");
     expect(new Set(q.options).size, q.id).toBe(3);
     expect([0, 1, 2], q.id).toContain(q.correct);
   }
 });
 
-it("führt die 49 Arten mit vollständigem Bildnachweis", () => {
-  expect(SPECIES).toHaveLength(49);
+it("führt die 49 Arten mit Bild", () => {
+  expect(PICTURED).toHaveLength(49);
   expect(new Set(SPECIES.map((s) => s.name)).size).toBe(49);
-  for (const s of PICTURED) {
-    const { file, title, author, license, source } = s.image!;
-    for (const v of [file, title, author, license, source])
-      expect(v, s.id).toBeTruthy();
-    expect(existsSync(`public/arten/${file}`), file).toBe(true);
-  }
+});
+
+it("hat zu jedem Bild einen vollständigen Nachweis", () => {
+  const files = Object.entries(IMAGES).map(([id, image]) => {
+    const { species, file, title, author, license, source } = image!;
+    for (const v of [species, title, author, license, source])
+      expect(v, id).toBeTruthy();
+    return file;
+  });
+  expect(files.sort()).toEqual(readdirSync("public/arten").sort());
 });
 
 it("hat zehn Rutenaufgaben mit 28 Punkten und wählbaren Lösungen", () => {

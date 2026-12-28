@@ -5,6 +5,7 @@ import {
   Fish,
   Layers,
 } from "lucide-react";
+import { ChooseCatalog } from "./ChooseCatalog";
 import { ExamResultView, ExamRun, ExamStart } from "./ExamView";
 import { LearnCards, LearnStart } from "./Learn";
 import { Credits, More } from "./More";
@@ -29,8 +30,11 @@ const TABS = [
 ];
 
 function Page({ route, store }: { route: string; store: Store }) {
-  if (route.startsWith("praxis/ruten/"))
-    return <RodView id={route.slice("praxis/ruten/".length)} />;
+  if (store.catalog.practical) {
+    if (route.startsWith("praxis/ruten/"))
+      return <RodView id={route.slice("praxis/ruten/".length)} />;
+    if (route === "praxis/artentest") return <SpeciesTest {...store} />;
+  }
   switch (route) {
     case "lernen/karten":
       return <LearnCards {...store} />;
@@ -41,15 +45,14 @@ function Page({ route, store }: { route: string; store: Store }) {
     case "pruefung/ergebnis":
       return <ExamResultView {...store} />;
     case "praxis":
+    case "praxis/artentest":
       return <PracticeStart {...store} />;
     case "praxis/merkmale":
-      return <SpeciesList />;
+      return <SpeciesList {...store} />;
     case "praxis/arten":
       return <SpeciesCards {...store} />;
     case "praxis/verwechslung":
       return <PairCards {...store} />;
-    case "praxis/artentest":
-      return <SpeciesTest {...store} />;
     case "auswertung":
       return <StatsView {...store} />;
     case "mehr":
@@ -62,33 +65,39 @@ function Page({ route, store }: { route: string; store: Store }) {
 }
 
 export function App() {
-  const store = useStore();
+  const { session, saveFailed, ...actions } = useStore();
   const route = useHash();
   const known = TABS.some((t) => t.id === route.split("/")[0]);
   const tab = known ? route.split("/")[0] : "lernen";
   return (
     <>
       <main>
-        {store.saveFailed && (
+        {saveFailed && (
           <p className="notice" role="alert">
             Dein Lernstand lässt sich gerade nicht speichern. Vielleicht ist der
             Speicher voll oder du bist im privaten Modus.
           </p>
         )}
-        <Page route={route} store={store} />
+        {session ? (
+          <Page route={route} store={{ ...session, ...actions }} />
+        ) : (
+          <ChooseCatalog choose={actions.choose} />
+        )}
       </main>
-      <nav className="tabs" aria-label="Hauptmenü">
-        {TABS.map(({ id, name, Icon }) => (
-          <a
-            key={id}
-            href={`#/${id}`}
-            aria-current={id === tab ? "page" : undefined}
-          >
-            <Icon aria-hidden size={24} />
-            {name}
-          </a>
-        ))}
-      </nav>
+      {session && (
+        <nav className="tabs" aria-label="Hauptmenü">
+          {TABS.map(({ id, name, Icon }) => (
+            <a
+              key={id}
+              href={`#/${id}`}
+              aria-current={id === tab ? "page" : undefined}
+            >
+              <Icon aria-hidden size={24} />
+              {name}
+            </a>
+          ))}
+        </nav>
+      )}
     </>
   );
 }

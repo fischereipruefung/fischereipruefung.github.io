@@ -5,5 +5,5 @@ coverage
 package-lock.json
 .superpowers
 docs/superpowers
-src/data/questions.json
+src/data/questions
 src/data/images.json

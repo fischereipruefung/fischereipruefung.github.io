@@ -1,4 +1,4 @@
-import images from "./images.json";
+import { IMAGES, type SpeciesImage } from "./images";
 
 /** Gruppen für ähnliche Namen in der Auswahl. */
 type Group =
@@ -11,15 +11,6 @@ type Group =
   | "krebse"
   | "lang";
 
-export interface SpeciesImage {
-  file: string;
-  title: string;
-  author: string;
-  license: string;
-  licenseUrl: string;
-  source: string;
-}
-
 export interface Species {
   id: string;
   name: string;
@@ -29,8 +20,6 @@ export interface Species {
   hint: string;
   image?: SpeciesImage;
 }
-
-const IMAGES = images as Record<string, SpeciesImage>;
 
 // Die 49 Arten aus Anlage 3 der Fischerprüfungsordnung
 const LIST: [string, string, string, Group, string][] = [

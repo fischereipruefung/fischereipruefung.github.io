@@ -1,6 +1,6 @@
 # FischereiPrüfung
 
-Lern-App für die Fischerprüfung NRW als PWA. Aufbau nach dem Vorbild von `impfpass/impfpass.github.io`. Oberfläche, Kommentare und Commits auf Deutsch.
+Lern-App für die Fischerprüfung in Hessen, Nordrhein-Westfalen und Schleswig-Holstein als PWA. Aufbau nach dem Vorbild von `impfpass/impfpass.github.io`. Oberfläche, Kommentare und Commits auf Deutsch.
 
 ## Befehle
 
@@ -8,21 +8,25 @@ Lern-App für die Fischerprüfung NRW als PWA. Aufbau nach dem Vorbild von `impf
 
 ## Ordner
 
-- `src/data/`: Fragen, Arten, Bildnachweise, Verwechslungspaare (`pairs.ts`), Rutenaufgaben.
+- `src/data/`: Bundesländer mit Fragen, Prüfungsregeln und Herkunft (`catalog.ts`, `questions/<land>.json`), Arten, Bildnachweise, Verwechslungspaare (`pairs.ts`), Rutenaufgaben.
 - `src/core/`: reine Funktionen ohne React: Kartenstapel, Prüfung, Auswertung, Speicher.
 - `src/app/`: Oberfläche. Seiten stehen als Hash in der Adresse (`App.tsx`).
-- `scripts/catalog/`: `anlage1.txt` (Text des amtlichen PDF), `answers.py` (Lösungen, Erklärungen), `build.py` erzeugt daraus `src/data/questions.json`. Die JSON-Datei nie von Hand ändern.
+- `scripts/catalog/`: Texte der amtlichen Kataloge (`anlage1.txt` für NRW, `hessen.txt`, `schleswig-holstein.txt`), Lösungen und Erklärungen (`answers.py` für NRW, `answers_sh.py`). `build.py` erzeugt daraus `src/data/questions/*.json`. Die JSON-Dateien nie von Hand ändern. Bei einem neuen amtlichen PDF zuerst `extract_<land>.py` ausführen.
 - `docs/dev-log/`: Entwicklungsnotizen, eine Datei je Thema mit Datum im Namen und einem Abschnitt „Offen“. Nach größeren Änderungen ergänzen.
 
 ## Regeln
 
-- Lösungen: Korrekturen in `scripts/catalog/answers.py` eintragen und `python3 scripts/catalog/build.py` ausführen. Der User hat alle 354 am 27.12.2026 mit dem Lösungsschlüssel abgeglichen. Danach nichts mehr ohne Rücksprache ändern.
+- Lösungen NRW: Korrekturen in `scripts/catalog/answers.py` eintragen und `python3 scripts/catalog/build.py` ausführen. Der User hat alle 354 am 27.12.2026 mit dem Lösungsschlüssel abgeglichen. Danach nichts mehr ohne Rücksprache ändern.
+- Lösungen Hessen: amtlich, im PDF fett gedruckt, in `hessen.txt` mit Stern.
+- Lösungen Schleswig-Holstein: Der Katalog nennt keine. 382 kommen aus wortgleichen Fragen in Hessen, 167 sind abgeleitet und stehen in `answers_sh.py`. Der User hat am 28.12.2026 die 15 unsicheren davon geprüft, danach nichts mehr ohne Rücksprache ändern. Die App sagt das unter „Mehr“.
+- Die Zeichnungen im Katalog von Schleswig-Holstein sind geschützt (Dänekas Grafik) und dürfen nicht in die App. `build.py` lässt Bildfragen weg, solange in `images.json` kein freies Bild der Art steht, und nennt sie. Zahlen im README danach anpassen.
+- Ein neues Bundesland braucht einen Eintrag in `catalog.ts`, seine Fragen über `build.py` und einen Beleg für Prüfungsregeln und Nutzungsrecht. Artentest und Rutenbau gibt es nur mit `practical: true`.
 - Wiederholung (Entscheidung des Users): Falsche Karten kommen nach zehn anderen wieder und sind nach zwei richtigen Antworten in Folge erledigt, richtige kommen erst im nächsten Durchgang.
-- Prüfungsregeln nach der Fassung vom 3.7.2026: 60 Fragen, 45 richtig, je Sachgebiet mindestens 6. Rutenbau mindestens 25 von 28 Punkten, Arten 4 von 6.
+- Prüfungsregeln je Land stehen mit Quelle in `catalog.ts`. NRW nach der Fassung vom 3.7.2026: 60 Fragen, 45 richtig, je Sachgebiet mindestens 6. Rutenbau mindestens 25 von 28 Punkten, Arten 4 von 6.
 - Artmerkmale nur mit Fachquelle aufnehmen. Die Quellen der Verwechslungspaare stehen im Kommentar von `pairs.ts`. Verwechselbare Arten bietet die Artenauswahl immer gemeinsam an (`lookalikes`).
 - Keine Anfragen an Dritte zur Laufzeit (CSP in `vite/csp.ts`), kein Konto, kein Server.
-- Neue Bilder nur mit freier Lizenz und vollständigem Eintrag in `src/data/images.json`.
-- Den Schlüssel im localStorage und die Adresse nicht ändern, sonst ist der Lernstand installierter Apps weg.
+- Neue Bilder nur mit freier Lizenz und vollständigem Eintrag in `src/data/images.json`. Quellen sind Wikimedia Commons (bremst Abrufe stark) und die offenen Daten von iNaturalist (`inaturalist-open-data` auf S3, nur bestätigte Beobachtungen). Vor dem Einbau jedes Bild ansehen und mit den Artmerkmalen vergleichen.
+- Die Schlüssel im localStorage und die Adresse nicht ändern, sonst ist der Lernstand installierter Apps weg. `fischereipruefung` ist NRW, die anderen Länder haben `fischereipruefung-<land>`, die Auswahl steht in `fischereipruefung-land`.
 - Grundschrift 18 px, Tippflächen mindestens 44 px. Nur `<main>` rollt, die Leiste steht fest darunter.
 
 ## Version

@@ -139,6 +139,9 @@ button {
   display: grid;
   gap: 0.75rem;
 }
+.stack + p {
+  margin-top: 1rem;
+}
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -414,25 +417,25 @@ button {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
-.grid60 {
+.numbers {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr));
   gap: 0.4rem;
   margin: 1rem 0;
 }
-.grid60 button {
+.numbers button {
   height: 2.75rem;
   padding: 0;
   border: 2px solid var(--line);
   border-radius: 0.4rem;
   background: var(--card);
 }
-.grid60 .filled {
+.numbers .filled {
   border-color: var(--water);
   background: var(--water);
   color: var(--on-water);
 }
-.grid60 [aria-current] {
+.numbers [aria-current] {
   outline: 3px solid var(--float);
 }
 

@@ -1,5 +1,6 @@
 {
  "aal": {
+  "species": "Aal",
   "file": "aal.webp",
   "title": "Anguilla anguilla Hungary",
   "author": "Harka, Akos",
@@ -7,7 +8,17 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_Hungary.jpg"
  },
+ "aalmutter": {
+  "species": "Aalmutter",
+  "file": "aalmutter.webp",
+  "title": "Zoarces viviparus, Foto 473013701",
+  "author": "Klaus Kevin Kristensen",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/473013701"
+ },
  "aesche": {
+  "species": "Äsche",
   "file": "aesche.webp",
   "title": "Thymallus thymallus",
   "author": "Zp at Czech Wikipedia",
@@ -16,6 +27,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Thymallus_thymallus.jpg"
  },
  "aland": {
+  "species": "Aland",
   "file": "aland.webp",
   "title": "Leuciscus idus Hungary",
   "author": "Harka, Akos",
@@ -24,6 +36,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_idus_Hungary.jpg"
  },
  "amerikanischer-krebs": {
+  "species": "Amerikanischer Krebs",
   "file": "amerikanischer-krebs.webp",
   "title": "Kamberkrebs",
   "author": "Lorenz Seebauer",
@@ -32,6 +45,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kamberkrebs.jpg"
  },
  "bachforelle": {
+  "species": "Bachforelle",
   "file": "bachforelle.webp",
   "title": "Salmo trutta fario Hungary",
   "author": "Harka, Akos",
@@ -40,6 +54,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Salmo_trutta_fario_Hungary.jpg"
  },
  "bachsaibling": {
+  "species": "Bachsaibling",
   "file": "bachsaibling.webp",
   "title": "Salvelinus fontinalis",
   "author": "Engbretson, Eric",
@@ -48,6 +63,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_fontinalis.jpg"
  },
  "barbe": {
+  "species": "Barbe",
   "file": "barbe.webp",
   "title": "Barbe Tiergarten Schoenbrunn (cropped)",
   "author": "Linie29",
@@ -56,6 +72,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Barbe_Tiergarten_Schoenbrunn_(cropped).jpg"
  },
  "bitterling": {
+  "species": "Bitterling",
   "file": "bitterling.webp",
   "title": "Rhodeus amarus 2008 G1",
   "author": "George Chernilevsky",
@@ -63,7 +80,17 @@
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Rhodeus_amarus_2008_G1.jpg"
  },
+ "blaubandbaerbling": {
+  "species": "Blaubandbärbling",
+  "file": "blaubandbaerbling.webp",
+  "title": "Pseudorasbora parva(edited version)",
+  "author": "Seotaro, (cleaned up and denoised by Estrilda, and edited by Laitche)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pseudorasbora_parva(edited_version).jpg"
+ },
  "brasse": {
+  "species": "Brasse",
   "file": "brasse.webp",
   "title": "Abramis brama Hungary",
   "author": "Harka, Akos",
@@ -72,6 +99,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Abramis_brama_Hungary.jpg"
  },
  "doebel": {
+  "species": "Döbel",
   "file": "doebel.webp",
   "title": "Squalius cephalus Prague Vltava 1 (cropped)",
   "author": "Karelj",
@@ -80,6 +108,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Squalius_cephalus_Prague_Vltava_1_(cropped).jpg"
  },
  "dreistachliger-stichling": {
+  "species": "Dreistachliger Stichling",
   "file": "dreistachliger-stichling.webp",
   "title": "Gasterosteus aculeatus - 50737277588 (cropped)",
   "author": "Gilles San Martin",
@@ -88,6 +117,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gasterosteus_aculeatus_-_50737277588_(cropped).jpg"
  },
  "edelkrebs": {
+  "species": "Edelkrebs",
   "file": "edelkrebs.webp",
   "title": "Astacus astacus 01",
   "author": "H. Zell",
@@ -96,6 +126,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Astacus_astacus_01.JPG"
  },
  "elritze": {
+  "species": "Elritze",
   "file": "elritze.webp",
   "title": "Phoxinus phoxinus Prague Vltava 2",
   "author": "Karelj",
@@ -103,7 +134,17 @@
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_Prague_Vltava_2.jpg"
  },
+ "finte": {
+  "species": "Finte",
+  "file": "finte.webp",
+  "title": "Alosa fallax, Foto 557453309",
+  "author": "Duarte Frade",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/557453309"
+ },
  "flunder": {
+  "species": "Flunder",
   "file": "flunder.webp",
   "title": "Platichthys flesus 44516761",
   "author": "Micha Baum",
@@ -112,6 +153,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Platichthys_flesus_44516761.jpg"
  },
  "flussbarsch": {
+  "species": "Flussbarsch",
   "file": "flussbarsch.webp",
   "title": "Perca fluviatilis 1",
   "author": "Fishjagercz",
@@ -120,6 +162,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_1.jpg"
  },
  "giebel": {
+  "species": "Giebel",
   "file": "giebel.webp",
   "title": "Carassius gibelio 1",
   "author": "Akos Harka",
@@ -128,6 +171,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_1.jpg"
  },
  "gruendling": {
+  "species": "Gründling",
   "file": "gruendling.webp",
   "title": "Gobio gobio2",
   "author": "Gilles San Martin",
@@ -136,6 +180,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gobio_gobio2.jpg"
  },
  "guester": {
+  "species": "Güster",
   "file": "guester.webp",
   "title": "Blicca bjoerkna Hungary",
   "author": "Harka, Akos",
@@ -144,6 +189,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Blicca_bjoerkna_Hungary.jpg"
  },
  "hasel": {
+  "species": "Hasel",
   "file": "hasel.webp",
   "title": "Leuciscus leuciscus Hungary",
   "author": "Akos Harka",
@@ -152,6 +198,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_leuciscus_Hungary.jpg"
  },
  "hecht": {
+  "species": "Hecht",
   "file": "hecht.webp",
   "title": "Esox lucius 2007",
   "author": "Arz",
@@ -159,7 +206,26 @@
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Esox_lucius_2007.jpg"
  },
+ "hering": {
+  "species": "Hering",
+  "file": "hering.webp",
+  "title": "Clupea harengus Gervais.flipped",
+  "author": "Gervais et Boulart, 1877",
+  "license": "Gemeinfrei",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_Gervais.flipped.jpg"
+ },
+ "hornhecht": {
+  "species": "Hornhecht",
+  "file": "hornhecht.webp",
+  "title": "Belone belone, Foto 180394912",
+  "author": "OggioniAle",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://www.inaturalist.org/photos/180394912"
+ },
  "kabeljau": {
+  "species": "Kabeljau (Dorsch)",
   "file": "kabeljau.webp",
   "title": "Gadus morhua",
   "author": "Hans Hillewaert",
@@ -168,6 +234,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua.jpg"
  },
  "karausche": {
+  "species": "Karausche",
   "file": "karausche.webp",
   "title": "Carassius carassius1",
   "author": "A. F. Lydon",
@@ -176,6 +243,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Carassius_carassius1.jpg"
  },
  "kaulbarsch": {
+  "species": "Kaulbarsch",
   "file": "kaulbarsch.webp",
   "title": "Gymnocephalus cernuus Hungary",
   "author": "Harka, Akos",
@@ -184,6 +252,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gymnocephalus_cernuus_Hungary.jpg"
  },
  "kessler-grundel": {
+  "species": "Kessler-Grundel",
   "file": "kessler-grundel.webp",
   "title": "NeogobiusKessleriSide 7-9-2009 10-13-45 AM 2",
   "author": "Piet Spaans",
@@ -191,7 +260,26 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:NeogobiusKessleriSide_7-9-2009_10-13-45_AM_2.jpg"
  },
+ "kliesche": {
+  "species": "Kliesche",
+  "file": "kliesche.webp",
+  "title": "Limanda limanda, Foto 577442701",
+  "author": "Phill Robinson",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/577442701"
+ },
+ "koehler": {
+  "species": "Köhler",
+  "file": "koehler.webp",
+  "title": "Pollachius virens, Foto 4447734",
+  "author": "Wouter Koch",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.inaturalist.org/photos/4447734"
+ },
  "lachs": {
+  "species": "Lachs",
   "file": "lachs.webp",
   "title": "Atlantic salmon",
   "author": "United States Fish and Wildlife Services",
@@ -200,6 +288,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Atlantic_salmon.jpg"
  },
  "maifisch": {
+  "species": "Maifisch",
   "file": "maifisch.webp",
   "title": "Alosa alosa",
   "author": "Original: OptimusPrimeBot (Derivative work: Ellicrum)",
@@ -208,6 +297,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Alosa_alosa.png"
  },
  "makrele": {
+  "species": "Makrele",
   "file": "makrele.webp",
   "title": "Scomber scombrus 217326414",
   "author": "Mikael Nyman",
@@ -215,7 +305,17 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus_217326414.jpg"
  },
+ "meeraesche": {
+  "species": "Meeräsche",
+  "file": "meeraesche.webp",
+  "title": "Chelon labrosus, Foto 227537860",
+  "author": "Andra Waagmeester",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.inaturalist.org/photos/227537860"
+ },
  "meerforelle": {
+  "species": "Meerforelle",
   "file": "meerforelle.webp",
   "title": "Wst meerforelle stoer 001",
   "author": "Wolfgang Striewski",
@@ -223,7 +323,17 @@
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Wst_meerforelle_stoer_001.jpg"
  },
+ "meerneunauge": {
+  "species": "Meerneunauge",
+  "file": "meerneunauge.webp",
+  "title": "Petromyzon marinus, Foto 389505093",
+  "author": "Nancy Tognan",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/389505093"
+ },
  "moderlieschen": {
+  "species": "Moderlieschen",
   "file": "moderlieschen.webp",
   "title": "Leucaspius delineatus Prague Vltava 1 (cropped)",
   "author": "Karelj",
@@ -232,6 +342,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Leucaspius_delineatus_Prague_Vltava_1_(cropped).jpg"
  },
  "muehlkoppe": {
+  "species": "Mühlkoppe (Groppe)",
   "file": "muehlkoppe.webp",
   "title": "2008-11-08 Germany Lohr Main-Cottus gobio",
   "author": "Ullswater",
@@ -240,6 +351,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:2008-11-08_Germany_Lohr_Main-Cottus_gobio.JPG"
  },
  "nase": {
+  "species": "Nase",
   "file": "nase.webp",
   "title": "Chondrostoma nasus (aka)",
   "author": "André Karwath aka Aka",
@@ -248,6 +360,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Chondrostoma_nasus_(aka).jpg"
  },
  "neunauge": {
+  "species": "Bach-/Flussneunauge",
   "file": "neunauge.webp",
   "title": "Lampetra planeri. 1",
   "author": "Sturisoma",
@@ -256,6 +369,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Lampetra_planeri._1.jpg"
  },
  "nordseeschnaepel": {
+  "species": "Nordseeschnäpel",
   "file": "nordseeschnaepel.webp",
   "title": "Coregonus oxyrhynchus",
   "author": "Ellicrum",
@@ -263,7 +377,17 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Coregonus_oxyrhynchus.png"
  },
+ "petermaennchen": {
+  "species": "Petermännchen",
+  "file": "petermaennchen.webp",
+  "title": "Trachinus draco, Foto 78174375",
+  "author": "Julien Renoult",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/78174375"
+ },
  "quappe": {
+  "species": "Quappe",
   "file": "quappe.webp",
   "title": "Lota lota Hungary",
   "author": "Harka, Akos",
@@ -272,6 +396,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Lota_lota_Hungary.jpg"
  },
  "rapfen": {
+  "species": "Rapfen",
   "file": "rapfen.webp",
   "title": "Aspius aspius",
   "author": "Jenny Glans",
@@ -280,6 +405,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Aspius_aspius.jpg"
  },
  "regenbogenforelle": {
+  "species": "Regenbogenforelle",
   "file": "regenbogenforelle.webp",
   "title": "Alabalık - Oncorhynchus mykiss 01",
   "author": "Zeynel Cebeci",
@@ -288,6 +414,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Alabal%C4%B1k_-_Oncorhynchus_mykiss_01.JPG"
  },
  "rotauge": {
+  "species": "Rotauge",
   "file": "rotauge.webp",
   "title": "Rutilus rutilus 2022 G1 (cropped)",
   "author": "George Chernilevsky",
@@ -296,6 +423,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_2022_G1_(cropped).jpg"
  },
  "rotfeder": {
+  "species": "Rotfeder",
   "file": "rotfeder.webp",
   "title": "Scardinius erythrophthalmus 1",
   "author": "Aleksandar Đukić",
@@ -303,7 +431,17 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Scardinius_erythrophthalmus_1.jpg"
  },
+ "sandaal": {
+  "species": "Sandaal",
+  "file": "sandaal.webp",
+  "title": "Ammodytes tobianus, Foto 108621439",
+  "author": "Piotr Lukasik",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/108621439"
+ },
  "schlammpeitzger": {
+  "species": "Schlammpeitzger",
   "file": "schlammpeitzger.webp",
   "title": "Misgurnus fossilis 2009 G1",
   "author": "George Chernilevsky",
@@ -312,6 +450,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Misgurnus_fossilis_2009_G1.jpg"
  },
  "schleie": {
+  "species": "Schleie",
   "file": "schleie.webp",
   "title": "Tinca tinca",
   "author": "Original: Viridiflavus~commonswiki (Derivative work: Ellicrum)",
@@ -320,6 +459,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tinca_tinca.png"
  },
  "schmerle": {
+  "species": "Schmerle",
   "file": "schmerle.webp",
   "title": "Bachschmerle Barbatula barbatula",
   "author": "Holger Krisp",
@@ -328,6 +468,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bachschmerle_Barbatula_barbatula.jpg"
  },
  "schneider": {
+  "species": "Schneider",
   "file": "schneider.webp",
   "title": "Alburnoides bipunctatus (cropped)",
   "author": "Gilles San Martin",
@@ -335,7 +476,35 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Alburnoides_bipunctatus_(cropped).jpg"
  },
+ "scholle": {
+  "species": "Scholle",
+  "file": "scholle.webp",
+  "title": "Pleuronectes platessa, Foto 108621420",
+  "author": "Piotr Lukasik",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/108621420"
+ },
+ "schwarzmundgrundel": {
+  "species": "Schwarzmundgrundel",
+  "file": "schwarzmundgrundel.webp",
+  "title": "Neogobius melanostomus, Foto 23404342",
+  "author": "Dan Riley",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/23404342"
+ },
+ "spiegelkarpfen": {
+  "species": "Spiegelkarpfen",
+  "file": "spiegelkarpfen.webp",
+  "title": "Mirror carp 2008 G1",
+  "author": "George Chernilevsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mirror_carp_2008_G1.jpg"
+ },
  "steinbeisser": {
+  "species": "Steinbeißer",
   "file": "steinbeisser.webp",
   "title": "Cobitis taenia 141510366",
   "author": "Julien Renoult",
@@ -343,7 +512,35 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Cobitis_taenia_141510366.jpg"
  },
+ "steinbutt": {
+  "species": "Steinbutt",
+  "file": "steinbutt.webp",
+  "title": "Scophthalmus maximus, Foto 327493476",
+  "author": "Dave Hernon",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/327493476"
+ },
+ "stint": {
+  "species": "Stint",
+  "file": "stint.webp",
+  "title": "Osmerus eperlanus, Foto 214346016",
+  "author": "Dr. Nasser Halaweh",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/214346016"
+ },
+ "stoer": {
+  "species": "Stör",
+  "file": "stoer.webp",
+  "title": "Acipenser oxyrinchus, Foto 35513109",
+  "author": "Steve DeGrace",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/35513109"
+ },
  "ukelei": {
+  "species": "Ukelei",
   "file": "ukelei.webp",
   "title": "Alburnus alburnus 25052669",
   "author": "Karim Haddad",
@@ -352,6 +549,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Alburnus_alburnus_25052669.jpg"
  },
  "wels": {
+  "species": "Wels",
   "file": "wels.webp",
   "title": "Silurus glanis Hungary",
   "author": "Harka, Akos",
@@ -360,6 +558,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_Hungary.jpg"
  },
  "wildkarpfen": {
+  "species": "Wildkarpfen",
   "file": "wildkarpfen.webp",
   "title": "Cyprinus carpio 2008 G1 (cropped)",
   "author": "George Chernilevsky",
@@ -367,7 +566,26 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_2008_G1_(cropped).jpg"
  },
+ "wittling": {
+  "species": "Wittling",
+  "file": "wittling.webp",
+  "title": "Merlangius merlangus, Foto 445407030",
+  "author": "Sarah Adamson",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.inaturalist.org/photos/445407030"
+ },
+ "wolfsbarsch": {
+  "species": "Wolfsbarsch",
+  "file": "wolfsbarsch.webp",
+  "title": "Dicentrarchus labrax, Foto 135978758",
+  "author": "Santiago Martín-Bravo",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/135978758"
+ },
  "zaehrte": {
+  "species": "Zährte",
   "file": "zaehrte.webp",
   "title": "Vimba vimba",
   "author": "Tokic",
@@ -376,6 +594,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Vimba_vimba.jpg"
  },
  "zander": {
+  "species": "Zander",
   "file": "zander.webp",
   "title": "Sander lucioperca Hungary",
   "author": "Harka, Akos",
@@ -383,12 +602,31 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sander_lucioperca_Hungary.jpg"
  },
+ "zope": {
+  "species": "Zope",
+  "file": "zope.webp",
+  "title": "Ballerus ballerus, Foto 426849291",
+  "author": "Юрий Данилевский (Yuriy Danilevsky)",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/426849291"
+ },
  "zwergstichling": {
+  "species": "Zwergstichling",
   "file": "zwergstichling.webp",
   "title": "Pungitius pungitius",
   "author": "Piet Spaans",
   "license": "Gemeinfrei",
   "licenseUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Pungitius_pungitius.jpg"
+ },
+ "zwergwels": {
+  "species": "Zwergwels",
+  "file": "zwergwels.webp",
+  "title": "Ameiurus melas, Foto 6221997",
+  "author": "Lee Cain",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/6221997"
  }
 }

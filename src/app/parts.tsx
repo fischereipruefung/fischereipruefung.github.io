@@ -1,12 +1,32 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { ArrowLeft, Check, X } from "lucide-react";
 import { percent, type Tally } from "@/core/stats";
+import { IMAGES } from "@/data/images";
 
 export function Back({ to, children }: { to: string; children: ReactNode }) {
   return (
     <a className="back" href={`#/${to}`}>
       <ArrowLeft aria-hidden size={20} /> {children}
     </a>
+  );
+}
+
+/** Bild einer Art. Der Alternativtext verrät die Lösung nicht. */
+export function Picture({ id }: { id: string }) {
+  const image = IMAGES[id];
+  return (
+    image && (
+      <img
+        // Sonst bliebe das vorige Bild stehen, bis das neue geladen ist
+        key={id}
+        className="fish"
+        src={`/arten/${image.file}`}
+        alt="Abbildung der gesuchten Art"
+        width={960}
+        height={600}
+        loading="lazy"
+      />
+    )
   );
 }
 

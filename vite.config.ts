@@ -9,6 +9,24 @@ import { pwaOptions } from "./vite/pwa.ts";
 export default defineConfig({
   plugins: [react(), VitePWA(pwaOptions), cspPlugin()],
   define: { "import.meta.env.VITE_APP_VERSION": JSON.stringify(pkg.version) },
+  build: {
+    rolldownOptions: {
+      output: {
+        // Je Bundesland eine eigene Datei, damit keine zu groß wird
+        codeSplitting: {
+          groups: [
+            {
+              debugName: "fragen",
+              name: (id) => {
+                const land = /questions\/(\w+)\.json/.exec(id)?.[1];
+                return land ? `fragen-${land}` : null;
+              },
+            },
+          ],
+        },
+      },
+    },
+  },
   resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
   test: {
     environment: "jsdom",

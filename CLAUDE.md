@@ -4,7 +4,7 @@ Lern-App für die Fischerprüfung NRW als PWA. Aufbau nach dem Vorbild von `impf
 
 ## Befehle
 
-`npm run dev`, `lint`, `typecheck`, `test`, `build`, `format`, `icons` (App-Symbole aus `public/icon.svg`). Vor jedem Commit müssen Lint, Typprüfung, Tests und Build grün sein.
+`npm run dev`, `lint`, `typecheck`, `test`, `build`, `check-version`, `format`, `icons` (App-Symbole aus `public/icon.svg`). Vor jedem Commit müssen Lint, Typprüfung, Tests und Build grün sein.
 
 ## Ordner
 
@@ -24,6 +24,10 @@ Lern-App für die Fischerprüfung NRW als PWA. Aufbau nach dem Vorbild von `impf
 - Neue Bilder nur mit freier Lizenz und vollständigem Eintrag in `src/data/images.json`.
 - Den Schlüssel im localStorage und die Adresse nicht ändern, sonst ist der Lernstand installierter Apps weg.
 - Grundschrift 18 px, Tippflächen mindestens 44 px. Nur `<main>` rollt, die Leiste steht fest darunter.
+
+## Version
+
+Die Nummer steht in `package.json`, die App zeigt sie unter „Mehr“. Weil jeder Push auf `main` sofort online geht, bekommt jede Änderung an der App im selben Commit eine neue Nummer: `npm version X.Y.Z --no-git-tag-version`. Neue Funktionen oder Inhalte erhöhen die zweite Stelle, Korrekturen die dritte. Doku und Tests brauchen keine neue Nummer. `npm run check-version` prüft das, auch auf GitHub: Fehlt die neue Nummer, wird nicht veröffentlicht.
 
 ## Veröffentlichen
 

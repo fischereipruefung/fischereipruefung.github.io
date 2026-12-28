@@ -1,6 +1,6 @@
 {
   "name": "fischereipruefung",
-  "version": "0.1.0",
+  "version": "1.2.0",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -14,6 +14,7 @@
     "lint": "eslint . --max-warnings=0",
     "typecheck": "tsc -b",
     "test": "vitest run",
+    "check-version": "node scripts/check-version.mjs",
     "format": "prettier --write .",
     "icons": "pwa-assets-generator"
   },

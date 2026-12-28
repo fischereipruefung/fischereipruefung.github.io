@@ -22,6 +22,10 @@ Die Merkmale kamen als Tipps aus einer Websuche und wurden an den Quellen geprü
 - Lint, Typprüfung, Tests und Build waren ohne Fehler und Warnungen.
 - `npm ci` meldete ein veraltetes `glob` 11 und vier mittlere Sicherheitshinweise. Beides kam über `vite-plugin-pwa` und `workbox-build`, also nur aus dem Bauwerkzeug. Ein Eintrag unter `overrides` in `package.json` hebt `glob` auf Version 15. Die Liste der Offline-Dateien ist danach unverändert.
 
+## Versionsnummer
+
+Dem User fiel auf, dass die App immer 0.1.0 anzeigte. Seitdem gilt die Regel aus CLAUDE.md, und `scripts/check-version.mjs` bricht den Lauf auf GitHub ab, wenn die App geändert wurde, die Nummer aber nicht. Rückwirkend entspricht der Stand vom 27.12. mit allen Bildern der 1.0.0 und die ersten Verwechslungspaare der 1.1.0. Angezeigt wird erstmals 1.2.0, mit allen acht Gruppen.
+
 ## Offen
 
 - `actions/deploy-pages@v5` meldet im Protokoll eine Node-Warnung zu `punycode`. Sie steckt in der Aktion von GitHub und lässt sich hier nicht beheben.

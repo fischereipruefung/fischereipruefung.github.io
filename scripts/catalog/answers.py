@@ -38,6 +38,7 @@ NOTES = {
     "B10": "Der Karpfen hat vier Bartfäden. Eine lange Rückenflosse haben beide Arten.",
     "B11": "Die Quappe trägt einen einzelnen Bartfaden am Kinn. Die Schleie hat zwei, die Barbe vier.",
     "B13": "Zwei lange am Oberkiefer und vier kurze am Unterkiefer.",
+    "B14": "Es passt nur eine Gruppe ganz: Der Zander gehört zu den Barschartigen, die Quappe zu den Dorschartigen. Aland, Schleie, Nase und Karpfen sind auch Karpfenartige.",
     "B15": "Beim Männchen (Milchner) sind die Bauchflossen größer und ihr zweiter Strahl ist verdickt.",
     "B20": "Merkhilfe: Bachforelle rund 2.000 Eier je kg, Hecht 20.000 bis 50.000, Karpfen 100.000 bis 300.000.",
     "B22": "Das Stichlingsmännchen baut ein Nest, bewacht die Eier und fächelt ihnen frisches Wasser zu.",

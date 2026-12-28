@@ -755,7 +755,8 @@
    "Zander, Aland, Schleie",
    "Nase, Karpfen, Quappe (Rutte)"
   ],
-  "correct": 0
+  "correct": 0,
+  "note": "Es passt nur eine Gruppe ganz: Der Zander gehört zu den Barschartigen, die Quappe zu den Dorschartigen. Aland, Schleie, Nase und Karpfen sind auch Karpfenartige."
  },
  {
   "id": "B15",

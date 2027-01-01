@@ -130,6 +130,11 @@ export function More({ catalog, update, choose, backup, restore }: Store) {
             <a href={l.url}>{l.text}</a>
           </li>
         ))}
+        <li>
+          <a href="https://github.com/fischereipruefung/fischereipruefung.github.io">
+            Code unter MIT-Lizenz auf GitHub
+          </a>
+        </li>
       </ul>
       <p className="muted small">Version {import.meta.env.VITE_APP_VERSION}</p>
 

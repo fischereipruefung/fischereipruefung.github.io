@@ -561,6 +561,10 @@ dialog::backdrop {
   font-weight: 650;
   text-decoration: none;
 }
+address {
+  margin-bottom: 1rem;
+  font-style: normal;
+}
 .bullets {
   margin-bottom: 0.75rem;
   padding-left: 1.2rem;

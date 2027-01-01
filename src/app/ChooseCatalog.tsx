@@ -1,4 +1,5 @@
 import { CATALOGS } from "@/data/catalog";
+import { LegalLinks } from "./parts";
 import type { Store } from "./useStore";
 
 /** Erster Start: Ohne Bundesland gibt es keine Fragen. */
@@ -35,6 +36,7 @@ export function ChooseCatalog({ choose }: Pick<Store, "choose">) {
           </li>
         ))}
       </ul>
+      <LegalLinks />
     </>
   );
 }

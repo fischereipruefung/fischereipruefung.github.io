@@ -9,7 +9,7 @@ Web-App zum Lernen für die Fischerprüfung in Bayern, Hessen, Nordrhein-Westfal
 - **Seiten je Bundesland:** Regeln, Sachgebiete und Beispielfragen, etwa https://fischereipruefung.github.io/bayern/
 - **Auswertung:** richtig, falsch und Prozent, insgesamt, je Sachgebiet und für den praktischen Teil.
 
-Der Lernstand bleibt auf dem Gerät und lässt sich als Datei sichern und wieder einlesen. Die App sendet keine Daten.
+Der Lernstand bleibt auf dem Gerät und lässt sich als Datei sichern und wieder einlesen. Es gibt kein Konto, kein Tracking und keine Cookies. Beim Laden erhält GitHub als Hoster die IP-Adresse, siehe [Datenschutzerklärung](https://fischereipruefung.github.io/datenschutz/).
 
 > Lösungen:
 >

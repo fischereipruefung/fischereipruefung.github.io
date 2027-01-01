@@ -7,7 +7,7 @@ import {
 } from "@/core/store";
 import { CATALOGS, type CatalogId } from "@/data/catalog";
 import { IMAGES } from "@/data/images";
-import { Back } from "./parts";
+import { Back, LegalLinks } from "./parts";
 import { ShareApp } from "./Share";
 import type { Store } from "./useStore";
 
@@ -115,13 +115,14 @@ export function More({ catalog, update, choose, backup, restore }: Store) {
         </button>
       </div>
       <p role="status">{message}</p>
+      <LegalLinks />
       <h2>Über die App</h2>
       {catalog.about.map((text) => (
         <p key={text}>{text}</p>
       ))}
       <p>
         Dies ist kein Angebot einer Behörde oder eines Fischereiverbands. Die
-        App sendet keine Daten.
+        App kommt ohne Tracking und Cookies aus.
       </p>
       <ul className="list links">
         <li>

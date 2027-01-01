@@ -31,6 +31,10 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+        env:
+          # Stehen im Impressum, aber nicht im öffentlichen Repo
+          IMPRESSUM_ANSCHRIFT: ${{ secrets.IMPRESSUM_ANSCHRIFT }}
+          IMPRESSUM_EMAIL: ${{ secrets.IMPRESSUM_EMAIL }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

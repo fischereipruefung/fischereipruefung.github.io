@@ -112,6 +112,16 @@ it("übt Verwechslungspaare und zeigt danach den Vergleich", async () => {
   expect(saved().pairStats[q.id]).toEqual({ right: 1, wrong: 0 });
 });
 
+it("nennt unter „Mehr“ die Lizenz des Codes mit Link zu GitHub", () => {
+  go("mehr");
+  const link = screen.getByRole("link", {
+    name: "Code unter MIT-Lizenz auf GitHub",
+  });
+  expect(link.getAttribute("href")).toBe(
+    "https://github.com/fischereipruefung/fischereipruefung.github.io",
+  );
+});
+
 describe("Bundesland", () => {
   it("fragt beim ersten Start danach und merkt sich die Wahl", async () => {
     localStorage.clear();

@@ -18,6 +18,5 @@ Der User möchte die App öffentlich bekannt machen, sie bleibt dauerhaft kosten
 
 ## Offen
 
-- **Impressum und Datenschutz:** Beides muss auch von den Seiten der Bundesländer aus erreichbar sein (Fußzeile in `vite/pages.ts`).
 - **Google Search Console:** Nach dem Veröffentlichen Website anmelden und `sitemap.xml` einreichen. Dafür braucht es das Google-Konto des Users.
 - Die Vorschau in WhatsApp lässt sich erst mit der veröffentlichten Seite prüfen.

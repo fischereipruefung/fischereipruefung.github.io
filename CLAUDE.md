@@ -34,6 +34,8 @@ Lern-App für die Fischerprüfung in Bayern, Hessen, Nordrhein-Westfalen, Sachse
 - Die Schlüssel im localStorage und die Adresse nicht ändern, sonst ist der Lernstand installierter Apps weg. `fischereipruefung` ist NRW, die anderen Länder haben `fischereipruefung-<land>`, die Auswahl steht in `fischereipruefung-land`.
 - Die Adressen der Bundesland-Seiten (`slug` in `catalog.ts`) bleiben, sie stehen bei Google und in geteilten Links. Ihr Knopf öffnet die App mit `#/bundesland/<slug>` (`openLink.ts`).
 - Die Seiten sollen für sich nützlich sein, keine reinen Weiterleitungen. Solche [Brückenseiten](https://developers.google.com/search/docs/essentials/spam-policies) wertet Google als Spam.
+- Impressum und Datenschutzerklärung erzeugt `vite/legal.ts` als feste Seiten `/impressum/` und `/datenschutz/`. Anschrift und E-Mail-Adresse nie ins Repo schreiben, es ist öffentlich. Sie stehen auf GitHub in den Secrets `IMPRESSUM_ANSCHRIFT` (Straße, PLZ Ort) und `IMPRESSUM_EMAIL`, ohne sie bricht der Build dort ab. Lokal steht ein Platzhalter.
+- Speichert die App etwas Neues, kommt ein neuer Dienst dazu oder ändert sich das Hosting, die Datenschutzerklärung im selben Commit anpassen, samt „Stand“. Werbung, Affiliate-Links oder Spendenaufrufe nur nach Rücksprache, dann gelten wohl die strengeren Regeln nach § 5 DDG.
 - Grundschrift 18 px, Tippflächen mindestens 44 px. Nur `<main>` rollt, die Leiste steht fest darunter.
 
 ## Version

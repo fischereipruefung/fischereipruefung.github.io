@@ -5,7 +5,13 @@ import {
   type Catalog,
   type CatalogId,
 } from "../src/data/catalog.ts";
-import { CSP } from "./csp.ts";
+import { esc, htmlPage } from "./html.ts";
+import {
+  PLACEHOLDER,
+  readContact,
+  renderImprint,
+  renderPrivacy,
+} from "./legal.ts";
 
 /**
  * Je Bundesland eine feste Seite ohne Skripte, etwa /bayern/. Suchmaschinen
@@ -56,14 +62,6 @@ export const PAGES: Record<CatalogId, PageText> = {
   },
 };
 
-const ENTITIES: Record<string, string> = {
-  "&": "&amp;",
-  "<": "&lt;",
-  ">": "&gt;",
-  '"': "&quot;",
-};
-const esc = (text: string) => text.replace(/[&<>"]/g, (c) => ENTITIES[c]);
-
 const urlOf = (c: Catalog) => `${SITE}/${c.slug}/`;
 
 function sample(c: Catalog, id: string) {
@@ -96,14 +94,10 @@ export function renderPage(id: CatalogId, css: string): string {
   const title = `${exam} ${land}: ${count} Fragen kostenlos üben`;
   const description = `Für den Angelschein in ${c.name} lernen: ${count} Fragen als Karteikarten, Prüfungssimulation mit ${size} Fragen in ${minutes} Minuten. Ohne Konto und ohne Werbung.`;
   const start = `<a class="button primary" href="/#/bundesland/${c.slug}">Jetzt für ${esc(land)} üben</a>`;
-  return `<!doctype html>
-<html lang="de">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="${CSP}" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>${esc(title)}</title>
-    <meta name="description" content="${esc(description)}" />
+  return htmlPage({
+    title,
+    css,
+    head: `<meta name="description" content="${esc(description)}" />
     <link rel="canonical" href="${urlOf(c)}" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="de_DE" />
@@ -115,20 +109,8 @@ export function renderPage(id: CatalogId, css: string): string {
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Karteikarte mit einer Prüfungsfrage, daneben eine Pose auf dem Wasser" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#e4edef" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0c1d23" media="(prefers-color-scheme: dark)" />
-    <meta name="apple-mobile-web-app-title" content="FischereiPrüfung" />
-    <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
-    <link rel="icon" href="/icon.svg" sizes="any" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
-    <link rel="stylesheet" href="${css}" />
-  </head>
-  <body>
-    <main>
-      <a class="brand" href="/"><img src="/icon.svg" alt="" width="32" height="32" />FischereiPrüfung</a>
-      <h1>${esc(`${exam} ${land} kostenlos üben`)}</h1>
+    <meta name="twitter:card" content="summary_large_image" />`,
+    main: `<h1>${esc(`${exam} ${land} kostenlos üben`)}</h1>
       <p>Lerne mit ${count} Fragen für den Angelschein in ${esc(c.name)}. Die App läuft im Browser von iPhone, Android und Computer, ohne Konto und ohne Werbung. Einmal geladen, funktioniert sie auch am Wasser ohne Netz.</p>
       ${start}
       <h2>So läuft die schriftliche Prüfung</h2>
@@ -174,11 +156,8 @@ export function renderPage(id: CatalogId, css: string): string {
           )
           .join("\n        ")}
       </ul>
-      <p class="muted small">Dies ist kein Angebot einer Behörde oder eines Fischereiverbands.</p>
-    </main>
-  </body>
-</html>
-`;
+      <p class="muted small">Dies ist kein Angebot einer Behörde oder eines Fischereiverbands.</p>`,
+  });
 }
 
 export const renderSitemap = () => `<?xml version="1.0" encoding="UTF-8"?>
@@ -189,24 +168,35 @@ ${[`${SITE}/`, ...CATALOGS.map(urlOf)].map((url) => `  <url><loc>${url}</loc></u
 
 /** Legt die Seiten und sitemap.xml beim Build an, der Dev-Server zeigt sie auch. */
 export function pagesPlugin(): Plugin {
+  const contact = readContact(process.env);
+  const pages: Record<string, (css: string) => string> = {
+    impressum: (css) => renderImprint(contact ?? PLACEHOLDER, css),
+    datenschutz: (css) => renderPrivacy(contact ?? PLACEHOLDER, css),
+  };
+  for (const c of CATALOGS) pages[c.slug] = (css) => renderPage(c.id, css);
   return {
     name: "fischereipruefung-pages",
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        const c = CATALOGS.find((c) => req.url === `/${c.slug}/`);
-        if (!c) return next();
+        const page = pages[/^\/([\w-]+)\/$/.exec(req.url ?? "")?.[1] ?? ""];
+        if (!page) return next();
         res.setHeader("Content-Type", "text/html; charset=utf-8");
-        res.end(renderPage(c.id, "/src/index.css"));
+        res.end(page("/src/index.css"));
       });
     },
     generateBundle(_, bundle) {
+      // Ohne echte Anschrift darf nichts online gehen
+      if (!contact && process.env.GITHUB_ACTIONS)
+        this.error(
+          "Impressum unvollständig: Die Secrets IMPRESSUM_ANSCHRIFT (Straße, PLZ Ort) und IMPRESSUM_EMAIL prüfen",
+        );
       const css = Object.keys(bundle).find((f) => f.endsWith(".css"));
       if (!css) this.error("Keine Formatvorlage für die Seiten gefunden");
-      for (const c of CATALOGS)
+      for (const [path, page] of Object.entries(pages))
         this.emitFile({
           type: "asset",
-          fileName: `${c.slug}/index.html`,
-          source: renderPage(c.id, `/${css}`),
+          fileName: `${path}/index.html`,
+          source: page(`/${css}`),
         });
       this.emitFile({
         type: "asset",

@@ -123,6 +123,29 @@ it("nennt unter „Mehr“ die Lizenz des Codes mit Link zu GitHub", () => {
   );
 });
 
+describe("Impressum und Datenschutz", () => {
+  const check = () => {
+    for (const [name, href] of [
+      ["Impressum", "/impressum/"],
+      ["Datenschutzerklärung", "/datenschutz/"],
+    ])
+      expect(screen.getByRole("link", { name }).getAttribute("href")).toBe(
+        href,
+      );
+  };
+
+  it("stehen unter „Mehr“", () => {
+    go("mehr");
+    check();
+  });
+
+  it("stehen schon vor der Wahl des Bundeslands bereit", () => {
+    localStorage.clear();
+    render(<App />);
+    check();
+  });
+});
+
 describe("App weiterempfehlen", () => {
   const LINK = "https://fischereipruefung.github.io/";
   const press = async (user: ReturnType<typeof userEvent.setup>) => {

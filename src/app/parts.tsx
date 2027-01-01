@@ -12,6 +12,23 @@ export function Back({ to, children }: { to: string; children: ReactNode }) {
   );
 }
 
+/** Feste Seiten neben der App, `vite/legal.ts` erzeugt sie. */
+export function LegalLinks() {
+  return (
+    <>
+      <h2>Impressum und Datenschutz</h2>
+      <ul className="list links">
+        <li>
+          <a href="/impressum/">Impressum</a>
+        </li>
+        <li>
+          <a href="/datenschutz/">Datenschutzerklärung</a>
+        </li>
+      </ul>
+    </>
+  );
+}
+
 /** Bild einer Art. Der Alternativtext verrät die Lösung nicht. */
 export function Picture({ id }: { id: string }) {
   const image = IMAGES[id];

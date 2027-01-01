@@ -5,10 +5,12 @@ import type { Store } from "./useStore";
 export function ChooseCatalog({ choose }: Pick<Store, "choose">) {
   return (
     <>
-      <h1>In welchem Bundesland machst du die Prüfung?</h1>
+      <h1>In welchem Bundesland machst du die Fischerprüfung?</h1>
       <p>
-        Jedes Bundesland hat eigene Fragen und Regeln. Du kannst die Auswahl
-        später unter „Mehr“ ändern.
+        Hier übst du kostenlos für den Angelschein, mit Karteikarten und
+        Prüfungssimulation, ohne Konto und ohne Werbung. Jedes Bundesland hat
+        eigene Fragen und Regeln. Du kannst die Auswahl später unter „Mehr“
+        ändern.
       </p>
       <div className="stack">
         {CATALOGS.map((c) => (
@@ -25,6 +27,14 @@ export function ChooseCatalog({ choose }: Pick<Store, "choose">) {
       <p className="muted small">
         Dein Bundesland fehlt? Dann gibt es hier noch keine Fragen dafür.
       </p>
+      <h2>Regeln und Beispielfragen</h2>
+      <ul className="list links">
+        {CATALOGS.map((c) => (
+          <li key={c.id}>
+            <a href={`/${c.slug}/`}>Fischerprüfung in {c.name}</a>
+          </li>
+        ))}
+      </ul>
     </>
   );
 }

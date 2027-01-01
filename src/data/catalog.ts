@@ -1,8 +1,8 @@
-import by from "./questions/by.json";
-import he from "./questions/he.json";
-import nw from "./questions/nw.json";
-import sh from "./questions/sh.json";
-import st from "./questions/st.json";
+import by from "./questions/by.json" with { type: "json" };
+import he from "./questions/he.json" with { type: "json" };
+import nw from "./questions/nw.json" with { type: "json" };
+import sh from "./questions/sh.json" with { type: "json" };
+import st from "./questions/st.json" with { type: "json" };
 
 export interface Area {
   id: string;
@@ -37,6 +37,8 @@ export interface ExamRules {
 interface Source {
   id: string;
   name: string;
+  /** Adresse der Seite über die Prüfung, etwa /bayern/ (`vite/pages.ts`). */
+  slug: string;
   areas: Area[];
   questions: Question[];
   exam: ExamRules;
@@ -57,6 +59,7 @@ const SOURCES = [
   {
     id: "by",
     name: "Bayern",
+    slug: "bayern",
     areas: [
       { id: "1", name: "Fischkunde" },
       { id: "2", name: "Gewässerkunde" },
@@ -90,6 +93,7 @@ const SOURCES = [
   {
     id: "he",
     name: "Hessen",
+    slug: "hessen",
     areas: [
       { id: "1", name: "Allgemeine Fischkunde" },
       { id: "2", name: "Gewässerökologie" },
@@ -119,6 +123,7 @@ const SOURCES = [
   {
     id: "nw",
     name: "Nordrhein-Westfalen",
+    slug: "nrw",
     areas: [
       { id: "A", name: "Allgemeine Fischkunde" },
       { id: "B", name: "Spezielle Fischkunde" },
@@ -145,6 +150,7 @@ const SOURCES = [
   {
     id: "st",
     name: "Sachsen-Anhalt",
+    slug: "sachsen-anhalt",
     areas: [
       { id: "Fk", name: "Fischkunde" },
       { id: "Gw", name: "Gewässerkunde" },
@@ -174,6 +180,7 @@ const SOURCES = [
   {
     id: "sh",
     name: "Schleswig-Holstein",
+    slug: "schleswig-holstein",
     areas: [
       { id: "AFk", name: "Allgemeine Fischkunde" },
       { id: "SFk", name: "Spezielle Fischkunde" },

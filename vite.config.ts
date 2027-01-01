@@ -4,10 +4,11 @@ import { defineConfig } from "vitest/config";
 import { VitePWA } from "vite-plugin-pwa";
 import pkg from "./package.json" with { type: "json" };
 import { cspPlugin } from "./vite/csp.ts";
+import { pagesPlugin } from "./vite/pages.ts";
 import { pwaOptions } from "./vite/pwa.ts";
 
 export default defineConfig({
-  plugins: [react(), VitePWA(pwaOptions), cspPlugin()],
+  plugins: [react(), VitePWA(pwaOptions), cspPlugin(), pagesPlugin()],
   define: { "import.meta.env.VITE_APP_VERSION": JSON.stringify(pkg.version) },
   build: {
     rolldownOptions: {

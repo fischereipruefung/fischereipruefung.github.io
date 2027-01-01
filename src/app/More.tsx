@@ -8,6 +8,7 @@ import {
 import { CATALOGS, type CatalogId } from "@/data/catalog";
 import { IMAGES } from "@/data/images";
 import { Back } from "./parts";
+import { ShareApp } from "./Share";
 import type { Store } from "./useStore";
 
 function download(backup: Backup) {
@@ -66,6 +67,7 @@ export function More({ catalog, update, choose, backup, restore }: Store) {
         <b>Android:</b> in Chrome das Menü öffnen und „Zum Startbildschirm
         hinzufügen“ oder „App installieren“ wählen.
       </p>
+      <ShareApp />
       <h2>Lernstand</h2>
       <p>
         Dein Lernstand liegt nur auf diesem Gerät. Mit einer Sicherungsdatei

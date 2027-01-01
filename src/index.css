@@ -139,7 +139,8 @@ button {
   display: grid;
   gap: 0.75rem;
 }
-.stack + p {
+.stack + p,
+.list + p {
   margin-top: 1rem;
 }
 .visually-hidden {
@@ -171,6 +172,10 @@ button {
   text-align: center;
   text-decoration: none;
   cursor: pointer;
+}
+.button svg {
+  flex: none;
+  margin-right: 0.5rem;
 }
 .button.primary {
   background: var(--water);
@@ -544,6 +549,37 @@ dialog .pair {
 }
 dialog::backdrop {
   background: rgb(4 20 26 / 0.6);
+}
+
+/* Seiten der Bundesländer (vite/pages.ts) */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  color: var(--ink);
+  font-weight: 650;
+  text-decoration: none;
+}
+.bullets {
+  margin-bottom: 0.75rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+.bullets li {
+  margin-bottom: 0.3rem;
+}
+.sample h3 {
+  margin: 0 0 0.5rem;
+  line-height: 1.35;
+}
+.sample summary {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--water);
+  font-weight: 650;
+  cursor: pointer;
 }
 
 .tabs {

@@ -32,6 +32,11 @@ export const pwaOptions: Partial<VitePWAOptions> = {
   },
   workbox: {
     globPatterns: ["**/*.{js,css,html,ico,png,svg,webp,woff2}"],
+    // Das Vorschaubild brauchen nur Dienste, die einen geteilten Link anzeigen
+    globIgnores: ["vorschaubild.png"],
+    // Die App liegt nur unter „/“. Alles andere, etwa sitemap.xml, kommt aus
+    // dem Netz statt als App.
+    navigateFallbackAllowlist: [/^\/(\?.*)?$/],
     cleanupOutdatedCaches: true,
     skipWaiting: true,
     clientsClaim: true,

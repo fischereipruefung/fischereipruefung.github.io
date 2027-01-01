@@ -6,6 +6,7 @@ Web-App zum Lernen für die Fischerprüfung in Bayern, Hessen, Nordrhein-Westfal
 - **Lernkarten:** alle Fragen des Landes in zufälliger Reihenfolge (Bayern 1026, Hessen 563, Nordrhein-Westfalen 354, Sachsen-Anhalt 619, Schleswig-Holstein 549), einzelne Sachgebiete wählbar. Falsch beantwortete Fragen kommen nach zehn anderen wieder, bis sie zweimal in Folge stimmen. Richtig beantwortete kommen erst im nächsten Durchgang.
 - **Prüfungssimulation:** 60 Fragen mit den Regeln und der Zeit des Landes.
 - **Artenkunde:** 49 Arten am Bild erkennen, ähnliche Arten mit 30 Fragen zu acht Verwechslungsgruppen unterscheiden. Für Nordrhein-Westfalen kommen Artentest und die zehn Rutenbau-Aufgaben der praktischen Prüfung dazu.
+- **Seiten je Bundesland:** Regeln, Sachgebiete und Beispielfragen, etwa https://fischereipruefung.github.io/bayern/
 - **Auswertung:** richtig, falsch und Prozent, insgesamt, je Sachgebiet und für den praktischen Teil.
 
 Der Lernstand bleibt auf dem Gerät und lässt sich als Datei sichern und wieder einlesen. Die App sendet keine Daten.

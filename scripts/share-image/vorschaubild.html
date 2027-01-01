@@ -1,0 +1,121 @@
+<!doctype html>
+<!--
+  Vorlage für public/vorschaubild.png, das Bild zu geteilten Links (1200 × 630,
+  für WhatsApp unter 600 KB). Nach einer Änderung im Hauptordner ausführen:
+
+  chromium --headless --no-sandbox --hide-scrollbars --window-size=1200,630 \
+    --allow-file-access-from-files --screenshot=public/vorschaubild.png \
+    scripts/share-image/vorschaubild.html
+-->
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      @font-face {
+        font-family: "Atkinson";
+        src: url("../../node_modules/@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2");
+        font-weight: 200 800;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #0f4c5c;
+        color: #fffdf6;
+        font-family: "Atkinson", sans-serif;
+      }
+      svg {
+        position: absolute;
+        inset: 0;
+      }
+      .text {
+        position: absolute;
+        top: 96px;
+        left: 72px;
+        width: 590px;
+      }
+      h1 {
+        font-size: 76px;
+        font-weight: 750;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+      }
+      .text p {
+        margin-top: 28px;
+        font-size: 35px;
+        line-height: 1.4;
+      }
+      .card {
+        position: absolute;
+        top: 84px;
+        right: 72px;
+        width: 440px;
+        padding: 0 32px 32px;
+        border-radius: 18px;
+        background: #fffdf6;
+        color: #12303a;
+        box-shadow: 0 10px 30px rgb(0 0 0 / 0.3);
+      }
+      .card header {
+        margin: 0 -32px 24px;
+        padding: 16px 32px;
+        border-bottom: 4px solid #d8481f;
+        color: #4b646d;
+        font-size: 25px;
+      }
+      .card h2 {
+        margin-bottom: 24px;
+        font-size: 35px;
+        font-weight: 700;
+        line-height: 1.25;
+      }
+      .card div {
+        margin-top: 14px;
+        padding: 12px 20px;
+        border: 3px solid #b9ccd1;
+        border-radius: 12px;
+        font-size: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <svg viewBox="0 0 1200 630">
+      <path
+        d="M0 520q75-34 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0v110H0z"
+        fill="#2f8f9d"
+      />
+      <g transform="translate(440 398) scale(.5)">
+        <path
+          d="M256 20v126"
+          stroke="#fffdf6"
+          stroke-width="14"
+          stroke-linecap="round"
+        />
+        <path
+          d="M256 136c50 0 72 44 72 92H184c0-48 22-92 72-92z"
+          fill="#e4572e"
+        />
+        <path
+          d="M184 228h144c0 62-36 128-72 160-36-32-72-98-72-160z"
+          fill="#fffdf6"
+        />
+      </g>
+    </svg>
+    <div class="text">
+      <h1>Fischerprüfung kostenlos üben</h1>
+      <p>Bayern, Hessen, NRW,<br />Sachsen-Anhalt,<br />Schleswig-Holstein</p>
+    </div>
+    <div class="card">
+      <header>Spezielle Fischkunde</header>
+      <h2>Wie viele Bartfäden hat die Schleie?</h2>
+      <div>Vier</div>
+      <div>Zwei</div>
+      <div>Keine</div>
+    </div>
+  </body>
+</html>

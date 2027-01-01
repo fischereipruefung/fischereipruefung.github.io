@@ -7,6 +7,7 @@ import { IMAGES } from "@/data/images";
 import { PAIR_QUESTIONS } from "@/data/pairs";
 import { SPECIES } from "@/data/species";
 import { App } from "./App";
+import { openLink } from "./openLink";
 import { QuestionPicture } from "./parts";
 
 const NW = getCatalog("nw");
@@ -122,7 +123,52 @@ it("nennt unter „Mehr“ die Lizenz des Codes mit Link zu GitHub", () => {
   );
 });
 
+describe("App weiterempfehlen", () => {
+  const LINK = "https://fischereipruefung.github.io/";
+  const press = async (user: ReturnType<typeof userEvent.setup>) => {
+    go("mehr");
+    await user.click(
+      screen.getByRole("button", { name: "App weiterempfehlen" }),
+    );
+  };
+  afterEach(() => Reflect.deleteProperty(navigator, "share"));
+
+  it("öffnet das Teilen-Menü des Geräts", async () => {
+    const share = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, "share", {
+      value: share,
+      configurable: true,
+    });
+    await press(userEvent.setup());
+    expect(share).toHaveBeenCalledWith(expect.objectContaining({ url: LINK }));
+    expect(screen.queryByText(/Link/)).toBeNull();
+  });
+
+  it("kopiert den Link, wenn es kein Teilen-Menü gibt", async () => {
+    await press(userEvent.setup());
+    expect(await screen.findByText(/^Link kopiert/)).toBeInstanceOf(
+      HTMLElement,
+    );
+    expect(await navigator.clipboard.readText()).toBe(LINK);
+  });
+});
+
 describe("Bundesland", () => {
+  it("öffnet über einen Link gleich das richtige Land", () => {
+    localStorage.clear();
+    window.history.replaceState(null, "", "/#/bundesland/bayern");
+    openLink();
+    render(<App />);
+    expect(screen.getByText("Bayern, 1026 Fragen")).toBeInstanceOf(HTMLElement);
+    expect(window.location.hash).toBe("#/lernen");
+  });
+
+  it("lässt bei einem unbekannten Link die Auswahl stehen", () => {
+    window.history.replaceState(null, "", "/#/bundesland/berlin");
+    openLink();
+    expect(localStorage.getItem(CHOICE_KEY)).toBe("nw");
+  });
+
   it("fragt beim ersten Start danach und merkt sich die Wahl", async () => {
     localStorage.clear();
     const user = userEvent.setup();

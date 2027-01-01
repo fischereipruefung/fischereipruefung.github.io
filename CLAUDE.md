@@ -13,6 +13,8 @@ Lern-App für die Fischerprüfung in Bayern, Hessen, Nordrhein-Westfalen, Sachse
 - `src/app/`: Oberfläche. Seiten stehen als Hash in der Adresse (`App.tsx`).
 - `scripts/catalog/`: Texte der amtlichen Kataloge (`anlage1.txt` für NRW, `bayern.txt`, `hessen.txt`, `sachsen-anhalt.txt`, `schleswig-holstein.txt`), Lösungen und Erklärungen (`answers.py` für NRW, `answers_sh.py`). `build.py` erzeugt daraus `src/data/questions/*.json`. Die JSON-Dateien nie von Hand ändern. Bei einem neuen amtlichen PDF zuerst `extract_<land>.py` ausführen.
 - `scripts/drawings/`: Python-Skripte, die die Zeichnungen in `public/zeichnungen` erzeugen. Änderungen immer dort, nie in den fertigen Dateien. Keine Beschriftung oder Umgebung zeichnen, die die Antwort verrät.
+- `vite/pages.ts`: feste Seite je Bundesland für Suchmaschinen (`/bayern/`, `/nrw/` usw.) und `sitemap.xml`, beides entsteht beim Build. Regeln, Zahlen und Herkunft kommen aus `catalog.ts`, nur die Auswahl der Beispielfragen steht dort.
+- `scripts/share-image/`: Vorlage für `public/vorschaubild.png`, das Bild zu geteilten Links. Der Befehl steht oben in der Datei.
 - `docs/dev-log/`: Entwicklungsnotizen, eine Datei je Thema mit Datum im Namen und einem Abschnitt „Offen“. Nach größeren Änderungen ergänzen.
 
 ## Regeln
@@ -23,13 +25,15 @@ Lern-App für die Fischerprüfung in Bayern, Hessen, Nordrhein-Westfalen, Sachse
 - Sachsen-Anhalt: Lösungen amtlich, im Katalog steht die richtige Antwort immer zuerst. Der Wortlaut darf nicht geändert werden (§ 62 UrhG), auch keine Tippfehler. Die Quelle muss genannt bleiben. Ist eine Frage rechtlich überholt, kommt ein als nicht amtlich gekennzeichneter Hinweis in `SAXONY_ANHALT_NOTES` (`build.py`). `passPerArea` fehlt, weil es keine Mindestzahl je Fachgebiet gibt.
 - Lösungen Schleswig-Holstein: Der Katalog nennt keine. 382 kommen aus wortgleichen Fragen in Hessen, 167 sind abgeleitet und stehen in `answers_sh.py`. Der User hat am 28.12.2026 die 15 unsicheren davon geprüft, danach nichts mehr ohne Rücksprache ändern. Die App sagt das unter „Mehr“.
 - Die Zeichnungen im Katalog von Schleswig-Holstein sind geschützt (Dänekas Grafik) und dürfen nicht in die App. `build.py` lässt Bildfragen weg, solange in `images.json` kein freies Bild der Art steht, und nennt sie. Zahlen im README danach anpassen.
-- Ein neues Bundesland braucht einen Eintrag in `catalog.ts`, seine Fragen über `build.py` und einen Beleg für Prüfungsregeln und Nutzungsrecht. Artentest und Rutenbau gibt es nur mit `practical: true`.
+- Ein neues Bundesland braucht einen Eintrag in `catalog.ts` und in `PAGES` (`vite/pages.ts`), seine Fragen über `build.py` und einen Beleg für Prüfungsregeln und Nutzungsrecht. Artentest und Rutenbau gibt es nur mit `practical: true`.
 - Wiederholung (Entscheidung des Users): Falsche Karten kommen nach zehn anderen wieder und sind nach zwei richtigen Antworten in Folge erledigt, richtige kommen erst im nächsten Durchgang.
 - Prüfungsregeln je Land stehen mit Quelle in `catalog.ts`. NRW nach der Fassung vom 3.7.2026: 60 Fragen, 45 richtig, je Sachgebiet mindestens 6. Rutenbau mindestens 25 von 28 Punkten, Arten 4 von 6.
 - Artmerkmale nur mit Fachquelle aufnehmen. Die Quellen der Verwechslungspaare stehen im Kommentar von `pairs.ts`. Verwechselbare Arten bietet die Artenauswahl immer gemeinsam an (`lookalikes`).
 - Keine Anfragen an Dritte zur Laufzeit (CSP in `vite/csp.ts`), kein Konto, kein Server.
 - Neue Bilder nur mit freier Lizenz und vollständigem Eintrag in `src/data/images.json`. Quellen sind Wikimedia Commons (bremst Abrufe stark) und die offenen Daten von iNaturalist (`inaturalist-open-data` auf S3, nur bestätigte Beobachtungen). Vor dem Einbau jedes Bild ansehen und mit den Artmerkmalen vergleichen.
 - Die Schlüssel im localStorage und die Adresse nicht ändern, sonst ist der Lernstand installierter Apps weg. `fischereipruefung` ist NRW, die anderen Länder haben `fischereipruefung-<land>`, die Auswahl steht in `fischereipruefung-land`.
+- Die Adressen der Bundesland-Seiten (`slug` in `catalog.ts`) bleiben, sie stehen bei Google und in geteilten Links. Ihr Knopf öffnet die App mit `#/bundesland/<slug>` (`openLink.ts`).
+- Die Seiten sollen für sich nützlich sein, keine reinen Weiterleitungen. Solche [Brückenseiten](https://developers.google.com/search/docs/essentials/spam-policies) wertet Google als Spam.
 - Grundschrift 18 px, Tippflächen mindestens 44 px. Nur `<main>` rollt, die Leiste steht fest darunter.
 
 ## Version
